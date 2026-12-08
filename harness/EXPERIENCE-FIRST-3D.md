@@ -17,3 +17,6 @@ The deliverable is a complete digital experience, not a shader showcase, disconn
 Reject disconnected geometry when a continuous world is intended; invisible progress, repetitive spaces without narrative purpose, mismatched materials, poor lighting or generic marketing sections, broken assets, inaccessible controls. Do not replace an approved experience without explicit approval. Preserve offline snapshots, scripts and QA.
 ## Current validated implementation pattern
 Blender 4.5.13 LTS portable + Python generator -> editable .blend and beauty/clay Cycles renders -> GLB with Draco -> Three.js GLTFLoader + DRACOLoader, RoomEnvironment/PMREM, calibrated runtime lights, shared pose manifest -> static bundled web build -> browser screenshots and regression results. This is a tested production pattern, not a claim of parity with a world-class studio.
+
+## Asset-first look development (2026-12-08)
+Read ASSET-FIRST-LOOKDEV.md before sourcing or creating new 3D materials, models and particle systems. Require visual comparison and provenance, not just successful loading. Prioritize scene transformation and coherence with narrative over effect count.
