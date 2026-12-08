@@ -20,3 +20,6 @@ Blender 4.5.13 LTS portable + Python generator -> editable .blend and beauty/cla
 
 ## Asset-first look development (2026-12-08)
 Read ASSET-FIRST-LOOKDEV.md before sourcing or creating new 3D materials, models and particle systems. Require visual comparison and provenance, not just successful loading. Prioritize scene transformation and coherence with narrative over effect count.
+
+## Audit enforcement — 2026-12-08
+Read MATERIA-VI-CINEMATIC-AUDIT.md (or research/MATERIA-VI-CINEMATIC-AUDIT.md locally) before next Materia direction. Existing CREATIVE-TRANSFER.md and creative-gate.mjs remain binding; no full candidate build without actual preproduction evidence and recorded direction approval/delegation. Do not count generic shader blends or endpoint QA as cinematic acceptance. Record fixed-progress intermediate states, interruption, reverse and a visual review. Preserve all previous deployments.
