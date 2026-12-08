@@ -34,3 +34,6 @@ Live Lusion, Igloo and Tabasco reached preloaders only within the bounded captur
 
 ## Private preview policy — user clarification, 2026-12-08
 Private authenticated development previews are for internal visual review, not the official website. Include provisional graphic assets so the hosted experience matches the approved local prototype; do not block experimentation on final brand asset approval. Preserve provenance and provisional labeling. Keep these files out of public Git repositories unless authorized for public distribution; use an authenticated static deployment or a private asset/repository workflow. Replace or clear provisional assets and obtain appropriate company approval before any actual public launch. Validate hosted-vs-local visual parity, resource requests and access restrictions; noindex alone is not access control.
+
+## 3D production gate — Active Theory transfer
+Before starting any new 3D candidate, read 3D-PRODUCTION-PIPELINE.md. Freeze Atlas IV as accepted advanced milestone. Require a rendered and browser-validated hero asset/scene before scaling the journey. No claim of artistic approval based on QA alone.
