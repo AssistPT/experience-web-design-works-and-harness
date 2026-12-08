@@ -1,6 +1,8 @@
 [build]
+  command = "npm --prefix experiments/orbita ci --no-audit --no-fund && node experiments/orbita/scripts/fetch-assets.mjs && npm --prefix experiments/orbita run build -- --base=/orbita/ --outDir ../../site/orbita --emptyOutDir"
   publish = "site"
-
+[build.environment]
+  NODE_VERSION = "22"
 [[headers]]
   for = "/*"
   [headers.values]

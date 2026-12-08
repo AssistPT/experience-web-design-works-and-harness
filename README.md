@@ -11,3 +11,6 @@ This repository is public. Do not commit credentials, internal ERP data, raw thi
 Official company: https://www.pantrillizos.com/ ; official catalog: https://heyzine.com/flip-book/953a20c885.html ; contact +503 2221-7143.
 Prior host: https://reliable-blancmange-d4a8a1.netlify.app/ (preserve existing deploy).
 See `harness/NIGHT-RD.md` for current research constraints and transfer criteria. 
+
+## 2026-12-08 — workstation recovered
+Original harness source synchronized at `harness/v1.5`; raw third-party footage and audit frames remain local. See `harness/v1.5/SYNC.md`. New `experiments/orbita` prototype includes reproducible CC0 asset manifest, fixed-viewport orbital camera, searchable catalog families, interactive history, community and contact. Local private brand images deliberately excluded. Netlify config builds the public variant, preserves two initial static studies; no permanent deployment confirmed. To build locally, `cd experiments/orbita && npm ci && node scripts/fetch-assets.mjs && npm run build`.

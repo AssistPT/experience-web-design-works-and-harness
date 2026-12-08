@@ -1,0 +1,52 @@
+[
+    {
+        "path":  "models/croissant/croissant.gltf",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/croissant/croissant_1k.gltf",
+        "md5":  "03127b1168ad97dd71f52032a286248f"
+    },
+    {
+        "path":  "models/croissant/textures/croissant_nor_gl_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_nor_gl_1k.jpg",
+        "md5":  "adc1a59a97372d92926e40b06e35f39e"
+    },
+    {
+        "path":  "models/croissant/textures/croissant_diff_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_diff_1k.jpg",
+        "md5":  "4c60b005947f78e0b8049b017a5ce87d"
+    },
+    {
+        "path":  "models/croissant/croissant.bin",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/croissant/croissant.bin",
+        "md5":  "8d343f5c5ea635334c05bd74a7f13fab"
+    },
+    {
+        "path":  "models/croissant/textures/croissant_arm_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/croissant/croissant_arm_1k.jpg",
+        "md5":  "816e24b4ef3357893348ec279720786d"
+    },
+    {
+        "path":  "models/hamburger_buns/hamburger_buns.gltf",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hamburger_buns/hamburger_buns_1k.gltf",
+        "md5":  "d4564495c0c9dd9e1b73843aa7a08c56"
+    },
+    {
+        "path":  "models/hamburger_buns/textures/hamburger_buns_nor_gl_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hamburger_buns/hamburger_buns_nor_gl_1k.jpg",
+        "md5":  "89a6e1ad646005c5cfd34662b7ee7cd2"
+    },
+    {
+        "path":  "models/hamburger_buns/textures/hamburger_buns_diff_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hamburger_buns/hamburger_buns_diff_1k.jpg",
+        "md5":  "18c4c9acde99062c803e746bff409824"
+    },
+    {
+        "path":  "models/hamburger_buns/textures/hamburger_buns_arm_1k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/hamburger_buns/hamburger_buns_arm_1k.jpg",
+        "md5":  "752299b55a4facea78153d5eb6e68258"
+    },
+    {
+        "path":  "models/hamburger_buns/hamburger_buns.bin",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/hamburger_buns/hamburger_buns.bin",
+        "md5":  "cedac3719d1d401d48bec2315e88f072"
+    }
+]
