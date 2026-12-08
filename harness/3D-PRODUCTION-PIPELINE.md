@@ -16,3 +16,6 @@ Use one continuous architectural shell or swept ribbon system sampled along a co
 Atlas IV: approved advanced milestone; no further unsolicited redesign. Materia V: continuous spatial architecture. Additional candidate directions: a product-centered cinematic macro/morph experience, and a navigable architectural brand world with modeled spaces. Differentiate interaction and narrative rather than palette alone.
 ## Deployment
 Atlas IV and III full assets preserved locally in Pan-Trillizos-Materia-Atlas-R4/site and private ZIP. Netlify project pan-trillizos-creative-review has SSO required, no current deployment at check. CLI status explicitly not logged in. Do not use public Drop for private review or push provisional images to public GitHub. Need authorized CLI deployment to private site; retain original historical sites.
+
+## Experience-first production gate (2026-12-08)
+For immersive 3D projects, read EXPERIENCE-FIRST-3D.md before implementation. A calibrated hero scene is a means to a complete, coherent experience; use the full-journey acceptance gate. Keep project-specific experiment notes separate.
