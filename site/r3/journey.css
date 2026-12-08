@@ -1,0 +1,20 @@
+
+/* R3: a continuous editorial guide, independent from the world transform. */
+header .brand{display:flex;align-items:center;gap:11px}
+.brand .brand-lockup{display:block}.brand img{max-width:84px;max-height:42px;object-fit:contain}
+.brand img[hidden]{display:none}
+footer{gap:12px}.nextlabel{display:none}.journey{display:flex;align-items:center;gap:10px;min-width:190px;font-size:10px;line-height:1.25}
+.journey .wheel{width:19px;height:29px;display:grid;place-items:center;border:1px solid currentColor;border-radius:12px;flex-shrink:0}
+.journey .wheel:before{content:"";width:2px;height:7px;background:currentColor;border-radius:3px;animation:roll 1.8s infinite}
+.journey strong{display:block;font-size:12px}.journey small{opacity:.72;display:block;margin-top:3px}
+@keyframes roll{0%,100%{transform:translateY(-4px);opacity:.65}50%{transform:translateY(4px);opacity:1}}
+.chapter-track{position:relative;display:flex;justify-content:space-between;flex:1;align-items:center;min-width:65px}
+.chapter-track:before,.chapter-track:after{content:"";height:1px;position:absolute;left:0;right:0;background:currentColor;opacity:.22;pointer-events:none}
+.chapter-track:after{opacity:.9;transform:scaleX(var(--progress,0));transform-origin:left}
+.chapter-track button{position:relative;z-index:1;width:22px;height:22px;border:0;border-radius:50%;display:grid;place-items:center;padding:0}
+.chapter-track button:before{content:"";width:6px;height:6px;background:currentColor;border-radius:50%;opacity:.48;transition:transform .25s}
+.chapter-track button[aria-current=true]:before{opacity:1;transform:scale(1.7);box-shadow:0 0 0 3px currentColor}
+.chapter-track button:hover:before{opacity:1}
+footer>.rail{display:none}.journey[hidden]{display:none}
+@media(max-width:700px){header .brand img{max-width:60px;max-height:28px}footer{gap:6px;flex-wrap:wrap}.journey{min-width:0;flex:1}.journey .wheel{width:15px;height:22px}.journey strong{font-size:10px}.journey small{font-size:9px}.chapter-track{order:5;flex-basis:100%;margin:0 4px}.chapter-track button{width:20px;height:16px}footer>button{flex-shrink:0}footer .chaptercount{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.journey .wheel:before{animation:none}}

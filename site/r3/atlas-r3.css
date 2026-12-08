@@ -1,0 +1,31 @@
+
+/* Atlas: clear editorial wayfinding, visible routes and tactile stations */
+#view{background:radial-gradient(ellipse at 40% 40%,#fff6e5,#e7d2b1 68%,#cdb38a)}
+#route-shadow{stroke:#ac783e;stroke-width:105;opacity:.12}#route-path{stroke:#9e6835;stroke-width:6;stroke-dasharray:9 16;opacity:.85}#route-progress{stroke:#a54b27;stroke-width:7;opacity:1}
+.field{background-image:radial-gradient(#94734740 1.4px,transparent 1.4px),linear-gradient(#ae926b20 1px,transparent 1px),linear-gradient(90deg,#ae926b20 1px,transparent 1px);background-size:32px 32px,160px 160px,160px 160px}
+.station{isolation:isolate}.station:not(.current){opacity:.48}.station.current{opacity:1}
+.station:before{content:"";position:absolute;z-index:-1;inset:-35px -40px;border:1px solid #a47a4b44;background:linear-gradient(130deg,#fff8e7a0,#fff8e72a);box-shadow:0 18px 55px #6c4b1f12;transform:translateZ(-20px);pointer-events:none}
+.intro:before,.contact:before{background:none;box-shadow:none;border-style:dashed;inset:-5px -15px}
+.intro .instruction{border-top:1px solid #a68a64;margin-top:28px}
+.station .picture{border:1px solid #9d754933;border-radius:3px 48px 3px 3px}
+.station .picture.real img{object-fit:contain;background:#fff7e8}
+.product-2 .picture{border-radius:150px 150px 3px 3px}
+.product-copy:before{width:60px;background:#a4502d}
+.worldword{color:#90622f19}.way-sign{position:absolute;display:flex;align-items:center;gap:13px;pointer-events:none;color:#7d451f;transform:translate(-50%,-50%);white-space:nowrap;z-index:2}
+.way-sign span{width:44px;height:44px;border:1px solid #a76236;border-radius:50%;display:grid;place-items:center;background:#f9edd9;font-size:27px;line-height:1}
+.way-sign b{font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:#f9edd9e8;padding:7px 10px;border-top:1px solid #a76236}
+.way-sign small{display:block;font-size:10px;letter-spacing:.06em;font-weight:500}
+#map{width:172px;bottom:105px;border-radius:3px;box-shadow:0 8px 25px #6d442014}#map-title{font-size:13px}#map-points circle{cursor:pointer}#map-points circle:hover{fill:#a54b27}
+#map .route-key{display:flex;align-items:center;gap:6px;font-size:9px;color:#765338;margin-top:5px}.route-key:before{content:"";width:8px;height:8px;background:#a54b27;border-radius:50%}
+.free #zoom{bottom:105px}
+@media(max-width:700px){#view{bottom:91px}#map{width:95px;bottom:110px;right:3vw}#map-title{font-size:9px}#map .route-key{display:none}.station:before{inset:-15px -17px}.station .picture{border-radius:3px 35px 3px 3px}.product-2 .picture{border-radius:90px 90px 3px 3px}.free #zoom{bottom:110px}.way-sign{gap:8px}}
+
+/* Final visual pass: preview the destination without adding mandatory interactions. */
+.atlas-preview{position:absolute;right:-200px;top:-15px;width:345px;height:420px;pointer-events:none;transform:translateZ(-25px);display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:center}
+.atlas-preview figure{position:relative;height:205px;overflow:hidden;border:1px solid #a77a4b77;background:radial-gradient(ellipse at 35% 30%,#f7deaa,#b76f32);border-radius:100px 100px 5px 5px;box-shadow:0 22px 48px #9166382b}
+.atlas-preview figure:nth-child(2){transform:translateY(60px);background:radial-gradient(ellipse at 35% 30%,#f5cb9f,#b05c41)}
+.atlas-preview img{width:100%;height:100%;object-fit:cover}.atlas-preview figcaption{position:absolute;bottom:0;left:0;right:0;background:#fff3deed;color:#6e4428;padding:6px 9px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.intro{width:1050px;padding-left:25px}.intro h1{font-size:105px;max-width:750px}.intro:before{inset:-5px 60px -5px -15px}
+.way-sign[data-past=true]{opacity:0}.way-sign{transition:opacity .2s}.station .family-note{font-size:14px;line-height:1.4;margin:8px 0 14px;max-width:38ch;color:#6e4e35}
+@media(max-width:1000px){.atlas-preview{right:-65px;width:255px;height:320px}.atlas-preview figure{height:158px}.intro{width:900px}.intro h1{font-size:96px;max-width:630px}}
+@media(max-width:700px){.atlas-preview{display:none}.intro{width:790px}.intro h1{font-size:110px;max-width:none}.station .family-note{font-size:24px}.intro:before{inset:-5px -15px}}
