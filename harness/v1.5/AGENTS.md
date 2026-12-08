@@ -10,7 +10,7 @@ Construir experiencias digitales integradas de calidad de estudio creativo inter
 - No convertir un elemento en protagonista de toda la página por defecto. No girar modelos como trompos, ni repetir descomposiciones, ni usar siempre el patrón hero + tarjetas + CTA. No acumular efectos sin propósito. Diferenciar escenas y conectar sus transiciones.
 - Mantener acceso directo a tareas reales, navegación, texto semántico, teclado, foco, contraste, móvil y movimiento reducido. Audio solo opt-in. No esconder información indispensable dentro de un canvas.
 - Elegir tecnologías según hipótesis, licencias, compatibilidad y presupuesto; hacer pruebas acotadas antes de adoptarlas. No instalar globalmente, cambiar drivers o borrar proyectos ajenos. Preservar versiones previas y evidencias relevantes.
-- Separar dirección artística, ingeniería y crítica. Frontend Design, Taste, Impeccable y otras skills son referencias o herramientas según disponibilidad. Solo afirmar que una skill se ejecutó si se leyó y siguió realmente; registrar versión, alcance y desviaciones. No fingir agentes independientes.
+- Separar dirección artística, ingeniería y crítica. Frontend Design, Hallmark, Impeccable y otras skills son referencias o herramientas según disponibilidad. Solo afirmar que una skill se ejecutó si se leyó y siguió realmente; registrar versión, alcance y desviaciones. No fingir agentes independientes.
 - Entregar código funcional verificable, no solo promesas. Registrar fallos, límites y supuestos. No presentar capturas de una prueba como demostración de todo el recorrido ni notas QA como valoración del usuario.
 
 ## Gates
@@ -35,3 +35,6 @@ Read protocols/AUDIOVISUAL-INTELLIGENCE.md before analyzing video references. Us
 
 ## Pan Trillizos — creative reference gate (2026-12-08)
 Before any creative iteration, read the living ../CREATIVE-QUALITY-GATES.md protocol and review the latest user feedback. Atlas III is a preserved milestone; Materia III's organic brown tunnel is rejected aesthetically, not technically. Apply the benchmark, semantic-association, content and full-journey review gates before implementation. Compare actual visual references, and record loading or access failures rather than claiming a complete inspection.
+
+## Active design skills (2026-12-08)
+Read protocols/DESIGN-SKILLS.md. Hallmark replaces Taste Code / Taste Skill for new creative work; Frontend Design and Impeccable remain. For Hallmark load skills/hallmark/SKILL.md and applicable references. Do not apply a template or redesign to an accepted milestone without authorization.

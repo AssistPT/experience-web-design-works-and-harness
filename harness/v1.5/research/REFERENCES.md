@@ -30,6 +30,6 @@ Awwwards https://www.awwwards.com/ ; FWA https://thefwa.com/ ; Webby https://win
 - glTF https://www.khronos.org/gltf/ ; Meshoptimizer https://meshoptimizer.org/gltf/ ; SuperSplat https://developer.playcanvas.com/user-manual/supersplat/ ; Spark https://sparkjs.dev/ .
 - Investigar: PBR, SDF, raymarching, GPU compute, SPH/PBF, MPM, XPBD, FLIP, curl noise, ping-pong buffers, depth-aware compositing, projection mapping, gaussian splats, motion vectors, baking, KTX2, Meshopt, LOD, audio espacial, secuencias precalculadas. No asumir que están instalados o probados.
 ## Skills
-Frontend Design (Anthropic), Impeccable, Taste Skill y otras exploradas previamente. Son herramientas, no garantía de calidad. Verificar repositorio, versión, licencia, instrucciones y ejecución real. Los módulos propios propuestos en la investigación (art direction, shader engineering, motion direction, critique, etc.) son roles del método, no skills instaladas.
+Frontend Design (Anthropic), Impeccable y Hallmark (Together AI, https://github.com/Nutlope/hallmark). Son herramientas, no garantía de calidad. Verificar repositorio, versión, licencia, instrucciones y ejecución real. Los módulos propios propuestos en la investigación (art direction, shader engineering, motion direction, critique, etc.) son roles del método, no skills instaladas.
 ## Contrato de nuevas referencias
 Fecha | URL | fuente primaria/secundaria | premio verificado (si aplica) | observación | técnica documentada vs inferida | aplicación | límites/licencia. Mantener referencias diversas y agregar nuevas por proyecto.
