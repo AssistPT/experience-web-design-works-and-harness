@@ -1,0 +1,20 @@
+[
+  {
+    "id": "materia",
+    "task": true,
+    "scrollY": 0,
+    "errors": []
+  },
+  {
+    "id": "atlas",
+    "task": true,
+    "scrollY": 0,
+    "errors": []
+  },
+  {
+    "id": "orbita",
+    "task": true,
+    "scrollY": 0,
+    "errors": []
+  }
+]

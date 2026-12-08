@@ -8,3 +8,6 @@ __pycache__/
 research/raw/
 experiments/orbita/public/
 site/orbita/
+
+evidence-*.jpg
+review-smoke.json
