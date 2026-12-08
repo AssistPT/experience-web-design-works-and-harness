@@ -32,3 +32,6 @@ Read protocols/CREATIVE-TRANSFER.md first. No application build before concept r
 
 ## v1.5 — audiovisual research
 Read protocols/AUDIOVISUAL-INTELLIGENCE.md before analyzing video references. Use synchronized evidence and transfer cards; retain all v1.4 approval gates. No auto artistic approval or publication.
+
+## Pan Trillizos — creative reference gate (2026-12-08)
+Before any creative iteration, read the living ../CREATIVE-QUALITY-GATES.md protocol and review the latest user feedback. Atlas III is a preserved milestone; Materia III's organic brown tunnel is rejected aesthetically, not technically. Apply the benchmark, semantic-association, content and full-journey review gates before implementation. Compare actual visual references, and record loading or access failures rather than claiming a complete inspection.

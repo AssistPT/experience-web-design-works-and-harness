@@ -27,3 +27,7 @@ Brand fit and semantic associations 25; art direction and composition 20; narrat
 3. Compare screenshots from every chapter with benchmarks, including transitions and reverse travel.
 4. Verify full traversal, keyboard, touch, reduced motion, navigation labels, links, JS/asset failures and actual device frame timing.
 5. Document limitations and user feedback; preserve versioned milestone paths. Public archive must exclude private media and be clearly marked as experimental.
+
+## Browser evidence, 2026-12-08
+Workstation Chrome headless, 1440x900. Tabasco and Kinza case study screenshots were inspected: the depicted designs place identifiable pepper/can products against controlled, uncluttered color fields with explicit narrative and product hierarchy. Tabasco describes pepper, barrel and bottle as three different storytelling beats. Kinza demonstrates reversible product handoff and separate liquid/ice/garnish. These are case-study observations, not full live interaction validation.
+Live Lusion, Igloo and Tabasco reached preloaders only within the bounded capture window; Rainforest direct site failed certificate verification. Do not bypass TLS or infer a full visual review. Reference captures remain local at Pan-Trillizos-Materia-Atlas-R3/reference-evidence. Retry on real browser with assets fully loaded, then audit mobile, transitions, reverse and final screens. Avoid making long blocking preloaders a design target.

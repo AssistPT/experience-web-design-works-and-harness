@@ -15,3 +15,6 @@ Lectura textual; no inspección visual de esos vídeos en esta sesión. Experime
 ## Estado
 Materia: raymarch GLSL original de túnel abstracto con ruido multiescala, luz direccional y movimiento por scroll virtual/cursor. No fotogrametría o render físicamente exacto. Atlas: navegación CSS 3D libre con zoom, arrastre y detalle de categorías; formas ilustrativas, no fotorealismo. Ambos son candidatos iniciales y necesitan QA visual, no son campañas premium. Catálogo parcial por familias; verificar SKU reales antes de completar.
 Netlify: cuenta conectada devuelve cero proyectos; host anterior no modificado. Preparado netlify.toml con directorio site, sin despliegue verificado. Al recuperar acceso, usar preview independiente y comprobar URLs. 
+
+## Pan Trillizos — creative reference gate (2026-12-08)
+Before any creative iteration, read the living CREATIVE-QUALITY-GATES.md protocol and review the latest user feedback. Atlas III is a preserved milestone; Materia III's organic brown tunnel is rejected aesthetically, not technically. Apply the benchmark, semantic-association, content and full-journey review gates before implementation. Compare actual visual references, and record loading or access failures rather than claiming a complete inspection.
