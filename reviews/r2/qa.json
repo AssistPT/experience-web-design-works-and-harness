@@ -1,0 +1,300 @@
+[
+  {
+    "id": "materia",
+    "width": 1440,
+    "states": [
+      {
+        "chapter": 0,
+        "p": 0,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 1,
+        "p": 0.9982466866543641,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 2,
+        "p": 1.9976285306901909,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 3,
+        "p": 2.9971528902474467,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 4,
+        "p": 3.9965254539486796,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 5,
+        "p": 4.995695071943857,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 6,
+        "p": 5.995199885782277,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 7,
+        "p": 6.994499307642586,
+        "scrollY": 0,
+        "webgl": true
+      }
+    ],
+    "detail": true,
+    "reverse": true,
+    "free": null,
+    "reduced": true,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": "materia",
+    "width": 390,
+    "states": [
+      {
+        "chapter": 0,
+        "p": 0,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 1,
+        "p": 0.9983401548200077,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 2,
+        "p": 1.9977549219945558,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 3,
+        "p": 2.9971345248232377,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 4,
+        "p": 3.996590050654414,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 5,
+        "p": 4.995991393513704,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 6,
+        "p": 5.995361019301607,
+        "scrollY": 0,
+        "webgl": true
+      },
+      {
+        "chapter": 7,
+        "p": 6.9947650075333145,
+        "scrollY": 0,
+        "webgl": true
+      }
+    ],
+    "detail": true,
+    "reverse": true,
+    "free": null,
+    "reduced": true,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": "atlas",
+    "width": 1440,
+    "states": [
+      {
+        "chapter": 0,
+        "station": 0,
+        "p": 0,
+        "scrollY": 0,
+        "camera": [
+          0,
+          0,
+          0.8961589859380433
+        ]
+      },
+      {
+        "chapter": 1,
+        "station": 1,
+        "p": 0.9997045824614686,
+        "scrollY": 0,
+        "camera": [
+          1149.345946750798,
+          -390.2615854977865,
+          0.8951113533110793
+        ]
+      },
+      {
+        "chapter": 2,
+        "station": 2,
+        "p": 2.000523634792344,
+        "scrollY": 0,
+        "camera": [
+          1679.987946815496,
+          680.0410394590645,
+          0.895422868529532
+        ]
+      },
+      {
+        "chapter": 3,
+        "station": 3,
+        "p": 3.0013571407159705,
+        "scrollY": 0,
+        "camera": [
+          678.904416722052,
+          1390.2144194217722,
+          0.8952225601143613
+        ]
+      },
+      {
+        "chapter": 4,
+        "station": 4,
+        "p": 4.00215648418625,
+        "scrollY": 0,
+        "camera": [
+          -761.9859496178028,
+          1158.9283658520808,
+          0.8948821037273098
+        ]
+      },
+      {
+        "chapter": 5,
+        "station": 5,
+        "p": 5.002921572538074,
+        "scrollY": 0,
+        "camera": [
+          -1660.2194624570739,
+          127.3507626898647,
+          0.8944948576552262
+        ]
+      },
+      {
+        "chapter": 6,
+        "station": 6,
+        "p": 5.998966818150372,
+        "scrollY": 0,
+        "camera": [
+          -950.5381322170388,
+          -999.1472496028517,
+          0.8946737527577122
+        ]
+      }
+    ],
+    "detail": true,
+    "reverse": true,
+    "free": true,
+    "reduced": true,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": "atlas",
+    "width": 390,
+    "states": [
+      {
+        "chapter": 0,
+        "station": 0,
+        "p": 0,
+        "scrollY": 0,
+        "camera": [
+          0,
+          0,
+          0.4875485928795386
+        ]
+      },
+      {
+        "chapter": 1,
+        "station": 1,
+        "p": 0.9995472650105566,
+        "scrollY": 0,
+        "camera": [
+          1148.4317502600086,
+          -390.52155009081775,
+          0.4854703224505014
+        ]
+      },
+      {
+        "chapter": 2,
+        "station": 2,
+        "p": 2.000551823848176,
+        "scrollY": 0,
+        "camera": [
+          1679.9989842466673,
+          679.9865475871344,
+          0.4868946643368798
+        ]
+      },
+      {
+        "chapter": 3,
+        "station": 3,
+        "p": 3.0014121722515985,
+        "scrollY": 0,
+        "camera": [
+          678.97945279525,
+          1390.1977693901274,
+          0.4867700771038679
+        ]
+      },
+      {
+        "chapter": 4,
+        "station": 4,
+        "p": 4.002177841952872,
+        "scrollY": 0,
+        "camera": [
+          -761.372913455199,
+          1159.248088713739,
+          0.48617709949268245
+        ]
+      },
+      {
+        "chapter": 5,
+        "station": 5,
+        "p": 5.002926584274291,
+        "scrollY": 0,
+        "camera": [
+          -1660.1877762138693,
+          127.61383293010412,
+          0.48626007204515215
+        ]
+      },
+      {
+        "chapter": 6,
+        "station": 6,
+        "p": 5.998932403934578,
+        "scrollY": 0,
+        "camera": [
+          -950.8288093163817,
+          -998.7088341336075,
+          0.485572329025318
+        ]
+      }
+    ],
+    "detail": true,
+    "reverse": true,
+    "free": true,
+    "reduced": true,
+    "errors": [],
+    "passed": true
+  }
+]
