@@ -1,0 +1,8 @@
+# Ambici�n creativa - 1.2.0 experimental
+Baseline V3: 5.85/10, direction 7, originality 5, narrative 8, transitions 3, interaction 4, refinement 6, optimization 7. Human note stored in project. Scores apply only to V3.
+CINEMATIC-PRODUCTION: require at least two original visual assets, source files, asset review and factual labeling. Asset quality matters more than count.
+MOTION-DIRECTION: build a transition prototype before application integration. Record source, destination, midpoint, backwards behavior, and explicit acceptance criteria. No credit for simple opacity or a spinning object alone. Use transitions that express a narrative relationship.
+TECHNICAL-AMBITION: research new documented cases; test at least one relevant advanced technique. Report what actually executes, limitations, and evidence. Do not equate distortion with physical fluid simulation.
+IMMERSION-REVIEW: examine the full path, coherence across chapters, meaning of movement, navigation, and interaction; identify repeated scenes or visual dead zones. Ensure direct commercial tasks. 
+ADVERSARIAL-CRITIQUE: inspect real rendered frames and interaction evidence; compare to baseline human feedback. Same-author review is not independent. Do not promote without human review.
+Additional gates: require actual asset files and transition prototype receipt before application code; preserve v1.1 preproduction hash. Retest tampered receipt and missing evidence. Performance budgets measured on production, distinguish local headless vs field. No forced approval.

@@ -1,0 +1,2 @@
+# Preproduction
+Before coding, produce two rendered visual directions and inspect them. Plan JSON fields: brief, sources[], directions[{id,frames[]}], selected, selectionReason, review{reviewer,observations[]}, scenes[{message,composition,motion,transition,fallback}], navigation[], assets[], budgets{initialJSgzipKB,lcpLabMs,clsLab,activeFrameP90Ms}. Run node scripts/gate.mjs pre PROJECT. Structural receipt is not human approval. Compare styleframes under the same brief. Preserve original receipt; revisions require a new explicitly dated experiment.

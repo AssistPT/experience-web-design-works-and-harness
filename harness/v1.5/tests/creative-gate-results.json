@@ -1,0 +1,71 @@
+{
+  "fixture": "SYNTHETIC ONLY",
+  "results": [
+    {
+      "name": "valid concept receipt",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "name": "no approval rejected",
+      "pass": true,
+      "issues": [
+        "missing receipt or approval record"
+      ]
+    },
+    {
+      "name": "structural fixture authorization",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "name": "tampered evidence rejected",
+      "pass": true,
+      "issues": [
+        "concept evidence changed"
+      ]
+    },
+    {
+      "name": "restored evidence verified",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "name": "text-only evidence insufficient",
+      "pass": true,
+      "issues": [
+        "visual calibration incomplete: need two actual visual sequences"
+      ]
+    },
+    {
+      "name": "duplicate visual sequence rejected",
+      "pass": true,
+      "issues": [
+        "reference needs actual sequence a",
+        "visual calibration incomplete: need two actual visual sequences"
+      ]
+    },
+    {
+      "name": "hero-only styleframes rejected",
+      "pass": true,
+      "issues": [
+        "missing closing in a",
+        "duplicate styleframes a"
+      ]
+    },
+    {
+      "name": "invalid image rejected",
+      "pass": true,
+      "issues": [
+        "missing/invalid evidence bad.jpg"
+      ]
+    },
+    {
+      "name": "retroactive receipt rejected",
+      "pass": true,
+      "issues": [
+        "full application already exists; no retroactive concept receipt"
+      ]
+    }
+  ]
+}

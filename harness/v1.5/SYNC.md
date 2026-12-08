@@ -1,0 +1,2 @@
+# Synchronization
+All 29 manifest-required original v1.5 files copied unchanged from the Windows workstation, plus capture script and synthetic gate test report. Original third-party visual audit frames, videos and raw research evidence are intentionally excluded from public Git. The original test script requires its local visual fixture; copy permitted local evidence to run it. Shared tool binaries/models and dependencies are not committed. Manifest integrity is checked; full historical evidence is not mirrored.

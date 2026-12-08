@@ -1,0 +1,20 @@
+# Calibration examples - 2026-12-07 local
+These are source-grounded reading cards, not claims that the live sites or all their motion have been inspected. Live captures, if available, are in visual-audit; do not treat captures alone as timing analysis.
+## Crosswire (Unseen Studio) - previously referenced
+https://tympanus.net/codrops/2023/04/04/case-study-crosswire/
+Creator describes a 3D grid derived from the brand mark, Blender point-cloud export to place instances, and work to reproduce the original material styleframes in WebGL. Key relationship: brand geometry informs spatial composition, which communicates product function. In V6 we used a ribbon and separate 3D slots, without deriving a coherent world or matching premium material styleframes.
+Transfer: derive a spatial grammar from bakery/product form and the actual brand, test a representative still life in the intended light, compare runtime to art target at three angles. Reject arbitrary generic models composited over unrelated photos; do not require instancing if it doesn't improve the concept.
+## Bisous - Beaucoup
+https://tympanus.net/codrops/2026/06/29/inside-bisous-designing-an-editorial-experience-for-cinematic-cgi/
+Author: four-column system, restrained palette, complimentary typefaces, fullscreen vertical exploration and transitions that maintain continuity. Motion supports imagery, not competing graphics. Transfer: choose a disciplined grid, negative space and quiet surface; use high-quality brand imagery as focal point, with continuous transitions between frames. Test paused frames and transitions against style target. Reject the V6 yellow/orange collage approach as default; original brand palette may still appear as controlled accent.
+## The Spark - The Digital Panda
+https://tympanus.net/codrops/2026/01/09/the-spark-engineering-an-immersive-story-first-web-experience/
+Author describes storyboard before specific tools, projection of detailed imagery onto simple geometry, warm/cold environment as narrative, custom character motion and UI integrated with story. Transfer: storyboard a coherent journey before deciding render method. Use projected/multi-plane imagery or baked sequences if they improve quality. One narrative relationship should be intelligible without motion captions. Reject unrelated chapters, redundant explanatory text and gratuitous objects. Do not reproduce cyberpunk identity or claim fully real-time if using baked material.
+## 1820 - Balky Studio
+https://tympanus.net/codrops/2026/02/13/1820-productions-minimal-design-maximal-motion/
+Author describes restrained type sizes and near-monochrome system, visuals from client projects, motion tests in Figma/Jitter, editorial cuts and parallax. Transfer: settle type/space and color system first; test rhythm with prototype before app. Evaluate compositional endpoints and continuity, not number of effects. Reject placeholder visual quality and animation for its own sake.
+## Noho - Eugene Morev / Alex Ivanov
+https://tympanus.net/codrops/2026/10/15/noho-redesign/
+Creator explains quiet layouts around expressive product photos, more intense motion at commercially important points, contextual pointer and repeated water metaphor with distinct purposes. Transfer: whole site shares brand atmosphere and behavior, but interaction intensity follows purpose. Keep cursor conventional except meaningful affordance; use strong transformations selectively. Reject equal intensity in all sections; motion reduced mode maintains content.
+## V6 audit
+Review of V6 handoff and initial captures: the hero and product panel used overlapping photographs and saturated stripe, generic models appeared pasted atop unrelated photos, models had weak light integration; later patch removed hero/product overlay and reduced exposure, but full final visual walkthrough was not inspected. Structural G1/curation receipts were omitted. QA passed tasks and transform changes but did not establish aesthetic progress. User's V6 qualitative criticism remains the principal evidence. No numeric V6 score. No inference that new harness is validated.

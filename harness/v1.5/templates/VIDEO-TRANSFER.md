@@ -1,0 +1,14 @@
+# Audiovisual transfer card
+- Source / author / rights / SHA-256:
+- Clip range / language / captions or ASR / limitations:
+- Evidence frame paths and timestamps:
+- Observed image and spatial composition:
+- Observed evolution of motion, cuts, hierarchy, light:
+- Creator's explanation (short paraphrase, timestamp):
+- Mechanism hypothesis and confidence:
+- What remains unknown:
+- Relevance to Pan Trillizos / project:
+- Proposed implementation and required assets:
+- Visual acceptance test (start/mid/end, reverse if relevant, mobile):
+- Rejected techniques and reason:
+- Human review status:
