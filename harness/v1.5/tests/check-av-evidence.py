@@ -2,7 +2,7 @@ import json,re
 from pathlib import Path
 root=Path(__file__).resolve().parent.parent
 def normalize(s):return re.sub(r"[^\w\s]","",s.lower()).split()
-expected={"english-base":"The first scene introduces the product. The second scene changes the composition. The final scene reveals the brand.","spanish-small":"La primera escena presenta el producto. La segunda escena cambia la composici�n. La escena final revela la marca."}
+expected={"english-base":"The first scene introduces the product. The second scene changes the composition. The final scene reveals the brand.","spanish-small":"La primera escena presenta el producto. La segunda escena cambia la composición. La escena final revela la marca."}
 results=[]
 for name in [*expected,"visual-only"]:
  p=root/"evidence"/name

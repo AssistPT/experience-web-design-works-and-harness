@@ -1,10 +1,10 @@
 # Experimento
-- Hip�tesis art�stica y problema:
+- Hipótesis artística y problema:
 - Referencias verificadas:
-- Comparaci�n justa / brief / recursos compartidos:
-- Herramienta, versi�n, licencia y m�todo:
+- Comparación justa / brief / recursos compartidos:
+- Herramienta, versión, licencia y método:
 - Storyboard y comportamiento esperado:
-- Criterio de aceptaci�n / l�mite de recursos:
-- Resultado visual y t�cnico / evidencia:
+- Criterio de aceptación / límite de recursos:
+- Resultado visual y técnico / evidencia:
 - Aprendizaje / reutilizar, refinar o descartar:
-- Valoraci�n humana (pendiente si no existe):
+- Valoración humana (pendiente si no existe):

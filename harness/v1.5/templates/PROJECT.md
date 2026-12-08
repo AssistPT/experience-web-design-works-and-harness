@@ -1,11 +1,11 @@
 # Contexto del proyecto
 - Nombre / objetivo / audiencia / tareas del usuario:
-- Ra�z / entorno / comando / URL local:
+- Raíz / entorno / comando / URL local:
 - Identidad y contenido verificable:
 - Recursos originales, licencias, restricciones:
 - Estado actual y fuentes de verdad:
-- Arquitectura y t�cnicas activas:
-- Direcci�n art�stica y feedback:
-- Pendientes y l�mites:
-- Criterios de aceptaci�n espec�ficos:
-- Versi�n del arn�s y ruta de snapshot:
+- Arquitectura y técnicas activas:
+- Dirección artística y feedback:
+- Pendientes y límites:
+- Criterios de aceptación específicos:
+- Versión del arnés y ruta de snapshot:

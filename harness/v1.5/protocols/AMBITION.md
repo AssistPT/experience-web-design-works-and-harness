@@ -1,4 +1,4 @@
-# Ambici�n creativa - 1.2.0 experimental
+# Ambición creativa — 1.2.0 experimental
 Baseline V3: 5.85/10, direction 7, originality 5, narrative 8, transitions 3, interaction 4, refinement 6, optimization 7. Human note stored in project. Scores apply only to V3.
 CINEMATIC-PRODUCTION: require at least two original visual assets, source files, asset review and factual labeling. Asset quality matters more than count.
 MOTION-DIRECTION: build a transition prototype before application integration. Record source, destination, midpoint, backwards behavior, and explicit acceptance criteria. No credit for simple opacity or a spinning object alone. Use transitions that express a narrative relationship.

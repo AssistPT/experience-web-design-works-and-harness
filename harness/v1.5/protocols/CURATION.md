@@ -1,4 +1,4 @@
-# Curation and full-page direction - 1.3.0 experimental
+# Curation and full-page direction — 1.3.0 experimental
 Human baseline V3 5.85; V4 5.10, [6,7,4,5,6,0,1]. Do not optimize for effect counts. Preserve V3 narrative.
 1. ASSET-CURATION: evaluate visual quality, relevance, resolution, rights and provenance. Reuse professional assets where better than procedural approximations. Originality is composition and purpose, not compulsory original meshes. Clearly distinguish company photos, editorial stock and illustrative work. Reject weak assets.
 2. REFERENCE-IMPLEMENTATION: retrieve licensed implementations, record repository, pinned commit, license and exact files/function adapted. Execute in a local reference probe before integration. Preserve notices. No copied brand layouts, unlicensed images or code. Do not claim adoption merely from downloading. Keep small source snapshots, not duplicated demos/assets/dependencies.

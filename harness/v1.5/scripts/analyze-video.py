@@ -16,7 +16,7 @@ ap.add_argument("--model",choices=["tiny","base","small"],default="base")
 ap.add_argument("--language",default=None)
 ap.add_argument("--no-audio",action="store_true")
 a=ap.parse_args()
-if not a.video.is_file() or a.interval<=0 or not 6<=a.max_frames<=600: ap.error("valid input, positive interval, 6-600 frames required")
+if not a.video.is_file() or a.interval<=0 or not 6<=a.max_frames<=600: ap.error("valid input, positive interval, 6–600 frames required")
 tools=Path.home()/"Documents"/"Creative-Audiovisual-Tools"
 out=a.out.resolve();out.mkdir(parents=True,exist_ok=False);(out/"frames").mkdir()
 started=time.monotonic()
@@ -81,6 +81,6 @@ def stamp(t):
 (out/"transcript.vtt").write_text("WEBVTT\n\n"+"\n\n".join(f"{stamp(s['start'])} --> {stamp(s['end'])}\n{s['text']}" for s in segments),encoding="utf-8")
 esc=html.escape
 cards="".join(f'<article><img loading="lazy" src="{f["file"]}"><b>{stamp(f["time"])}</b><small>Escena {f["scene"] if f["scene"] is not None else "?"}</small><p>{esc(" ".join(segments[i]["text"] for i in f["speech"]))}</p></article>' for f in frames)
-trans="".join(f'<p><b>{stamp(s["start"])}-{stamp(s["end"])}</b> {esc(s["text"])}</p>' for s in segments)
-(out/"review.html").write_text(f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisi�n audiovisual</title><style>body{{font:15px/1.5 system-ui;background:#f3f0e9;color:#29251f;margin:0;padding:4vw}}main{{max-width:1400px;margin:auto}}section{{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}}article{{background:white;padding:12px}}img{{width:100%;display:block}}b,small{{display:block}}p{{max-width:90ch}}</style><main><h1>Revisi�n audiovisual</h1><p>{esc(a.source)} � {duration:.1f}s � {len(scenes)} escenas detectadas � {len(frames)} muestras � {esc(status)}</p><p>Evidencia autom�tica; interpretaci�n art�stica pendiente. Los tiempos de imagen son solicitados, no PTS verificados.</p><h2>Fotogramas sincronizados</h2><section>{cards}</section><h2>Transcripci�n</h2>{trans}<p><a href="evidence.json">Datos y limitaciones</a> � <a href="transcript.vtt">Subt�tulos</a></p></main></html>''',encoding="utf-8")
+trans="".join(f'<p><b>{stamp(s["start"])}–{stamp(s["end"])}</b> {esc(s["text"])}</p>' for s in segments)
+(out/"review.html").write_text(f'''<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión audiovisual</title><style>body{{font:15px/1.5 system-ui;background:#f3f0e9;color:#29251f;margin:0;padding:4vw}}main{{max-width:1400px;margin:auto}}section{{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}}article{{background:white;padding:12px}}img{{width:100%;display:block}}b,small{{display:block}}p{{max-width:90ch}}</style><main><h1>Revisión audiovisual</h1><p>{esc(a.source)} · {duration:.1f}s · {len(scenes)} escenas detectadas · {len(frames)} muestras · {esc(status)}</p><p>Evidencia automática; interpretación artística pendiente. Los tiempos de imagen son solicitados, no PTS verificados.</p><h2>Fotogramas sincronizados</h2><section>{cards}</section><h2>Transcripción</h2>{trans}<p><a href="evidence.json">Datos y limitaciones</a> · <a href="transcript.vtt">Subtítulos</a></p></main></html>''',encoding="utf-8")
 print(json.dumps({"out":str(out),"frames":len(frames),"scenes":len(scenes),"segments":len(segments),"language":language,"elapsed":report["elapsed_seconds"]},ensure_ascii=False))
