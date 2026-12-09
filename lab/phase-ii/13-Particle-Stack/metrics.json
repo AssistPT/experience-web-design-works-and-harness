@@ -1,0 +1,26 @@
+{
+  "counts": [
+    10000,
+    1450,
+    150
+  ],
+  "samples": 25,
+  "steps": 480,
+  "radius_ranges": [
+    [
+      0.00025,
+      0.0026
+    ],
+    [
+      0.0018,
+      0.009
+    ],
+    [
+      0.006,
+      0.024
+    ]
+  ],
+  "source": "ambientCG 3DBread007 CC0; reconstructed from prior work PC casting file",
+  "method": "surface area sample; shared erosion field; fixed-step forces with layer-dependent mass and drag; cached shape keys",
+  "limitations": "no collision solver; alpha cut is a surface effect, not solid fracture; cohort scale approximates individual release; no full volumetric dust simulation"
+}
