@@ -1,0 +1,107 @@
+[
+    {
+        "path":  "aperture-master.blend",
+        "sha256":  "81d44b582f48c164225e4cb86e3a2305b4e0820c1a86f4bfe04f00641f71279f",
+        "bytes":  9697844
+    },
+    {
+        "path":  "aperture.glb",
+        "sha256":  "555e829534494f025649f4a5c659d1475dd95ce8b2b157d6a5c6ace3fbb23053",
+        "bytes":  9240168
+    },
+    {
+        "path":  "aperture.py",
+        "sha256":  "d641879a50736211f6f20e15b1d52317e32fba5fcde864e104ad10bd7c06ac0e",
+        "bytes":  11626
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "47939a1a102f66129fcac9d79d8d7d058aff7d817b8cb51cf840606d37f89e76",
+        "bytes":  41957
+    },
+    {
+        "path":  "evidence/hero-clay.png",
+        "sha256":  "a2b4acea80ef99ecadb04392f8dae94b620955633a12e77b9fd9b65e531c2453",
+        "bytes":  721522
+    },
+    {
+        "path":  "evidence/hero-flat.png",
+        "sha256":  "45f59a238a44c316047c79d296989ba3b250083b960101a39a4600c5c86dc273",
+        "bytes":  755672
+    },
+    {
+        "path":  "evidence/hero-pbr.png",
+        "sha256":  "c42d2bca664aca2d2b3efd15fab6393bf408334e2f2aade14c041fd64a116c8f",
+        "bytes":  837896
+    },
+    {
+        "path":  "evidence/joint-macro.png",
+        "sha256":  "f007bf9ab913fffecba5c186f7695fc77be8a513cebd23fc240570e712b61d31",
+        "bytes":  933757
+    },
+    {
+        "path":  "evidence/joint-wireframe.png",
+        "sha256":  "1469d661b627b5914fca82705aa2663d1ac6b3324884827002d89861855cb569",
+        "bytes":  879086
+    },
+    {
+        "path":  "evidence/metrics.json",
+        "sha256":  "c6cfbefff271c534c026fafd5fdf70662ccf5c50c106157de054fbe04aa53556",
+        "bytes":  2799
+    },
+    {
+        "path":  "source/Marble020_Color.jpg",
+        "sha256":  "7def86aed75f334b98f9399a3730372930460d08cc264407051a4768290a7860",
+        "bytes":  1199702
+    },
+    {
+        "path":  "source/Marble020_NormalGL.jpg",
+        "sha256":  "c8808a89d313ef7dff9a496adc9f0da5295c8300beb3b22c0fc9591d0f3d514d",
+        "bytes":  340549
+    },
+    {
+        "path":  "source/Marble020_Roughness.jpg",
+        "sha256":  "d839d288b0f528005f0e84cc99696dcbd6ec8adca63ebf4ac28c8b897cd22832",
+        "bytes":  244126
+    },
+    {
+        "path":  "source/Metal063_Color.jpg",
+        "sha256":  "d4122954971c26b529614f39fb12310de00005d44ce103430c35132f61fca077",
+        "bytes":  1259638
+    },
+    {
+        "path":  "source/Metal063_Metalness.jpg",
+        "sha256":  "1bd888a9fa307197fd5eaaa883561cfd8350ae634fce0d378e83b8e05632daf8",
+        "bytes":  737142
+    },
+    {
+        "path":  "source/Metal063_NormalGL.jpg",
+        "sha256":  "51e521e2fafd01387216b52fce315e2f094a1fa6efab77a92e2c79870bb2df01",
+        "bytes":  343987
+    },
+    {
+        "path":  "source/Metal063_Roughness.jpg",
+        "sha256":  "e83993283739d0a5d350ecd15cf82969aa59ec6e2293bcc6a14aea8a92ba283d",
+        "bytes":  731180
+    },
+    {
+        "path":  "source/studio.hdr",
+        "sha256":  "f6a989f89432eb4eee3191364a9c1ceed195c4ec3544173a3c04fd96cb91d0ba",
+        "bytes":  1508872
+    },
+    {
+        "path":  "source/Travertine004_Color.jpg",
+        "sha256":  "0bf6e7bfd91144d8ed889bb860bd2779e93cf4465b6ddd6d6d9e304222f482d2",
+        "bytes":  1051013
+    },
+    {
+        "path":  "source/Travertine004_NormalGL.jpg",
+        "sha256":  "87280dc285f984064ff032a4c52fa5daba8ef02b9dedd48e98292291fe7e2875",
+        "bytes":  332985
+    },
+    {
+        "path":  "source/Travertine004_Roughness.jpg",
+        "sha256":  "ea11172d0a310f8a60461aa317227bfd96cf2884906f134e1f54d75df188afbf",
+        "bytes":  246921
+    }
+]

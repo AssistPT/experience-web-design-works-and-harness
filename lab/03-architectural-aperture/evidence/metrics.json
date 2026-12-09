@@ -1,0 +1,119 @@
+{
+  "objects": 18,
+  "triangles_evaluated": 76810,
+  "nonmanifold_edges_evaluated": 0,
+  "arch_path_metres": 6.304424506661589,
+  "materials": [
+    "Marble020_Color.jpg",
+    "Marble020_NormalGL.jpg",
+    "Marble020_Roughness.jpg",
+    "Metal063_Color.jpg",
+    "Metal063_Metalness.jpg",
+    "Metal063_NormalGL.jpg",
+    "Metal063_Roughness.jpg",
+    "Travertine004_Color.jpg",
+    "Travertine004_NormalGL.jpg",
+    "Travertine004_Roughness.jpg"
+  ],
+  "glb_bytes": 9240168,
+  "renders": [
+    "hero-pbr",
+    "hero-flat",
+    "hero-clay",
+    "joint-macro",
+    "joint-wireframe"
+  ],
+  "objects_detail": [
+    {
+      "name": "Stone segment 01",
+      "triangles": 4078,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 02",
+      "triangles": 4188,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 03",
+      "triangles": 3528,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 04",
+      "triangles": 3528,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 05",
+      "triangles": 3528,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 06",
+      "triangles": 3528,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 07",
+      "triangles": 3528,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 08",
+      "triangles": 4188,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Stone segment 09",
+      "triangles": 4078,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Recessed continuous structural backing",
+      "triangles": 8572,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Outer bronze fascia",
+      "triangles": 12812,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Ventral bronze reveal",
+      "triangles": 11214,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Recessed opal line",
+      "triangles": 8540,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Bronze foot -1",
+      "triangles": 300,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Shadow joint under foot -1",
+      "triangles": 300,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Bronze foot 1",
+      "triangles": 300,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Shadow joint under foot 1",
+      "triangles": 300,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "Floating architectural sample plinth",
+      "triangles": 300,
+      "nonmanifold_edges": 0
+    }
+  ],
+  "limitations": "original procedural fabricated profile, not actual manufacturing drawings; no light bake yet; Blender bronze tint multiplier may not export; glTF parity not validated"
+}
