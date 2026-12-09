@@ -1,0 +1,33 @@
+{
+  "reimported_triangles": 7920,
+  "reimported_vertices": 4159,
+  "normal_map_nodes": 1,
+  "textures": [
+    {
+      "name": "Baked kernel base color.001",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "Baked kernel tangent normal.001",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "portrait": {
+    "silhouette_iou": 0.9951710005877401,
+    "foreground_channel_mae": 0.012564304284751415,
+    "pixel_domain": "Blender loaded PNG float channels, not perceptual quality score"
+  },
+  "macro": {
+    "silhouette_iou": 0.9982986724024738,
+    "foreground_channel_mae": 0.016529686748981476,
+    "pixel_domain": "Blender loaded PNG float channels, not perceptual quality score"
+  },
+  "scope": "Blender round-trip, identical camera and lights; no browser or mobile validation",
+  "note": "alpha masks exclude optional brush hairs; differences include simplified roughness and unsupported subsurface in GLB"
+}

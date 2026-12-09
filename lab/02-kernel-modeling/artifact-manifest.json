@@ -15,14 +15,54 @@
         "bytes":  10810
     },
     {
+        "path":  "verify-export.py",
+        "sha256":  "10fce95a182f71dc6f614583439b27a28978a38207a18f51811855b4e76493d7",
+        "bytes":  3603
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "abf9e1d81dcdd5f1327cebec05662f7077eee03a5269477c6a21779aa2443c6d",
+        "bytes":  36353
+    },
+    {
+        "path":  "evidence/controlled-glb.png",
+        "sha256":  "427cdf77aa602501c91a779d2989fa50f8588f64ac5385d738b369fd8972cc41",
+        "bytes":  217613
+    },
+    {
+        "path":  "evidence/controlled-master.png",
+        "sha256":  "4f4e49f35637fa4fdb5f6d2504bd6bb10d9b43b71d3b27911a1acfd5b5dd514b",
+        "bytes":  219476
+    },
+    {
         "path":  "evidence/dorsal-clay.png",
         "sha256":  "c4498fd801a63c00ddaa9b21fb880d49d579145b1d0b5e7097f135d6f4099266",
         "bytes":  609693
     },
     {
+        "path":  "evidence/export-contact.jpg",
+        "sha256":  "879b611808406c405d2dd77a2063e63691b99d6590513d9f488a37c079695d3d",
+        "bytes":  34597
+    },
+    {
+        "path":  "evidence/export-review.json",
+        "sha256":  "e4fd3da7498da1d43a7a27bbf15ea3c8c84f23232937aa6d20c2609b1ae6d0a2",
+        "bytes":  988
+    },
+    {
         "path":  "evidence/low-beauty.png",
         "sha256":  "d0ef666e0d8faa0636571fda157149314e6c6b87e29b54e410064156716b7385",
         "bytes":  635195
+    },
+    {
+        "path":  "evidence/macro-glb.png",
+        "sha256":  "21a660e394988db1c4aa96d3cec8ae8ba8bf15b236f2fbf763435f8f52d72ab6",
+        "bytes":  520730
+    },
+    {
+        "path":  "evidence/macro-master.png",
+        "sha256":  "f246e608c537e0ab39f411651889d10149a95592b0be00119a48c3f2bc9e5185",
+        "bytes":  523490
     },
     {
         "path":  "evidence/master-beauty.png",
@@ -38,6 +78,11 @@
         "path":  "evidence/metrics.json",
         "sha256":  "2e0e53e53afad951acaa71c4cc390f8b1b0d519c7bc7614337ec12214d708042",
         "bytes":  764
+    },
+    {
+        "path":  "evidence/wireframe-glb.png",
+        "sha256":  "e621162c3f1aacc9c33d417194d65765513907e3a016c815dc1cf31555d2952e",
+        "bytes":  247893
     },
     {
         "path":  "maps/kernel_color.png",
