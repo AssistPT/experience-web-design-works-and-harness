@@ -1,6 +1,6 @@
 {
     "name":  "Creative Design Harness",
-    "version":  "1.5.1-experimental",
+    "version":  "1.5.2-experimental",
     "date":  "2026-12-08",
     "required":  [
                      "README.md",
@@ -36,6 +36,8 @@
                      "skills/hallmark/SKILL.md",
                      "skills/hallmark/UPSTREAM-COMMIT.txt",
                      "skills/hallmark/UPSTREAM-LICENSE.txt",
-                     "skills/hallmark/scripts/sloplint.mjs"
+                     "skills/hallmark/scripts/sloplint.mjs",
+                     "protocols/DCC-FIRST.md",
+                     "research/DCC-PRODUCTION-RESEARCH.md"
                  ]
 }

@@ -34,7 +34,10 @@ Read protocols/CREATIVE-TRANSFER.md first. No application build before concept r
 Read protocols/AUDIOVISUAL-INTELLIGENCE.md before analyzing video references. Use synchronized evidence and transfer cards; retain all v1.4 approval gates. No auto artistic approval or publication.
 
 ## Pan Trillizos — creative reference gate (2026-12-08)
-Before any creative iteration, read the living ../CREATIVE-QUALITY-GATES.md protocol and review the latest user feedback. Atlas III is a preserved milestone; Materia III's organic brown tunnel is rejected aesthetically, not technically. Apply the benchmark, semantic-association, content and full-journey review gates before implementation. Compare actual visual references, and record loading or access failures rather than claiming a complete inspection.
+Read protocols/CREATIVE-QUALITY-GATES.md before any new creative iteration. Treat Atlas III as a preserved milestone; reject Materia III organic brown tunnel art direction but preserve its spatial technology. Actual visual comparison and recorded limitations are required.
 
 ## Active design skills (2026-12-08)
 Read protocols/DESIGN-SKILLS.md. Hallmark replaces Taste Code / Taste Skill for new creative work; Frontend Design and Impeccable remain. For Hallmark load skills/hallmark/SKILL.md and applicable references. Do not apply a template or redesign to an accepted milestone without authorization.
+
+## DCC-first execution (2026-12-08)
+For new projects classify creative-review.medium. For immersive-3d, read protocols/DCC-FIRST.md and research/DCC-PRODUCTION-RESEARCH.md, complete assetLab evidence before concept receipt. Run creative-gate.mjs concept/authorize/verify and existing tests. Do not begin full candidate code before receipts and recorded direction authorization. Existing versions remain unchanged.
