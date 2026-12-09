@@ -1,0 +1,18 @@
+{
+  "scene": "Threshold / grain to material gallery",
+  "frames": [
+    1,
+    22,
+    42,
+    61,
+    81,
+    101,
+    121
+  ],
+  "particles": 10500,
+  "cohorts": 6,
+  "cache_states": 41,
+  "source": "own kernel master; sourced Poly Haven croissant relief; ambientCG maps CC0",
+  "method": "world-space spatial surface erosion and staggered trajectories; physical gallery meshes, lighting cues, single camera",
+  "limitations": "trajectories authored, not physics solver; cohort mean radius scaling approximates release; no collision or runtime verification; illustrative product not brand asset"
+}
