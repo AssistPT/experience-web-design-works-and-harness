@@ -1,0 +1,18 @@
+{
+  "blades": 12,
+  "method": "curved authored profiles, solidify, beveled edges, individual keyframed hinges",
+  "limitations": "no interference or structural analysis; abstract kinetic sculpture, not fabricated mechanism",
+  "frames": [
+    1,
+    31,
+    61,
+    91,
+    121
+  ],
+  "resolution": [
+    720,
+    450
+  ],
+  "render_engine": "CYCLES",
+  "status": "experimental; not artistically accepted"
+}
