@@ -1,0 +1,157 @@
+[
+    {
+        "path":  "site/index.html",
+        "sha256":  "72a9582125b7ee3b87c28bfacaf19e61e47c62787c0b1badc920cee1efdd69c5",
+        "bytes":  1242
+    },
+    {
+        "path":  "site/main.js",
+        "sha256":  "fb7a2cce917cf6e3223a1bbc164024b9aa7dabb7900666cfd191d4a8e8c1faa3",
+        "bytes":  4943
+    },
+    {
+        "path":  "site/assets/camera.json",
+        "sha256":  "251b40aceaa47fc9b615b69b3756642e0a74bb27e17b3266227e69a649a92fe9",
+        "bytes":  16338
+    },
+    {
+        "path":  "site/assets/irradiance.exr",
+        "sha256":  "6f1c0d21e5a7c158ee147117a606fbf4b2590d969c4e1e5f898a35aad3fc0b3c",
+        "bytes":  12599632
+    },
+    {
+        "path":  "site/assets/lightmap-proxy.glb",
+        "sha256":  "a657e01239507fdfb3ad950d0ce7284ec757babd52699ae7c2a2afc222924c1a",
+        "bytes":  1922196
+    },
+    {
+        "path":  "site/assets/lightmap.json",
+        "sha256":  "1b335e7569d393a5be1e7d25d6268a0798b09f8f1e352a05cc2f836860c12962",
+        "bytes":  828
+    },
+    {
+        "path":  "site/assets/positions.f32",
+        "sha256":  "49b0649734bd9b40d98cadadf59e400029f10d4c119df1e0b4c453ecd8e41c57",
+        "bytes":  2952000
+    },
+    {
+        "path":  "dist/index.html",
+        "sha256":  "8c6e1dedfb40f0afb23aa1508f3869fd4ae87f3e643556caf2deaa43add17658",
+        "bytes":  1273
+    },
+    {
+        "path":  "dist/assets/camera.json",
+        "sha256":  "251b40aceaa47fc9b615b69b3756642e0a74bb27e17b3266227e69a649a92fe9",
+        "bytes":  16338
+    },
+    {
+        "path":  "dist/assets/index-gROSP3ze.js",
+        "sha256":  "c111facb85b97f457ae7804bc5b00466ac1872c7e307a2aedfc62463cc93bc88",
+        "bytes":  658015
+    },
+    {
+        "path":  "dist/assets/irradiance.exr",
+        "sha256":  "6f1c0d21e5a7c158ee147117a606fbf4b2590d969c4e1e5f898a35aad3fc0b3c",
+        "bytes":  12599632
+    },
+    {
+        "path":  "dist/assets/lightmap-proxy.glb",
+        "sha256":  "a657e01239507fdfb3ad950d0ce7284ec757babd52699ae7c2a2afc222924c1a",
+        "bytes":  1922196
+    },
+    {
+        "path":  "dist/assets/lightmap.json",
+        "sha256":  "1b335e7569d393a5be1e7d25d6268a0798b09f8f1e352a05cc2f836860c12962",
+        "bytes":  828
+    },
+    {
+        "path":  "dist/assets/positions.f32",
+        "sha256":  "49b0649734bd9b40d98cadadf59e400029f10d4c119df1e0b4c453ecd8e41c57",
+        "bytes":  2952000
+    },
+    {
+        "path":  "evidence/1100-light-false.png",
+        "sha256":  "449af37748bd29c492618904ced0d2ed119756d34051312f67ca528d39b82122",
+        "bytes":  7651
+    },
+    {
+        "path":  "evidence/1100-light-true.png",
+        "sha256":  "9662d0f743628d1144ac6d2bc2f2dc23b995f57e67a0effd4481b19fa8ab2ec7",
+        "bytes":  124841
+    },
+    {
+        "path":  "evidence/1100-motion-0.25.png",
+        "sha256":  "e4c5a2ab2bd5d2804261ecec612d6390b92f5c31ceb62b927e3576edc1f298e6",
+        "bytes":  212441
+    },
+    {
+        "path":  "evidence/1100-motion-0.5.png",
+        "sha256":  "d8861408a8b7fbd0f0df2b847e566503e28a8a798619cc53689fe6fc7b9ecb16",
+        "bytes":  186070
+    },
+    {
+        "path":  "evidence/1100-motion-0.75.png",
+        "sha256":  "6495705b18cecf8cc1f3f9235120d299b9b11df32f7346acc00d70a475c1e1c8",
+        "bytes":  171638
+    },
+    {
+        "path":  "evidence/1100-motion-0.png",
+        "sha256":  "9dff38df370a13a824e4daeed76e99329fbad22dfcf8599dd76ec67f7d468853",
+        "bytes":  233569
+    },
+    {
+        "path":  "evidence/1100-motion-1.png",
+        "sha256":  "37b18ed74f49c12ed469f81107ae5cf2f6e310acbe9ac5ece7d86d3fb8c0d501",
+        "bytes":  163391
+    },
+    {
+        "path":  "evidence/390-light-false.png",
+        "sha256":  "b599029d864ec5dcccd2356f29a1114ec6b312a39223b27d4b1b4584bf0ba91c",
+        "bytes":  4644
+    },
+    {
+        "path":  "evidence/390-light-true.png",
+        "sha256":  "d0b1ac6bf474c245f7fa01c8cc6afddf5ecf8d7e73ce497bcef67ddc3f2d2165",
+        "bytes":  23289
+    },
+    {
+        "path":  "evidence/390-motion-0.25.png",
+        "sha256":  "8938426f8ef7198f37f834b1f187909b26ef472e15a494f6919e425b0ab1929f",
+        "bytes":  34521
+    },
+    {
+        "path":  "evidence/390-motion-0.5.png",
+        "sha256":  "29f0dab01da9432f9da3331a098fa2bcf8387d887330ff1ee9ab62000b82584e",
+        "bytes":  36278
+    },
+    {
+        "path":  "evidence/390-motion-0.75.png",
+        "sha256":  "287ba5422d262f1a33185aaec97f9f1a35cfd4875de76dbf36b8eed16df94726",
+        "bytes":  34361
+    },
+    {
+        "path":  "evidence/390-motion-0.png",
+        "sha256":  "ab95f145f1196a53f8f0fd354cc844229cac401e5b327786e8340554f7742fd1",
+        "bytes":  38424
+    },
+    {
+        "path":  "evidence/390-motion-1.png",
+        "sha256":  "b2084b2a6abc377781e0e78fe053f3f5a70d34b30b62fc8cf8a6fe98e7bcfbb8",
+        "bytes":  33058
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "648c35998030822d2b2b37a291aad4b3e2f00ff07e685425558540e5e3e08bac",
+        "bytes":  57025
+    },
+    {
+        "path":  "evidence/light-uv-failure.png",
+        "sha256":  "ecf7e855ece34d6a75a84533f659a9ce4239817cbf6f053de83f3a031e42c027",
+        "bytes":  58767
+    },
+    {
+        "path":  "evidence/qa.json",
+        "sha256":  "45ce0e786b83dbaceeedf7a9bcc5a2fccf0ee2512b11ac66dd786d23e7522c9f",
+        "bytes":  4651
+    }
+]

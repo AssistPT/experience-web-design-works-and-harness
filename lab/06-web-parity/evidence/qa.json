@@ -1,0 +1,222 @@
+[
+  {
+    "width": 1100,
+    "exact": true,
+    "reversible": true,
+    "interruptible": true,
+    "webgl": true,
+    "errors": [],
+    "states": [
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.25,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.5,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.75,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 1,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.75,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.5,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.25,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      }
+    ],
+    "passed": true
+  },
+  {
+    "width": 390,
+    "exact": true,
+    "reversible": true,
+    "interruptible": true,
+    "webgl": true,
+    "errors": [],
+    "states": [
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.25,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.5,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.75,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 1,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.75,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.5,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0.25,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      },
+      {
+        "ready": true,
+        "mode": "motion",
+        "progress": 0,
+        "particles": 6000,
+        "frames": 41,
+        "drawCalls": 1,
+        "triangles": 120000,
+        "webgl": true,
+        "baked": false
+      }
+    ],
+    "passed": true
+  }
+]
