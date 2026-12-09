@@ -1,0 +1,52 @@
+[
+    {
+        "path":  "kernel-low.glb",
+        "sha256":  "080f3fb93d17420bad60701f5d52dac674cb30e8291a39a3b0adeb625bc606f4",
+        "bytes":  3621836
+    },
+    {
+        "path":  "kernel-master.blend",
+        "sha256":  "ded5be2f3ae716ba3b8082cc3fe659297bb0a9279bccc86058177782cf216be6",
+        "bytes":  10281329
+    },
+    {
+        "path":  "kernel.py",
+        "sha256":  "8c5a64ffe30174a6c46a0075c89ccc437a37d2fc052c08cb064e5ff725dff8f2",
+        "bytes":  10810
+    },
+    {
+        "path":  "evidence/dorsal-clay.png",
+        "sha256":  "c4498fd801a63c00ddaa9b21fb880d49d579145b1d0b5e7097f135d6f4099266",
+        "bytes":  609693
+    },
+    {
+        "path":  "evidence/low-beauty.png",
+        "sha256":  "d0ef666e0d8faa0636571fda157149314e6c6b87e29b54e410064156716b7385",
+        "bytes":  635195
+    },
+    {
+        "path":  "evidence/master-beauty.png",
+        "sha256":  "9738f79f28f5d8df2aec30b305860d0d5f360cb75255845ccbfcc88f80f20c8f",
+        "bytes":  635846
+    },
+    {
+        "path":  "evidence/master-clay.png",
+        "sha256":  "221c9a9e3176af2ac6074ad189f33d0d330aff03a39ef02dcf851ccba71446e6",
+        "bytes":  597449
+    },
+    {
+        "path":  "evidence/metrics.json",
+        "sha256":  "2e0e53e53afad951acaa71c4cc390f8b1b0d519c7bc7614337ec12214d708042",
+        "bytes":  764
+    },
+    {
+        "path":  "maps/kernel_color.png",
+        "sha256":  "f753f1c4ab24c4b8c2d2f5fe000c05c0b6d8d8faa3896896d1f483972d148591",
+        "bytes":  1245027
+    },
+    {
+        "path":  "maps/kernel_normal.png",
+        "sha256":  "ddccf4abc2741176b783271fc31c52ef9da2bae2865e1f21dca016ce0ab6bc4e",
+        "bytes":  2194513
+    }
+]

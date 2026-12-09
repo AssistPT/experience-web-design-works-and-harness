@@ -1,0 +1,24 @@
+{
+  "reference": "FAO Botany of the wheat plant; artistic approximation, not measured scan",
+  "units": "enlarged art-study dimensions, not physical wheat size",
+  "master": {
+    "vertices": 57090,
+    "triangles": 114176,
+    "nonmanifold_edges": 0,
+    "uv_layers": 1
+  },
+  "optimized": {
+    "vertices": 3962,
+    "triangles": 7920,
+    "nonmanifold_edges": 0,
+    "uv_layers": 1
+  },
+  "maps": [
+    "1024 tangent normal selected-to-active",
+    "1024 diffuse color only"
+  ],
+  "glb_bytes": 3621836,
+  "optional_brush": "master render only; omitted from low GLB",
+  "quality": "pending human visual evaluation",
+  "limitations": "procedural authored mesh, not hand-sculpted or scan; roughness constant in low; no runtime parity yet"
+}
