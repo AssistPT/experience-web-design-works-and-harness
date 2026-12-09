@@ -1,0 +1,20 @@
+{
+  "points": 4800,
+  "cache_states": 21,
+  "endpoint_rms": 0.01995237915621411,
+  "method": "area-weighted source mesh, angular ordering, fixed-step rotational/repulsive/damped attraction field",
+  "limitations": "no collisions; target is abstract ring, not a physical substance; five stills only",
+  "frames": [
+    1,
+    31,
+    61,
+    91,
+    121
+  ],
+  "resolution": [
+    720,
+    450
+  ],
+  "render_engine": "CYCLES",
+  "status": "experimental; not artistically accepted"
+}

@@ -1,0 +1,3 @@
+# 07-Metamorphosis
+4,800 particles sampled from the authored kernel, fixed-step damped attraction and rotational/repulsive field; 21 cached states. Five Cycles frames. The ring forms without the previous horizontal banding, but uniformly sized granular particles read like pebbles, silhouette starts abstract rather than solid, and endpoint density is uneven. No collisions, volumetric scattering or continuous playback verification. Not an artistic pass.
+Reproduction: in the local Phase-II folder, run Blender 4.5.13 LTS with --python phase2.py -- 1. Script expects Phase-II next to prior lab folders 01-Food-Lookdev and 02-Kernel-Modeling. Full .blend, cache and renders local; hashes and contact sheet committed. No product implementation or deployment.
