@@ -1,0 +1,70 @@
+{
+  "states": [
+    {
+      "frame": 1,
+      "vertices": 25034,
+      "faces": 50000,
+      "cap_faces": 0,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5467664001061584
+    },
+    {
+      "frame": 31,
+      "vertices": 23018,
+      "faces": 43358,
+      "cap_faces": 956,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.4812424014596277
+    },
+    {
+      "frame": 41,
+      "vertices": 18263,
+      "faces": 33565,
+      "cap_faces": 1199,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.36345254617876205
+    },
+    {
+      "frame": 51,
+      "vertices": 13192,
+      "faces": 23498,
+      "cap_faces": 1241,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.23275950783608498
+    },
+    {
+      "frame": 61,
+      "vertices": 7830,
+      "faces": 12909,
+      "cap_faces": 1088,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.1050577828269829
+    },
+    {
+      "frame": 71,
+      "vertices": 2879,
+      "faces": 3763,
+      "cap_faces": 521,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.015623161674913802
+    },
+    {
+      "frame": 81,
+      "vertices": 0,
+      "faces": 0,
+      "cap_faces": 0,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0
+    },
+    {
+      "frame": 121,
+      "vertices": 0,
+      "faces": 0,
+      "cap_faces": 0,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0
+    }
+  ],
+  "method": "exact solid Boolean intersection; procedural relief and porous material, not measured bread interior or physical fracture",
+  "source": "ambientCG 3DBread007 CC0 scan, previous particle-lookdev master"
+}
