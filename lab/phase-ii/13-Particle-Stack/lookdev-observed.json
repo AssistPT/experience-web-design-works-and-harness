@@ -1,0 +1,17 @@
+﻿{
+    "camera":  "keyframed cloud tracking",
+    "volume":  "Points to Volume reconstructed density from microdust; not a fluid solver",
+    "samples":  16,
+    "frames":  [
+                   "lookdev-001.png",
+                   "lookdev-031.png",
+                   "lookdev-061.png"
+               ],
+    "status":  "high resolution pass interrupted due to cost on work PC, completed frames retained",
+    "limitations":  "hollow shader-cut edge, incomplete plume framing, no runtime parity",
+    "resolution":  [
+                       768,
+                       432
+                   ],
+    "fragment":  "elongated faceted instances"
+}
