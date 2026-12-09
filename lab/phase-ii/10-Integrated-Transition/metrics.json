@@ -1,0 +1,20 @@
+{
+  "points": 4800,
+  "blades": 12,
+  "endpoint_rms": 0.01995237915621411,
+  "method": "single 3D space, cached world-space particles, keyframed blade geometry and continuous camera passage; no 2D crossfade",
+  "limitations": "abstract proof only; no brand narrative or runtime validation; clearance not independently measured",
+  "frames": [
+    1,
+    31,
+    61,
+    91,
+    121
+  ],
+  "resolution": [
+    720,
+    450
+  ],
+  "render_engine": "CYCLES",
+  "status": "experimental; not artistically accepted"
+}

@@ -1,0 +1,47 @@
+[
+    {
+        "path":  "integrated-shot.blend",
+        "sha256":  "365d3a1c89406d43304a116fa2dca5c94bbf36cc49993f0b6282b6b591f77416",
+        "bytes":  5620695
+    },
+    {
+        "path":  "metrics.json",
+        "sha256":  "21eed71cb30d4102501b064ae4f902d560cb50222bd2ffcd91568f6660c44a20",
+        "bytes":  530
+    },
+    {
+        "path":  "particle-cache.npy",
+        "sha256":  "361f4d69a24b2465e41c39bc5bf6631cadafc77b18beef44697ba6602eb01d3e",
+        "bytes":  1209728
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "3592116fe396f2878bc8ad19835890b883b09d914ff1b26de5b02aea9c3af133",
+        "bytes":  42267
+    },
+    {
+        "path":  "evidence/frame-001.png",
+        "sha256":  "565962b7b82cf52d8589facadcdabb713927eb23745f5245e15e1f8bdcc3b12b",
+        "bytes":  351717
+    },
+    {
+        "path":  "evidence/frame-031.png",
+        "sha256":  "3ffd8f39534f38121d2f95bac8a936f6438ecc24538642e41d6ae29306d21cdc",
+        "bytes":  490877
+    },
+    {
+        "path":  "evidence/frame-061.png",
+        "sha256":  "10304947f6bfa7c61c9d6fcb30e81bae44121c8948dd1df021af9a87a969b8b0",
+        "bytes":  565151
+    },
+    {
+        "path":  "evidence/frame-091.png",
+        "sha256":  "2b9356a1748fa296778cb3b0e093bf762d1244e8004f9c778ab1008758de950f",
+        "bytes":  268072
+    },
+    {
+        "path":  "evidence/frame-121.png",
+        "sha256":  "18fe597b3282dbdb0c28283f0053d8e49a5240405df3ad19d9dc8b870cebb053",
+        "bytes":  235615
+    }
+]
