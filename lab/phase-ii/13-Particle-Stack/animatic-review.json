@@ -1,0 +1,146 @@
+{
+  "rendered_frames": [
+    1,
+    16,
+    31,
+    46,
+    61,
+    76,
+    91,
+    106,
+    121
+  ],
+  "resolution": [
+    384,
+    216
+  ],
+  "projection_samples": [
+    {
+      "frame": 1,
+      "active_samples": 0,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 6,
+      "active_samples": 0,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 11,
+      "active_samples": 0,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 16,
+      "active_samples": 0,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 21,
+      "active_samples": 77,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 26,
+      "active_samples": 574,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 31,
+      "active_samples": 1375,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 36,
+      "active_samples": 2496,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 41,
+      "active_samples": 3643,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 46,
+      "active_samples": 4782,
+      "inside_frame_fraction": 1.0
+    },
+    {
+      "frame": 51,
+      "active_samples": 5975,
+      "inside_frame_fraction": 0.9994979079497908
+    },
+    {
+      "frame": 56,
+      "active_samples": 7107,
+      "inside_frame_fraction": 0.9966230476994512
+    },
+    {
+      "frame": 61,
+      "active_samples": 8296,
+      "inside_frame_fraction": 0.9892719382835101
+    },
+    {
+      "frame": 66,
+      "active_samples": 9433,
+      "inside_frame_fraction": 0.9761475670518392
+    },
+    {
+      "frame": 71,
+      "active_samples": 10353,
+      "inside_frame_fraction": 0.9552786631894137
+    },
+    {
+      "frame": 76,
+      "active_samples": 11235,
+      "inside_frame_fraction": 0.9263907432131732
+    },
+    {
+      "frame": 81,
+      "active_samples": 11569,
+      "inside_frame_fraction": 0.8977439709568675
+    },
+    {
+      "frame": 86,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8754310344827586
+    },
+    {
+      "frame": 91,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8649137931034483
+    },
+    {
+      "frame": 96,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.866551724137931
+    },
+    {
+      "frame": 101,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8737931034482759
+    },
+    {
+      "frame": 106,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8723275862068965
+    },
+    {
+      "frame": 111,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8607758620689655
+    },
+    {
+      "frame": 116,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.8313793103448276
+    },
+    {
+      "frame": 121,
+      "active_samples": 11600,
+      "inside_frame_fraction": 0.7771551724137931
+    }
+  ],
+  "min_inside_fraction": 0.7771551724137931,
+  "scope": "sampled preview, not continuous 30fps playback; projection uses cached center positions and individual visibility, rendered cohort activation is approximate"
+}

@@ -1,0 +1,132 @@
+[
+    {
+        "path":  "animatic-review.json",
+        "sha256":  "93f58c1747d5be55560ff94264327e5a91d160e6fa627a220c1b6f51193f4bf7",
+        "bytes":  3181
+    },
+    {
+        "path":  "baseline.py",
+        "sha256":  "505978cdca2e6d9a537ae92626df7a76c1240064f80b866ed58b6f837b43ba38",
+        "bytes":  9262
+    },
+    {
+        "path":  "lookdev-observed.json",
+        "sha256":  "f8a1bca9feff8af60983a042d571c31f84edbb82538f59151755b0f5e0267b40",
+        "bytes":  664
+    },
+    {
+        "path":  "lookdev.py",
+        "sha256":  "337cae9b653e296ab40bd0f35c7779d9f76a44097ea285fe715c83af25849b12",
+        "bytes":  4794
+    },
+    {
+        "path":  "metrics.json",
+        "sha256":  "cf1782ab89663f8bf827bb1e415c4388102fed5eb1db51063b015f00d045ecfd",
+        "bytes":  641
+    },
+    {
+        "path":  "particle-baseline.blend",
+        "sha256":  "6f70b1364b0e69f0e909a64113a194ab02d556e5b69c00b9cf2e80c24d4edefb",
+        "bytes":  17899074
+    },
+    {
+        "path":  "particle-cache.npz",
+        "sha256":  "3902304eb55e648c79f1b9ca8e9185459dd07d3d56cfd3b8e24da2934c75b259",
+        "bytes":  3478391
+    },
+    {
+        "path":  "particle-lookdev.blend",
+        "sha256":  "1bc60bfa0dfa589cef171beba3e702c20f75990cc8c4060f209fd2b749de1a04",
+        "bytes":  17959115
+    },
+    {
+        "path":  "review.py",
+        "sha256":  "8551e231a4df2fa91485531f33f6c4dbaef6dc87bef8c8c8f3d3fdcea7dfaf01",
+        "bytes":  1612
+    },
+    {
+        "path":  "animatic/frame-001.png",
+        "sha256":  "f5b568aa16b3398dca834da00542cb88917a4165ca573ea6872f87018524d5fd",
+        "bytes":  90266
+    },
+    {
+        "path":  "animatic/frame-016.png",
+        "sha256":  "64e59817f7df339553b80ec3193a17b884bd69aaae9d82af7c27976c07e51fa0",
+        "bytes":  90266
+    },
+    {
+        "path":  "animatic/frame-031.png",
+        "sha256":  "5330558cbb02bb7cc331ab54f17cd39f0e436ffddbacf98770a2b741586ab08b",
+        "bytes":  92105
+    },
+    {
+        "path":  "animatic/frame-046.png",
+        "sha256":  "bf61b947e7ae7f1528bfa8494cf1823cd2e18182fa3e295f882db116a2b392e2",
+        "bytes":  102537
+    },
+    {
+        "path":  "animatic/frame-061.png",
+        "sha256":  "f088dd29abc0b768585d4c0608e1d59f1fce3021166a3062e0cb8e35ec71266c",
+        "bytes":  109396
+    },
+    {
+        "path":  "animatic/frame-076.png",
+        "sha256":  "53b7f4e2151b7d2ada65801499979cc512c9b1cb258e3f31e1abcc714810c82f",
+        "bytes":  112407
+    },
+    {
+        "path":  "animatic/frame-091.png",
+        "sha256":  "08dcdf082c5010af7df5c73e977bc2357d93962410808d32b57b5f295e5fd2ca",
+        "bytes":  113047
+    },
+    {
+        "path":  "animatic/frame-106.png",
+        "sha256":  "b501554854a5b89103e4cf216a0d8f101e8bff0fc2c71757d63e911b28a1a54d",
+        "bytes":  112650
+    },
+    {
+        "path":  "animatic/frame-121.png",
+        "sha256":  "cd0bd27e27f9526e9b14205c019b32c7b9408d76a78edda09113c2668bea848c",
+        "bytes":  112476
+    },
+    {
+        "path":  "evidence/animatic-contact.jpg",
+        "sha256":  "583f83b6e4884c9cd24d00b17e0cae99a66b9fbc27ce5643a68bf1fded5b68fe",
+        "bytes":  78868
+    },
+    {
+        "path":  "evidence/baseline-001.png",
+        "sha256":  "72eefc63717fbe58512a3b3147bc2b5ea794fae7c11a7efe935394e38957ff0a",
+        "bytes":  230725
+    },
+    {
+        "path":  "evidence/baseline-041.png",
+        "sha256":  "f2bb56a2e63f2c7e50cfd6fee72a8016836156544d11c7dbe112e1b15a2b58b3",
+        "bytes":  249258
+    },
+    {
+        "path":  "evidence/baseline-081.png",
+        "sha256":  "238671ff582d56df506df9846846ba98f26cc0a7e3beb7b8e3e8e213e5732ddb",
+        "bytes":  299151
+    },
+    {
+        "path":  "evidence/baseline-121.png",
+        "sha256":  "58c32369ed50e196d7078d1a56fdfe3226acf6a06c8649764444de41040c0ba7",
+        "bytes":  291660
+    },
+    {
+        "path":  "evidence/lookdev-001.png",
+        "sha256":  "970d4d6a231487bb8ebfa4ba7d39103127985192351ab5fe832fafe0748376cb",
+        "bytes":  352354
+    },
+    {
+        "path":  "evidence/lookdev-031.png",
+        "sha256":  "6616597e35ba5757ab12407783eb2a8494b575d4795418ec6024cee723c98d62",
+        "bytes":  359156
+    },
+    {
+        "path":  "evidence/lookdev-061.png",
+        "sha256":  "171801e4e6f41ef7fac59a2f1d9fdff341405203eca4b724b20fce7840534ef8",
+        "bytes":  420811
+    }
+]
