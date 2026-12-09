@@ -1,0 +1,32 @@
+[
+    {
+        "path":  "food-cinematic.blend",
+        "sha256":  "490c538c970a6dc63fcad9cea45791203b3ca1fd6846d4ebd3e97b7da5beef81",
+        "bytes":  10364238
+    },
+    {
+        "path":  "metrics.json",
+        "sha256":  "51ac76a688ca7e14af31f5b148f4afe9d49d263336d60df974a42027b58558c5",
+        "bytes":  470
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "8fa2c1a2eec1565f05dbaedaf8b23b5b1e5c79250373adfc8300d36224fd01fb",
+        "bytes":  27275
+    },
+    {
+        "path":  "evidence/frame-001.png",
+        "sha256":  "b4d4e1bafd7e932035342b5e06005740fd0296bd04bd18dafe2fb4c8e4e387cc",
+        "bytes":  579412
+    },
+    {
+        "path":  "evidence/frame-061.png",
+        "sha256":  "91696f758f970e7d35a554bb2f60491c349675b00844280cd6e9840077d885a9",
+        "bytes":  682491
+    },
+    {
+        "path":  "evidence/frame-121.png",
+        "sha256":  "cdfd8630e8a592069b9ca99ae238ad950fb97f6c2e0ee015b2037fbdc84ae1b5",
+        "bytes":  664655
+    }
+]

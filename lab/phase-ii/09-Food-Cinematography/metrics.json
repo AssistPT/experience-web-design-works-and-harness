@@ -1,0 +1,16 @@
+{
+  "source": "Poly Haven croissant CC0; existing relief adaptation, not company product",
+  "method": "actual displacement, calibrated raking light, authored focus and focal length",
+  "limitations": "not original scan or sculpt; extreme close detail must be reviewed; no export parity",
+  "frames": [
+    1,
+    61,
+    121
+  ],
+  "resolution": [
+    840,
+    560
+  ],
+  "render_engine": "CYCLES",
+  "status": "experimental; not artistically accepted"
+}
