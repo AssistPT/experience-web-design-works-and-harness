@@ -1,0 +1,980 @@
+{
+  "prior_min_121": 0.7472185135736538,
+  "new_min_121": 0.9971155579592572,
+  "new_min_25": 0.9971155579592572,
+  "final_relief_coverage": 1.0,
+  "guardrail": 0.95,
+  "passed": true,
+  "projection_max_error": 1.54695765752777e-07,
+  "scope": "all 121 integer frames; interpolated cache center/visibility, exact keyed camera curves cross-checked against Blender at 7 frames; not volume, occlusion, subframes or continuous playback",
+  "rows": [
+    {
+      "frame": 1,
+      "prior": null,
+      "coverage": null,
+      "lens": 52.000000000000014,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 2,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.994365692138686,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 3,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.97777557373048,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 4,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.95071411132814,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 5,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.91365432739259,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 6,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.867065429687514,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 7,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.811428070068374,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 8,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.74722290039064,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 9,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.67491912841798,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 10,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.59500122070314,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 11,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.507934570312514,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 12,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.41420745849611,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 13,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.31428527832033,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 14,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.208652496337905,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 15,
+      "prior": null,
+      "coverage": null,
+      "lens": 51.097778320312514,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 16,
+      "prior": null,
+      "coverage": null,
+      "lens": 50.982143402099624,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 17,
+      "prior": null,
+      "coverage": null,
+      "lens": 50.86222076416017,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 18,
+      "prior": null,
+      "coverage": null,
+      "lens": 50.73849487304689,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 19,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 50.61142730712892,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 20,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 50.481506347656264,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 21,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 50.34920501708986,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 22,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 50.215000152587905,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 23,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 50.07936477661134,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 24,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.94277954101564,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 25,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.80571365356447,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 26,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.66865158081056,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 27,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.53206253051759,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 28,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.39642715454103,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 29,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.26222229003908,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 30,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.12992095947267,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 31,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 49.000000000000014,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 32,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.87199783325197,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 33,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.74171447753908,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 34,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.60400009155275,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 35,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.453716278076186,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 36,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.28571701049806,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 37,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 48.094856262207045,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 38,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 47.8759994506836,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 39,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 47.62399673461915,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 40,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 47.33371353149415,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 41,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 47.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 42,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 46.61967849731446,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 43,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 46.19742965698243,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 44,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 45.73989486694337,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 45,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 45.253715515136726,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 46,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 44.745536804199226,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 47,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 44.22200012207032,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 48,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 43.68974685668946,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 49,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 43.1554298400879,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 50,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 42.62567901611329,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 51,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 42.10714340209962,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 52,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 41.60646057128907,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 53,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 41.1302833557129,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 54,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 40.685253143310554,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 55,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 40.277999877929695,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 56,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.915180206298835,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 57,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.6034278869629,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 58,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.34939193725587,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 59,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.159713745117195,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 60,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.041034698486335,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 61,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 62,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.007247924804695,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 63,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.027999877929695,
+      "translation": 0.009906418844614913,
+      "verified": 1.0
+    },
+    {
+      "frame": 64,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.06075286865235,
+      "translation": 0.03433016201751145,
+      "verified": 1.0
+    },
+    {
+      "frame": 65,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.10400009155274,
+      "translation": 0.08506880244622589,
+      "verified": 1.0
+    },
+    {
+      "frame": 66,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.15625000000001,
+      "translation": 0.17509433370860075,
+      "verified": 1.0
+    },
+    {
+      "frame": 67,
+      "prior": 0.9998955286251567,
+      "coverage": 1.0,
+      "lens": 39.21599960327149,
+      "translation": 0.31160114800567085,
+      "verified": 1.0
+    },
+    {
+      "frame": 68,
+      "prior": 0.9944757033248082,
+      "coverage": 1.0,
+      "lens": 39.281749725341804,
+      "translation": 0.4891029734802197,
+      "verified": 1.0
+    },
+    {
+      "frame": 69,
+      "prior": 0.9673196082350589,
+      "coverage": 1.0,
+      "lens": 39.352001190185554,
+      "translation": 0.6879974099162035,
+      "verified": 1.0
+    },
+    {
+      "frame": 70,
+      "prior": 0.9299001370667711,
+      "coverage": 1.0,
+      "lens": 39.42524719238282,
+      "translation": 0.8816101029409651,
+      "verified": 1.0
+    },
+    {
+      "frame": 71,
+      "prior": 0.8849608809040858,
+      "coverage": 1.0,
+      "lens": 39.50000000000001,
+      "translation": 1.0480065855654581,
+      "verified": 1.0
+    },
+    {
+      "frame": 72,
+      "prior": 0.8488427469282789,
+      "coverage": 1.0,
+      "lens": 39.574752807617195,
+      "translation": 1.1778437282573202,
+      "verified": 1.0
+    },
+    {
+      "frame": 73,
+      "prior": 0.810881311719769,
+      "coverage": 1.0,
+      "lens": 39.648002624511726,
+      "translation": 1.2743742460104994,
+      "verified": 1.0
+    },
+    {
+      "frame": 74,
+      "prior": 0.7804411228581845,
+      "coverage": 1.0,
+      "lens": 39.71825027465821,
+      "translation": 1.3475697296486122,
+      "verified": 1.0
+    },
+    {
+      "frame": 75,
+      "prior": 0.7603231597845601,
+      "coverage": 1.0,
+      "lens": 39.78400039672852,
+      "translation": 1.4075923066014886,
+      "verified": 1.0
+    },
+    {
+      "frame": 76,
+      "prior": 0.7472185135736538,
+      "coverage": 1.0,
+      "lens": 39.84375000000001,
+      "translation": 1.4580692571792861,
+      "verified": 1.0
+    },
+    {
+      "frame": 77,
+      "prior": 0.7543766578249337,
+      "coverage": 1.0,
+      "lens": 39.89599990844727,
+      "translation": 1.5082371828020096,
+      "verified": 1.0
+    },
+    {
+      "frame": 78,
+      "prior": 0.7555575236914357,
+      "coverage": 1.0,
+      "lens": 39.93925094604493,
+      "translation": 1.5576840754348034,
+      "verified": 1.0
+    },
+    {
+      "frame": 79,
+      "prior": 0.7529135423254133,
+      "coverage": 1.0,
+      "lens": 39.97200012207032,
+      "translation": 1.6056270877069179,
+      "verified": 1.0
+    },
+    {
+      "frame": 80,
+      "prior": 0.7551376146788991,
+      "coverage": 1.0,
+      "lens": 39.99275207519532,
+      "translation": 1.6516031293564126,
+      "verified": 1.0
+    },
+    {
+      "frame": 81,
+      "prior": 0.7566887293744756,
+      "coverage": 1.0,
+      "lens": 40.00000000000001,
+      "translation": 1.6955047154071639,
+      "verified": 1.0
+    },
+    {
+      "frame": 82,
+      "prior": 0.7685448681464617,
+      "coverage": 1.0,
+      "lens": 39.99275207519532,
+      "translation": 1.737324361615988,
+      "verified": 1.0
+    },
+    {
+      "frame": 83,
+      "prior": 0.7734520199550035,
+      "coverage": 1.0,
+      "lens": 39.97200012207032,
+      "translation": 1.7766843753429409,
+      "verified": 1.0
+    },
+    {
+      "frame": 84,
+      "prior": 0.7708551118544846,
+      "coverage": 1.0,
+      "lens": 39.93924713134766,
+      "translation": 1.8126136860242292,
+      "verified": 1.0
+    },
+    {
+      "frame": 85,
+      "prior": 0.7748286739910801,
+      "coverage": 1.0,
+      "lens": 39.89599990844727,
+      "translation": 1.8439896036643664,
+      "verified": 1.0
+    },
+    {
+      "frame": 86,
+      "prior": 0.7826861021475464,
+      "coverage": 1.0,
+      "lens": 39.84375000000001,
+      "translation": 1.8694663296834317,
+      "verified": 1.0
+    },
+    {
+      "frame": 87,
+      "prior": 0.7988636363636363,
+      "coverage": 1.0,
+      "lens": 39.78400039672852,
+      "translation": 1.8882676497724988,
+      "verified": 1.0
+    },
+    {
+      "frame": 88,
+      "prior": 0.815693215339233,
+      "coverage": 1.0,
+      "lens": 39.71825027465821,
+      "translation": 1.8998339346736792,
+      "verified": 1.0
+    },
+    {
+      "frame": 89,
+      "prior": 0.8251882097741483,
+      "coverage": 1.0,
+      "lens": 39.64799880981446,
+      "translation": 1.90321443587284,
+      "verified": 1.0
+    },
+    {
+      "frame": 90,
+      "prior": 0.8427656166577683,
+      "coverage": 1.0,
+      "lens": 39.574752807617195,
+      "translation": 1.8976157745014322,
+      "verified": 1.0
+    },
+    {
+      "frame": 91,
+      "prior": 0.8596851471594799,
+      "coverage": 1.0,
+      "lens": 39.50000000000001,
+      "translation": 1.868089402856968,
+      "verified": 1.0
+    },
+    {
+      "frame": 92,
+      "prior": 0.8927768409218663,
+      "coverage": 1.0,
+      "lens": 39.42524719238282,
+      "translation": 1.8093827383493302,
+      "verified": 1.0
+    },
+    {
+      "frame": 93,
+      "prior": 0.9188153823486076,
+      "coverage": 1.0,
+      "lens": 39.35199737548829,
+      "translation": 1.7062802063243314,
+      "verified": 1.0
+    },
+    {
+      "frame": 94,
+      "prior": 0.9370629370629371,
+      "coverage": 1.0,
+      "lens": 39.281749725341804,
+      "translation": 1.5434681133712251,
+      "verified": 1.0
+    },
+    {
+      "frame": 95,
+      "prior": 0.9558337680403408,
+      "coverage": 0.9994783515910276,
+      "lens": 39.21599960327149,
+      "translation": 1.3156130544525708,
+      "verified": 0.9994783515910276
+    },
+    {
+      "frame": 96,
+      "prior": 0.9675500270416442,
+      "coverage": 0.9971155579592572,
+      "lens": 39.15625000000001,
+      "translation": 1.037213599799552,
+      "verified": 0.9971155579592572
+    },
+    {
+      "frame": 97,
+      "prior": 0.9811214953271028,
+      "coverage": 0.9977570093457944,
+      "lens": 39.10400009155274,
+      "translation": 0.7431744332508703,
+      "verified": 0.9977570093457944
+    },
+    {
+      "frame": 98,
+      "prior": 0.9904382470119522,
+      "coverage": 0.998804780876494,
+      "lens": 39.060749053955085,
+      "translation": 0.4763164612239612,
+      "verified": 0.998804780876494
+    },
+    {
+      "frame": 99,
+      "prior": 0.9965862539827037,
+      "coverage": 1.0,
+      "lens": 39.027999877929695,
+      "translation": 0.2690275072104887,
+      "verified": 1.0
+    },
+    {
+      "frame": 100,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.007247924804695,
+      "translation": 0.13128172630033158,
+      "verified": 1.0
+    },
+    {
+      "frame": 101,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0531021707892036,
+      "verified": 1.0
+    },
+    {
+      "frame": 102,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.015390241934836874,
+      "verified": 1.0
+    },
+    {
+      "frame": 103,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 104,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 105,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 106,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 107,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 108,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 109,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 110,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 111,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 112,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 113,
+      "prior": 1.0,
+      "coverage": 1.0,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": 1.0
+    },
+    {
+      "frame": 114,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 115,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 116,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 117,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 118,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 119,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 120,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    },
+    {
+      "frame": 121,
+      "prior": null,
+      "coverage": null,
+      "lens": 39.00000000000001,
+      "translation": 0.0,
+      "verified": null
+    }
+  ]
+}
