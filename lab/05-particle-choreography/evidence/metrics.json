@@ -1,0 +1,12 @@
+{
+  "particles": 6000,
+  "frames": 41,
+  "simulation_steps": 480,
+  "timestep_seconds": 0.008333333333333333,
+  "peak_speed": 1.0949328472176698,
+  "endpoint_rms": 0.0032720238056810342,
+  "cache_bytes": 2952000,
+  "finite": true,
+  "source": "kernel-low.glb and initial aperture.glb, area-weighted surface samples",
+  "limitations": "damped attraction and swirl, no collisions or fluid solver; abstract lab not narrative; render only five frames, no continuous review"
+}

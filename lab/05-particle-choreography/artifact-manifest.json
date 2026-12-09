@@ -1,0 +1,57 @@
+[
+    {
+        "path":  "particle-choreography.blend",
+        "sha256":  "cd5c8b077151052debf042323ea94e44a09caab3f7e113d19be31593d50bd151",
+        "bytes":  14767541
+    },
+    {
+        "path":  "particles.py",
+        "sha256":  "65631cf1499fb92880001b3a89c9cd0ccba8b7bf09cd2f10682e21a3eb0fc488",
+        "bytes":  7040
+    },
+    {
+        "path":  "positions.f32",
+        "sha256":  "49b0649734bd9b40d98cadadf59e400029f10d4c119df1e0b4c453ecd8e41c57",
+        "bytes":  2952000
+    },
+    {
+        "path":  "positions.npy",
+        "sha256":  "12b685ecaf32da8b65eb2fe7545c5568ac89d4752b6dda726a960a460f1a4ff6",
+        "bytes":  2952128
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "13409d94f92fe73b77412d2afe2d37d97f0044bb1d7f7a99509b069779c4dc84",
+        "bytes":  50530
+    },
+    {
+        "path":  "evidence/frame-00.png",
+        "sha256":  "42febb66dec42f41fde4fc6450405316e9825771c551b4c2c941e9bf1234ef99",
+        "bytes":  553205
+    },
+    {
+        "path":  "evidence/frame-10.png",
+        "sha256":  "5533c7f1f385b6eceaee6c7893e8a0f045a414cad68cbad05d7553e1197acd4a",
+        "bytes":  523585
+    },
+    {
+        "path":  "evidence/frame-20.png",
+        "sha256":  "6a49a63f746ce252f560170eb087f27608ca98f9a711b04c8cc7d80f6068ace1",
+        "bytes":  546817
+    },
+    {
+        "path":  "evidence/frame-30.png",
+        "sha256":  "44e77006475c44e74d88fcaae2da800e961459a3b7b6b085fee6adfa576e6331",
+        "bytes":  607072
+    },
+    {
+        "path":  "evidence/frame-40.png",
+        "sha256":  "ce3d0ccc14bb240843fc9575831fce9f14e2f0ec466024d8e72eeea7a88cfc65",
+        "bytes":  671468
+    },
+    {
+        "path":  "evidence/metrics.json",
+        "sha256":  "1493470e40b5be359e99e56bedb6d7b66604c2810bebcfb5177403c997533918",
+        "bytes":  482
+    }
+]
