@@ -1,0 +1,25 @@
+{
+  "asset": "ambientCG 3DBread007 HQ-2K-JPG",
+  "source_url": "https://ambientcg.com/view?id=3DBread007",
+  "license": "CC0 per source",
+  "source_triangles": 50000,
+  "vertices": 25034,
+  "dimensions_m": [
+    0.12999999523162842,
+    0.08183349668979645,
+    0.05440617352724075
+  ],
+  "uv_layers": 1,
+  "render_resolution": [
+    720,
+    480
+  ],
+  "renders": [
+    "hero",
+    "macro",
+    "clay"
+  ],
+  "map_policy": "source albedo and normal GL; roughness derived from luminance as heuristic; no AO multiplication or displacement; no claim measured roughness",
+  "source_zip_sha256": "a91c4ea5eee132a591db186211ccbfcfa407456159af2eb7e0b8c5e39d7a0bc6",
+  "limits": "sourced reference, not company product; no runtime parity; no full threshold reconstruction"
+}
