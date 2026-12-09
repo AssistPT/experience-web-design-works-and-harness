@@ -1,8 +1,11 @@
 # Creative 3D production laboratory
-Separate from complete web candidates. Each verified increment is committed independently. Do not treat this log as artistic acceptance or override DCC-FIRST and creative-gate.
+Each verified increment is committed independently. This log is not artistic acceptance.
 | Exercise | Status | Evidence |
 |---|---|---|
-| 01 Food lookdev | Baseline complete, not accepted | [record](01-food-lookdev/README.md), [contact sheet](01-food-lookdev/evidence/contact.jpg) |
-| 02 Kernel modeling | Original mesh and bake completed; Blender GLB round-trip verified, material refinement outstanding | [record](02-kernel-modeling/README.md), [export review](02-kernel-modeling/EXPORT-REVIEW.md) |
-| 03 Architectural aperture | Hard-surface baseline and refined offline scene; initial GLB exported, refined parity pending | [record](03-architectural-aperture/README.md), [refinement](03-architectural-aperture/REFINEMENT.md), [visual comparison](03-architectural-aperture/evidence/refinement-contact.jpg) |
-Reusable findings: use cross-section sweeps with explicit physical joints and bevels; inspect actual topology and neutral clay, compare maps under fixed lights, verify recesses and emissive geometry from multiple viewpoints; distinguish offline node graphs from export-compatible materials. Before architectural repetition, reject ordinary silhouettes and visible tiling. Next: real baked illumination and export parity, then authored motion and particle simulation. No Materia VII implementation or Netlify changes. Local master binaries and full renders under Documents/Creative-3D-Production-Lab on the personal PC; repo includes reproducible scripts, hashes, metadata and reduced visual evidence, not full binaries. Separate binary backup needed.
+| 01 Food lookdev | Sourced baseline, macro limits | [record](01-food-lookdev/README.md) |
+| 02 Kernel modeling | Authored geometry and normal bake, Blender round-trip verified | [record](02-kernel-modeling/README.md), [export review](02-kernel-modeling/EXPORT-REVIEW.md) |
+| 03 Architectural aperture | Original profile and refined offline materials, refined GLB parity pending | [refinement](03-architectural-aperture/REFINEMENT.md) |
+| 04 Lightmap | Actual diffuse lighting bake; noise and seams remain | [record](04-lightmap/README.md) |
+| 05 Particle choreography | Fixed-step cached world-space simulation; camera revised, banding remains | [record](05-particle-choreography/README.md), [camera review](05-particle-choreography/CINEMATIC-REVIEW.md) |
+| 06 Web parity | Technical reproduction and reversible playback tested; no full PBR/device validation | [record](06-web-parity/README.md) |
+[Reusable findings](../harness/LAB-PRODUCTION-FINDINGS.md). Full local editable binaries and full renders under Documents/Creative-3D-Production-Lab; repository contains reproducible scripts, hashes, metadata and reduced visual evidence. Separate binary backup needed. No Netlify changes or Materia VII implementation.
