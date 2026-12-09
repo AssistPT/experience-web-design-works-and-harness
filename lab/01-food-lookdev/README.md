@@ -1,0 +1,5 @@
+# 01 — Food look development / baseline
+Status: experimental, not artistically accepted. Reference croissant from Poly Haven (CC0), not a Pan Trillizos product. Studio HDRI: Poly Haven studio_small_08, 1K.
+Two editable Blender scenes (local), five Cycles renders. Original geometry 1,990 triangles; evaluated relief version 191,040. The second iteration changes both geometry and lighting, so it is not a controlled attribution of improvement. Macro detail remains insufficient; no web parity or normal bake yet.
+Reproduction: obtain the source glTF and dependencies recorded in source/provenance.json; obtain 2K EXR displacement and 1K HDRI from Poly Haven; run lookdev.py then relief.py with Blender 4.5.13 LTS from the exercise directory (create evidence/ first). Artifact hashes identify the full local .blend and render files; binary master files are retained on the personal machine, not included in Git. The contact sheet is a reduced visual record, not the full render.
+Source: https://polyhaven.com/a/croissant and https://polyhaven.com/a/studio_small_08.

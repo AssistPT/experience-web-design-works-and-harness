@@ -1,0 +1,97 @@
+[
+    {
+        "path":  "food-lookdev-relief.blend",
+        "sha256":  "4b1ace73d2eeddcd63a34b6c4f71cf1404c6beb0258ad93f3cc999df98b28736",
+        "bytes":  10358926
+    },
+    {
+        "path":  "food-lookdev.blend",
+        "sha256":  "6fabf9ad9075438964983112a0709189bbf2e6b877a5124567b45e7b915a8a10",
+        "bytes":  9052500
+    },
+    {
+        "path":  "lookdev.py",
+        "sha256":  "cf317675fc2c08b83fd30bb401a81035caf4a98e9574ef38a2a3a38914bcf044",
+        "bytes":  4252
+    },
+    {
+        "path":  "relief.py",
+        "sha256":  "4edfa4dffb4619fc9c486759c7d7b238595fd9f74c1c25146062d6fba25106fa",
+        "bytes":  2784
+    },
+    {
+        "path":  "evidence/beauty-relief.png",
+        "sha256":  "33635686fc85c5978a7d3656620bbceb6cba9d924a460e22676f4f1690cf68b2",
+        "bytes":  849768
+    },
+    {
+        "path":  "evidence/beauty.png",
+        "sha256":  "6d804c8d00974f702c49550e39dbbb13b6247caf673caebdd3f4f3c6725b5255",
+        "bytes":  813516
+    },
+    {
+        "path":  "evidence/clay.png",
+        "sha256":  "798465366b0a4109dd20e4c0ea539d9eefeb7b758ea17f7a1d68d40802c11406",
+        "bytes":  657808
+    },
+    {
+        "path":  "evidence/macro-relief.png",
+        "sha256":  "6118705d45424ef59117fc15a39bcabcfb5efc2e3a5a792990d3c96c07d7d352",
+        "bytes":  1123151
+    },
+    {
+        "path":  "evidence/macro.png",
+        "sha256":  "b5ff633385e7d3e2464f71af5a268a49f4ccbb9f5bc6619b69eb1905a6786b9c",
+        "bytes":  1059609
+    },
+    {
+        "path":  "evidence/metrics.json",
+        "sha256":  "9f5d0a38fec3a6a0b7490c88d0b40f06a3d6b928183644f1c26dd67b2863eb48",
+        "bytes":  411
+    },
+    {
+        "path":  "evidence/relief-metrics.json",
+        "sha256":  "2b9cd553d4f2deb024209f81d78fe7dab9c81cd43394455f4e9155a4562d1d18",
+        "bytes":  246
+    },
+    {
+        "path":  "source/croissant.bin",
+        "sha256":  "d770a5ab7e3bcf3572343d74c7941e87eda87349fe414dd4ab206fa5e1e1524a",
+        "bytes":  44932
+    },
+    {
+        "path":  "source/croissant_2k.gltf",
+        "sha256":  "568ead4f5e173198f4c7650b51d6e5ebf0b9df64d58f413400647c3935a74407",
+        "bytes":  2680
+    },
+    {
+        "path":  "source/provenance.json",
+        "sha256":  "59a5996dfdec24424cc4a7d3a01514736ba8a5b67efb0986d91a76387dab5364",
+        "bytes":  1095
+    },
+    {
+        "path":  "source/studio.hdr",
+        "sha256":  "f6a989f89432eb4eee3191364a9c1ceed195c4ec3544173a3c04fd96cb91d0ba",
+        "bytes":  1508872
+    },
+    {
+        "path":  "source/textures/croissant_arm_2k.jpg",
+        "sha256":  "12ff3af92f3716f285771b58aded8d0dd5a417bdea49c433c58144596ad6380c",
+        "bytes":  2133588
+    },
+    {
+        "path":  "source/textures/croissant_diff_2k.jpg",
+        "sha256":  "b7965b3b90b7885cb6117b0f70139cfcae3edce7a17200b7cbd06e7724030263",
+        "bytes":  1825723
+    },
+    {
+        "path":  "source/textures/croissant_disp_2k.exr",
+        "sha256":  "d0d9f7be97d9c2d94cf5f8df6a927dfd7e68765f0e65b45b1d147218ed7077ed",
+        "bytes":  1117594
+    },
+    {
+        "path":  "source/textures/croissant_nor_gl_2k.jpg",
+        "sha256":  "2a25fbd103c703797a05b48357fabafe7e865b29d3767431be1b545260e28c6f",
+        "bytes":  2925439
+    }
+]

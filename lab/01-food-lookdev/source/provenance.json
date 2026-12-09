@@ -1,0 +1,27 @@
+﻿[
+    {
+        "path":  "croissant_2k.gltf",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/croissant/croissant_2k.gltf",
+        "md5":  "10a51b2b36f47e9291b2c51a4dfc7a32"
+    },
+    {
+        "path":  "textures/croissant_diff_2k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_diff_2k.jpg",
+        "md5":  "ee68d4ad86fc74b0c4c372e969a66e28"
+    },
+    {
+        "path":  "croissant.bin",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/croissant/croissant.bin",
+        "md5":  "8d343f5c5ea635334c05bd74a7f13fab"
+    },
+    {
+        "path":  "textures/croissant_nor_gl_2k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_nor_gl_2k.jpg",
+        "md5":  "3b6dfa99a60aa83a0869c491eb47885b"
+    },
+    {
+        "path":  "textures/croissant_arm_2k.jpg",
+        "url":  "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/croissant/croissant_arm_2k.jpg",
+        "md5":  "f04f5a228304357276ba0e36fc7b808d"
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "sourceTriangles": 1990,
+  "reliefEvaluatedTriangles": 191040,
+  "displacementStrengthMetersLocal": 0.0018,
+  "subdivisionLevel": 3,
+  "renderEngine": "Cycles CPU",
+  "status": "experimental adaptation of sourced asset, not approved"
+}

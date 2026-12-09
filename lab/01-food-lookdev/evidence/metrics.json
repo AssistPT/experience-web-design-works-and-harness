@@ -1,0 +1,17 @@
+{
+  "source": "Poly Haven croissant, 2K glTF, CC0 benchmark, not company product",
+  "mesh_count": 1,
+  "vertices": 1031,
+  "triangles": 1990,
+  "renders": [
+    "beauty",
+    "clay",
+    "macro"
+  ],
+  "render_engine": "Cycles CPU",
+  "resolution": [
+    960,
+    720
+  ],
+  "original_work": "scale, lighting, camera, material evaluation, scene layout; mesh is sourced not original sculpture"
+}
