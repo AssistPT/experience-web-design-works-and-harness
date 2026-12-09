@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "materia",
+    "privateAssetsLoaded": [
+      "/private/product2.jpg",
+      "/private/product1.jpg",
+      "/private/cookies.jpg",
+      "/private/community.jpg"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "kind": "genesis",
+    "privateAssetsLoaded": [
+      "/private/product2.jpg",
+      "/private/product1.jpg",
+      "/private/community.jpg",
+      "/private/cookies.jpg"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "index": true
+  }
+]

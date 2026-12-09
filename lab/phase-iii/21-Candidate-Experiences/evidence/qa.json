@@ -1,0 +1,616 @@
+[
+  {
+    "kind": "materia",
+    "width": 1440,
+    "states": [
+      {
+        "p": 0,
+        "index": 0,
+        "chapter": "Materia",
+        "engine": {
+          "fxProgress": 0,
+          "panels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "drawCalls": 15,
+          "triangles": 144240,
+          "camera": [
+            0.8500000238418579,
+            1.0499999523162842,
+            4.199999809265137
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.16,
+        "index": 1,
+        "chapter": "Transformación",
+        "engine": {
+          "fxProgress": 0.35555555555555557,
+          "panels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "drawCalls": 22,
+          "triangles": 153552,
+          "camera": [
+            1.7865520318349204,
+            1.26271919409434,
+            5.134299914042155
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.36,
+        "index": 2,
+        "chapter": "Arquitectura",
+        "engine": {
+          "fxProgress": 0.7999999999999999,
+          "panels": [
+            1,
+            0.7266132831573471,
+            0.0008204485638998332,
+            1,
+            0.7266132831573471,
+            0.0008204485638998332
+          ],
+          "drawCalls": 30,
+          "triangles": 102944,
+          "camera": [
+            3.5539271831512402,
+            1.9347624778747554,
+            6.432701110839844
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.58,
+        "index": 3,
+        "chapter": "Productos",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 23,
+          "triangles": 84660,
+          "camera": [
+            10,
+            1.6,
+            5.3
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 0.76,
+        "index": 4,
+        "chapter": "Historia",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 20,
+          "triangles": 57496,
+          "camera": [
+            19,
+            1.9,
+            5.8
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 0.9,
+        "index": 5,
+        "chapter": "Comunidad",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 16,
+          "triangles": 57114,
+          "camera": [
+            23.5,
+            1.6,
+            5.8
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 1,
+        "index": 6,
+        "chapter": "Contacto",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 17,
+          "triangles": 57126,
+          "camera": [
+            26,
+            2,
+            7.8
+          ],
+          "gallery": true
+        }
+      }
+    ],
+    "reverse": true,
+    "overflow": false,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "kind": "materia",
+    "width": 390,
+    "states": [
+      {
+        "p": 0,
+        "index": 0,
+        "chapter": "Materia",
+        "engine": {
+          "fxProgress": 0,
+          "panels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "drawCalls": 15,
+          "triangles": 144240,
+          "camera": [
+            0.8500000238418579,
+            1.0499999523162842,
+            4.199999809265137
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.16,
+        "index": 1,
+        "chapter": "Transformación",
+        "engine": {
+          "fxProgress": 0.35555555555555557,
+          "panels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "drawCalls": 22,
+          "triangles": 153552,
+          "camera": [
+            1.7865520318349204,
+            1.26271919409434,
+            5.134299914042155
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.36,
+        "index": 2,
+        "chapter": "Arquitectura",
+        "engine": {
+          "fxProgress": 0.7999999999999999,
+          "panels": [
+            1,
+            0.7266132831573471,
+            0.0008204485638998332,
+            1,
+            0.7266132831573471,
+            0.0008204485638998332
+          ],
+          "drawCalls": 30,
+          "triangles": 102944,
+          "camera": [
+            3.5539271831512402,
+            1.9347624778747554,
+            6.432701110839844
+          ],
+          "gallery": false
+        }
+      },
+      {
+        "p": 0.58,
+        "index": 3,
+        "chapter": "Productos",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 23,
+          "triangles": 84660,
+          "camera": [
+            10,
+            1.6,
+            5.3
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 0.76,
+        "index": 4,
+        "chapter": "Historia",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 20,
+          "triangles": 57496,
+          "camera": [
+            19,
+            1.9,
+            5.8
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 0.9,
+        "index": 5,
+        "chapter": "Comunidad",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 16,
+          "triangles": 57114,
+          "camera": [
+            23.5,
+            1.6,
+            5.8
+          ],
+          "gallery": true
+        }
+      },
+      {
+        "p": 1,
+        "index": 6,
+        "chapter": "Contacto",
+        "engine": {
+          "fxProgress": 1,
+          "panels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "drawCalls": 17,
+          "triangles": 57126,
+          "camera": [
+            26,
+            2,
+            7.8
+          ],
+          "gallery": true
+        }
+      }
+    ],
+    "reverse": true,
+    "overflow": false,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "kind": "genesis",
+    "width": 1440,
+    "states": [
+      {
+        "p": 0,
+        "index": 0,
+        "chapter": "Origen",
+        "engine": {
+          "camera": [
+            -10.3,
+            1.55,
+            4.2
+          ],
+          "triangles": 80940,
+          "drawCalls": 3,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.17,
+        "index": 1,
+        "chapter": "Grano",
+        "engine": {
+          "camera": [
+            -7.9,
+            1.3,
+            3.6
+          ],
+          "triangles": 80940,
+          "drawCalls": 4,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.35,
+        "index": 2,
+        "chapter": "Harina",
+        "engine": {
+          "camera": [
+            -1.7999999999999998,
+            1.7,
+            5.5
+          ],
+          "triangles": 83220,
+          "drawCalls": 40,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.53,
+        "index": 3,
+        "chapter": "Calor",
+        "engine": {
+          "camera": [
+            5.7,
+            1,
+            5.8
+          ],
+          "triangles": 133964,
+          "drawCalls": 72,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.7,
+        "index": 4,
+        "chapter": "Pan",
+        "engine": {
+          "camera": [
+            10.9,
+            1.6,
+            5.8
+          ],
+          "triangles": 54082,
+          "drawCalls": 31,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.86,
+        "index": 5,
+        "chapter": "Productos",
+        "engine": {
+          "camera": [
+            17,
+            1.8,
+            7.6
+          ],
+          "triangles": 50618,
+          "drawCalls": 24,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 1,
+        "index": 6,
+        "chapter": "Comunidad",
+        "engine": {
+          "camera": [
+            28.5,
+            1.8,
+            6.5
+          ],
+          "triangles": 186,
+          "drawCalls": 18,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      }
+    ],
+    "reverse": true,
+    "overflow": false,
+    "errors": [],
+    "passed": true
+  },
+  {
+    "kind": "genesis",
+    "width": 390,
+    "states": [
+      {
+        "p": 0,
+        "index": 0,
+        "chapter": "Origen",
+        "engine": {
+          "camera": [
+            -10.3,
+            1.55,
+            4.2
+          ],
+          "triangles": 80940,
+          "drawCalls": 3,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.17,
+        "index": 1,
+        "chapter": "Grano",
+        "engine": {
+          "camera": [
+            -7.9,
+            1.3,
+            3.6
+          ],
+          "triangles": 80940,
+          "drawCalls": 4,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.35,
+        "index": 2,
+        "chapter": "Harina",
+        "engine": {
+          "camera": [
+            -1.7999999999999998,
+            1.7,
+            5.5
+          ],
+          "triangles": 83220,
+          "drawCalls": 40,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.53,
+        "index": 3,
+        "chapter": "Calor",
+        "engine": {
+          "camera": [
+            5.7,
+            1,
+            5.8
+          ],
+          "triangles": 133964,
+          "drawCalls": 72,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.7,
+        "index": 4,
+        "chapter": "Pan",
+        "engine": {
+          "camera": [
+            10.9,
+            1.6,
+            5.8
+          ],
+          "triangles": 54082,
+          "drawCalls": 31,
+          "flour": true,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 0.86,
+        "index": 5,
+        "chapter": "Productos",
+        "engine": {
+          "camera": [
+            17,
+            1.8,
+            7.6
+          ],
+          "triangles": 50618,
+          "drawCalls": 24,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      },
+      {
+        "p": 1,
+        "index": 6,
+        "chapter": "Comunidad",
+        "engine": {
+          "camera": [
+            28.5,
+            1.8,
+            6.5
+          ],
+          "triangles": 186,
+          "drawCalls": 18,
+          "flour": false,
+          "wheatPatches": 24,
+          "oven": true
+        }
+      }
+    ],
+    "reverse": true,
+    "overflow": false,
+    "errors": [],
+    "passed": true
+  }
+]

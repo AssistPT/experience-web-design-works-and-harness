@@ -1,0 +1,1 @@
+import {resolve} from 'node:path';export default {base:'./',build:{rollupOptions:{input:{index:resolve('index.html'),materia:resolve('materia.html'),genesis:resolve('genesis.html')}}}};
