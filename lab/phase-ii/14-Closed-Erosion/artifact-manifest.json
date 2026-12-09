@@ -1,0 +1,107 @@
+[
+    {
+        "path":  "cinematic-metrics.json",
+        "sha256":  "177b1199113b934e088b0b6f2036b9a3d9e23acd2d55c396be5f8cbce74f3437",
+        "bytes":  1677
+    },
+    {
+        "path":  "cinematic.py",
+        "sha256":  "ce3b7f8ecda1c8a8bd45598e14194b15387c33841876c96094a09a5303e072f4",
+        "bytes":  3100
+    },
+    {
+        "path":  "closed-erosion.blend",
+        "sha256":  "f7d3e6234df4ec3a0bfcb9343217141d2736d8981fe2629ca9308ee1834b6df6",
+        "bytes":  18802354
+    },
+    {
+        "path":  "erosion-cinematic.blend",
+        "sha256":  "55dd85e04347b1bca20e97e51d11156f763e57d76414589e699e7aa498fc0479",
+        "bytes":  19024062
+    },
+    {
+        "path":  "erosion-refined.blend",
+        "sha256":  "635a1d4e6f79b0f99fc5c29376d7d425658ae264c5ec617b0add239f33905c67",
+        "bytes":  18976161
+    },
+    {
+        "path":  "geometry-metrics.json",
+        "sha256":  "2240e4b0e5ba0156b9c46704abac16419c4e20b23c47c133069ff4ae3ca224df",
+        "bytes":  1629
+    },
+    {
+        "path":  "geometry.py",
+        "sha256":  "0d2e1d6231fc5fc1a34c2c9cc1deb87e46eb14e32540a8de170ec0fa3122763e",
+        "bytes":  5588
+    },
+    {
+        "path":  "refine.py",
+        "sha256":  "45721dd2bc1f221a9b4c30d28130bdf48360ce12fea28b5e860e709832afde83",
+        "bytes":  7101
+    },
+    {
+        "path":  "refinement-metrics.json",
+        "sha256":  "91b507d0fef618a063548c5a46e0296f47e30df459ff3ffe093da2be3284d7fd",
+        "bytes":  4305
+    },
+    {
+        "path":  "evidence/cinematic-041.png",
+        "sha256":  "cfa7a9ba63ecae966e4baa08a7276d3a2e57bf7b9f62da66a4df72f94c3d7035",
+        "bytes":  271643
+    },
+    {
+        "path":  "evidence/cinematic-061.png",
+        "sha256":  "74be7168f4e5c22254320f2f36c042122d626bc84b9c1d6da45598fd1b96e06e",
+        "bytes":  281866
+    },
+    {
+        "path":  "evidence/cinematic-121.png",
+        "sha256":  "590a42b243d007fe5d6df5fee4088fb1b81ec3c0d35003440df233aeb3e3847f",
+        "bytes":  224928
+    },
+    {
+        "path":  "evidence/comparison.jpg",
+        "sha256":  "06e92fb66df53c603671d813b83af2cb420d23fa4a4ec457e5cc4345bcff5841",
+        "bytes":  59402
+    },
+    {
+        "path":  "evidence/geometry-001.png",
+        "sha256":  "01170d23fddc9e1b31a0e1c607723868c919b23a99ea13297d204d7fbc49625d",
+        "bytes":  318138
+    },
+    {
+        "path":  "evidence/geometry-041.png",
+        "sha256":  "5a8a9dd3a35b7971a9d5c1dfdf07068ab935cfdf1b9d20d0ac206e64f5be3c62",
+        "bytes":  314440
+    },
+    {
+        "path":  "evidence/geometry-061.png",
+        "sha256":  "7ceb0230f8acd2f96414b2e9a44f8c51bedcc34a6dba726dfd6a035abdcb2623",
+        "bytes":  293548
+    },
+    {
+        "path":  "evidence/refined-001.png",
+        "sha256":  "37e102b3c23ef855d6fee79df579ef2e3ee520138dca7d58b734b6cae12e4443",
+        "bytes":  233575
+    },
+    {
+        "path":  "evidence/refined-041.png",
+        "sha256":  "d6c898c0f17716fd49cca53d6aecf0fee80f491505185295f9e7a5c9150e1519",
+        "bytes":  256386
+    },
+    {
+        "path":  "evidence/refined-061.png",
+        "sha256":  "299955d2724b263ba326c64e288d9c5456a672e62402028f484e2eda344a80b8",
+        "bytes":  239835
+    },
+    {
+        "path":  "evidence/refined-091.png",
+        "sha256":  "3e1b448d9bfe2de996e8198daa3f2003ab671778f15d0e3fb7adef1e4814705d",
+        "bytes":  219067
+    },
+    {
+        "path":  "evidence/refined-121.png",
+        "sha256":  "d7504ce23a2a73dda56905439f556a54b285cb7b0a1eed15c28c521f6aec372f",
+        "bytes":  213725
+    }
+]

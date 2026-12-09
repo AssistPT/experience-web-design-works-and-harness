@@ -1,0 +1,95 @@
+{
+  "frames": [
+    41,
+    61,
+    121
+  ],
+  "active_center_projection": [
+    {
+      "frame": 21,
+      "inside": 1.0
+    },
+    {
+      "frame": 26,
+      "inside": 1.0
+    },
+    {
+      "frame": 31,
+      "inside": 1.0
+    },
+    {
+      "frame": 36,
+      "inside": 1.0
+    },
+    {
+      "frame": 41,
+      "inside": 1.0
+    },
+    {
+      "frame": 46,
+      "inside": 0.999163529903806
+    },
+    {
+      "frame": 51,
+      "inside": 0.9976569037656904
+    },
+    {
+      "frame": 56,
+      "inside": 0.9973265794287323
+    },
+    {
+      "frame": 61,
+      "inside": 0.9971070395371263
+    },
+    {
+      "frame": 66,
+      "inside": 0.9987278702427648
+    },
+    {
+      "frame": 71,
+      "inside": 0.9993238674780257
+    },
+    {
+      "frame": 76,
+      "inside": 0.9992879394748554
+    },
+    {
+      "frame": 81,
+      "inside": 0.9993949347393898
+    },
+    {
+      "frame": 86,
+      "inside": 0.9994827586206897
+    },
+    {
+      "frame": 91,
+      "inside": 0.9993103448275862
+    },
+    {
+      "frame": 96,
+      "inside": 0.9993965517241379
+    },
+    {
+      "frame": 101,
+      "inside": 0.9983620689655173
+    },
+    {
+      "frame": 106,
+      "inside": 0.9981896551724138
+    },
+    {
+      "frame": 111,
+      "inside": 0.9987068965517242
+    },
+    {
+      "frame": 116,
+      "inside": 0.9993103448275862
+    },
+    {
+      "frame": 121,
+      "inside": 0.9992241379310345
+    }
+  ],
+  "min_fraction": 0.9971070395371263,
+  "scope": "keyframed camera and following lights, percentile bounds, sample centers only; three stills not continuous review"
+}
