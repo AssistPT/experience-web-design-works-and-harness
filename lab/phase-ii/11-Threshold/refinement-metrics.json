@@ -1,0 +1,13 @@
+{
+  "frames": 121,
+  "static_clearance_min": 0.8685582876205444,
+  "at_frame": 79,
+  "sampled_per_frame": true,
+  "excluded": "grain, particles, volume; unsigned nearest surface distance, not swept-frustum or intersection proof",
+  "resolution": [
+    900,
+    506
+  ],
+  "light_linking": true,
+  "changes": "isolated macro lights, reduced atmosphere, mottled material, restrained bump, wider camera framing"
+}

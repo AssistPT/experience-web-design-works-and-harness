@@ -1,0 +1,25 @@
+{
+  "samples": 13,
+  "frames": [
+    1,
+    11,
+    21,
+    31,
+    41,
+    51,
+    61,
+    71,
+    81,
+    91,
+    101,
+    111,
+    121
+  ],
+  "resolution": [
+    450,
+    254
+  ],
+  "nominal_time_spacing_seconds": 0.3333333333333333,
+  "description": "low-resolution sampled animatic, not continuous 30fps review",
+  "radius_fix": "unique dust_source_radius attribute and smaller smooth particles"
+}
