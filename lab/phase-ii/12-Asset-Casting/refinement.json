@@ -1,0 +1,9 @@
+{
+  "changes": "key/rim/fill intensity, key size, environment and exposure; original camera and materials preserved",
+  "render": "hero-refined.png",
+  "samples": 24,
+  "resolution": [
+    720,
+    480
+  ]
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "path":  "bread-casting-refined.blend",
+        "sha256":  "fbe02a9113c93d991299210d61431ccb254855252080f1200cdd206505829fe2",
+        "bytes":  13335340
+    },
+    {
+        "path":  "bread-casting.blend",
+        "sha256":  "b33e4ca51da69c482d6ab3f5f7e1c0354dce54f7b5cdf11d45490dd932117b80",
+        "bytes":  21922285
+    },
+    {
+        "path":  "casting.py",
+        "sha256":  "80c419446e066d2efd8c32684300cd10827d2e1d72c863d85a679feaaf9264ee",
+        "bytes":  6807
+    },
+    {
+        "path":  "focus-review.json",
+        "sha256":  "e73fa88ed6fbf5dac847baef719d0f6d3675f38460b8635b51f33eff300f3019",
+        "bytes":  304
+    },
+    {
+        "path":  "macro.py",
+        "sha256":  "b424064672e49777fd2cfa482fc64f69c2d9d9527730dfdfb06316ef2955f1c9",
+        "bytes":  1156
+    },
+    {
+        "path":  "metrics.json",
+        "sha256":  "181cfe76a2cbcda21a9e87781ab243dfd735b5733cb6cd03153fcf6f8a32699d",
+        "bytes":  791
+    },
+    {
+        "path":  "refine.py",
+        "sha256":  "48739a655b7afc61c79cb2263f0ec1d1cb41e45a5f598daf259532364c72c928",
+        "bytes":  1160
+    },
+    {
+        "path":  "refinement.json",
+        "sha256":  "3542c020840e8173ab0d11fa605d1bf10096c931cd39d2b856f9a008f1fc127d",
+        "bytes":  215
+    },
+    {
+        "path":  "restore.ps1",
+        "sha256":  "af015b8d113cf4720eac51e75c43fbd6f825db27346ed68f0c2c069e7efa3268",
+        "bytes":  727
+    },
+    {
+        "path":  "evidence/clay.png",
+        "sha256":  "0b9a51704042129d56ddc96af49ed914258439225b3260a3772965aaeec66599",
+        "bytes":  359554
+    },
+    {
+        "path":  "evidence/hero-refined.png",
+        "sha256":  "dc569f7630d0a510d8f751e0d551db040b1521c6f593815daf0021cb9dc32b54",
+        "bytes":  425642
+    },
+    {
+        "path":  "evidence/hero.png",
+        "sha256":  "cbca7639e15063a43e5ebf77faad79ce31fcd52061832fe7de0c63d2ac657e12",
+        "bytes":  420112
+    },
+    {
+        "path":  "evidence/macro-refined.png",
+        "sha256":  "b96ec3043ca06a4fedf3053f64b1cc726b595bd632637eb03152b763cb763f72",
+        "bytes":  487945
+    },
+    {
+        "path":  "evidence/macro.png",
+        "sha256":  "3c21e652971a6493ff6fbad3bf50cb70ac7e6affaeed2af63f65da77bf0f1319",
+        "bytes":  378065
+    },
+    {
+        "path":  "source/bread.zip",
+        "sha256":  "a91c4ea5eee132a591db186211ccbfcfa407456159af2eb7e0b8c5e39d7a0bc6",
+        "bytes":  29044151
+    },
+    {
+        "path":  "source/bread/3DBread007.png",
+        "sha256":  "cf59914349f2511c7d65108f6117c7b02797b7517d3d0fda02316ecf90c7a86f",
+        "bytes":  176459
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG.blend",
+        "sha256":  "00aed19029d3e9fad33e939f2a7015fa63bf07171c7ef90fb9822ab9133bf315",
+        "bytes":  5789032
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG.mtl",
+        "sha256":  "b455246cba67dab09bbf94e9ce6e35342bff2517c04bb6eb69bf014479774490",
+        "bytes":  206
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG.obj",
+        "sha256":  "01ae3800ab771375b7f8055676476c8a6217edc86cc0ecad3b6429d5ab9dddbb",
+        "bytes":  4537611
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG.usdc",
+        "sha256":  "caa761751dda6b6c1b8000a13df21ac2b45c26800a3d665cec32488a778788e5",
+        "bytes":  2700719
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG_AmbientOcclusion.jpg",
+        "sha256":  "9db062001e98d72d0c0b947929d744b221ef9ba280216f9f5799f87d0b603b37",
+        "bytes":  1763062
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG_Color.jpg",
+        "sha256":  "c134fa312c45fc39d32772effb6afa6f8c89389ede036274fedc63297ec0f332",
+        "bytes":  3070984
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG_NormalDX.jpg",
+        "sha256":  "cc01be9d78eda54c23342284d37335e37150d847e84a5ba78012947b42b1a9aa",
+        "bytes":  5494291
+    },
+    {
+        "path":  "source/bread/3DBread007_HQ-2K-JPG_NormalGL.jpg",
+        "sha256":  "a373bc4efb9918edf9559c24c6091e1a81a3c768660ff02f2b81204c7a662eb6",
+        "bytes":  5510073
+    }
+]

@@ -1,0 +1,12 @@
+{
+  "surface_ray_hit": true,
+  "focus_distance_m": 0.22280000150203705,
+  "focus_point_m": [
+    0.008234132081270218,
+    -0.014539285562932491,
+    0.051141999661922455
+  ],
+  "fstop": 14,
+  "lens_mm": 90,
+  "note": "focus calculated from actual source mesh surface; no new texture detail"
+}
