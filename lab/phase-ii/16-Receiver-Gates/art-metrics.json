@@ -1,0 +1,26 @@
+{
+  "before": {
+    "leaf_mean_luma": 0.7037262368006418,
+    "adjacent_mean_luma": 0.4610352381519961,
+    "leaf_background_ratio": 1.5264044449648648,
+    "leaf_p95": 0.8948008501887321
+  },
+  "after": {
+    "leaf_mean_luma": 0.5195993823341823,
+    "adjacent_mean_luma": 0.20039091155709857,
+    "leaf_background_ratio": 2.5929288823367114,
+    "leaf_p95": 0.7832494015538686
+  },
+  "early_roi_before": 0.0037822928472956026,
+  "early_roi_after": 0.0008335596936119634,
+  "render_seconds": {
+    "41": 11.520835699997406,
+    "81": 22.631838700002845,
+    "121": 7.84012409999923
+  },
+  "mask_pixels": 21363,
+  "ring_pixels": 11279,
+  "method": "fixed final camera and unchanged leaf silhouette projected from triangles; adjacent 5\u201316px ring; linear PNG loaded luminance; not object-ID or perceptual metric",
+  "goal": "higher foreground/background luminance separation; preserve delayed reveal and camera/arrival data",
+  "limits": "procedural mineral and stem, not photorealistic scan; no artistic approval or continuous review"
+}

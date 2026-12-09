@@ -1,0 +1,77 @@
+[
+    {
+        "path":  "art-metrics.json",
+        "sha256":  "330c2f4607f69278b58b2aaf4b872653dd8500cd95d8e4a5210d7e3ce8c3e243",
+        "bytes":  1065
+    },
+    {
+        "path":  "art.py",
+        "sha256":  "bdc47a9e5f7c6c78b8b7a23057241fb7cd4e990c94dc23bf6d9a7427caf7497c",
+        "bytes":  7184
+    },
+    {
+        "path":  "camera-fast.py",
+        "sha256":  "a247263f271adfa31be945d44468a1679f85ac598c74725ccedf69ef7d67b3e3",
+        "bytes":  5758
+    },
+    {
+        "path":  "camera-metrics.json",
+        "sha256":  "00506257ab3524db27fd819eb542901efa8b579fee494e965d0de48aa9430aed",
+        "bytes":  21638
+    },
+    {
+        "path":  "camera.py",
+        "sha256":  "c988754e117d11a1852293bfe8ffd2f1fb9bd9dffd0044899e60fd19fe4eff42",
+        "bytes":  5342
+    },
+    {
+        "path":  "receiver-art.blend",
+        "sha256":  "7fe096b49967c3cd61c9d1e6afe344f6d9b5449bb989de6777037ad1441138db",
+        "bytes":  20451041
+    },
+    {
+        "path":  "receiver-camera.blend",
+        "sha256":  "87341d9bc6fbcb750d950bead19086d27ead8cb3bcd36bc4ed392806f1552e9c",
+        "bytes":  19808788
+    },
+    {
+        "path":  "evidence/art-041.png",
+        "sha256":  "fc54a8463beed9435600efe51daa632ec8f8b9b88394611cb09660a377cac4bd",
+        "bytes":  223590
+    },
+    {
+        "path":  "evidence/art-081.png",
+        "sha256":  "416423dc656f096ba3f79bbc3368dc07356798d65bfde271921291199aafb10b",
+        "bytes":  266835
+    },
+    {
+        "path":  "evidence/art-121.png",
+        "sha256":  "703939eeca18db317c8b6a4ef949e26ce1a76ddd1d15220b5d4ac299777ed324",
+        "bytes":  303912
+    },
+    {
+        "path":  "evidence/camera-076.png",
+        "sha256":  "fc5e09b1bff89ce7f8b68a1f071271f95af151b21e0499cf0706c5fa112c12b6",
+        "bytes":  304874
+    },
+    {
+        "path":  "evidence/camera-081.png",
+        "sha256":  "0e4b71d712559ae7c19f4d0074d2d8c9da0ff1f6414e839572daa52f558aaa74",
+        "bytes":  315106
+    },
+    {
+        "path":  "evidence/camera-091.png",
+        "sha256":  "a23c66a6bb558aba674e84d7a7ecd346689ceb43053dae90a47f26a226c284d9",
+        "bytes":  320318
+    },
+    {
+        "path":  "evidence/camera-121.png",
+        "sha256":  "3bf20f0f72186df7f0876db42e5889565b4da5f9b531aaf3537a448cfe9fb2dd",
+        "bytes":  331002
+    },
+    {
+        "path":  "evidence/comparison.jpg",
+        "sha256":  "e4c61edc14d0cbfd19dfe3a6f2d5de76b780b624c77bc03d3401cb507c3c524a",
+        "bytes":  58311
+    }
+]
