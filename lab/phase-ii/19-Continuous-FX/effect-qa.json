@@ -1,0 +1,54 @@
+{
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "states": [
+    {
+      "frame": 41,
+      "changedPixels": 40756,
+      "meanRgbDelta": 0.004990655637254902,
+      "repeatRgbAbsSum": 0,
+      "cutX": 0.9388889074325562
+    },
+    {
+      "frame": 61,
+      "changedPixels": 45211,
+      "meanRgbDelta": 0.004490286855482934,
+      "repeatRgbAbsSum": 0,
+      "cutX": 0.38333332538604736
+    },
+    {
+      "frame": 81,
+      "changedPixels": 67409,
+      "meanRgbDelta": 0.0042776359386347135,
+      "repeatRgbAbsSum": 0,
+      "cutX": -0.17222222685813904
+    }
+  ],
+  "bench": [
+    {
+      "volume": false,
+      "times": [
+        8.199999999254942,
+        8.899999998509884,
+        8.600000001490116,
+        8.199999999254942,
+        8.199999999254942,
+        10.699999999254942
+      ],
+      "mean": 8.799999999503294
+    },
+    {
+      "volume": true,
+      "times": [
+        15.300000000745058,
+        14.899999998509884,
+        12.5,
+        14.199999999254942,
+        12.800000000745058,
+        12.199999999254942
+      ],
+      "mean": 13.649999999751648
+    }
+  ],
+  "errors": [],
+  "scope": "Six sample readPixels-synchronized renders per condition in same browser, includes CPU and readback; not display FPS or isolated GPU timings. Repeated full pixel test at three states after seeking elsewhere."
+}
