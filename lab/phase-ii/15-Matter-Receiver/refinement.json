@@ -1,0 +1,29 @@
+{
+  "comparison": {
+    "41": {
+      "initial_bright_fraction": 0.6475347222222222,
+      "refined_bright_fraction": 0.14493055555555556,
+      "initial_luminance": 0.18849964577258602,
+      "refined_luminance": 0.0450237437990588
+    },
+    "61": {
+      "initial_bright_fraction": 0.7452517361111111,
+      "refined_bright_fraction": 0.5614236111111112,
+      "initial_luminance": 0.24001930076088326,
+      "refined_luminance": 0.0549775871868658
+    },
+    "121": {
+      "initial_bright_fraction": 0.9452256944444445,
+      "refined_bright_fraction": 0.7828862847222222,
+      "initial_luminance": 0.5538763276850595,
+      "refined_luminance": 0.39755870222199885
+    }
+  },
+  "seconds": {
+    "41": 12.661193100000673,
+    "61": 23.767242400001123,
+    "121": 7.52174659999946
+  },
+  "method": "light linking, delayed architectural light, camera restaging; same particles and geometry",
+  "scope": "three sampled renders, not motion or artistic acceptance"
+}

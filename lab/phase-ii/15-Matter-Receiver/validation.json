@@ -1,0 +1,145 @@
+{
+  "states": [
+    {
+      "frame": 1,
+      "coverage": null,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 6,
+      "coverage": null,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 11,
+      "coverage": null,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 16,
+      "coverage": null,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 21,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 26,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 31,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 36,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 41,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 46,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 51,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 56,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 61,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 66,
+      "coverage": 1.0,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 71,
+      "coverage": 0.8849608809040858,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 76,
+      "coverage": 0.7472185135736538,
+      "max_scale_error": 4.749745128457272e-11
+    },
+    {
+      "frame": 81,
+      "coverage": 0.7566887293744756,
+      "max_scale_error": 2.5418334992366454e-08
+    },
+    {
+      "frame": 86,
+      "coverage": 0.7826861021475464,
+      "max_scale_error": 2.3425468897997348e-08
+    },
+    {
+      "frame": 91,
+      "coverage": 0.8596851471594799,
+      "max_scale_error": 2.5418334992366454e-08
+    },
+    {
+      "frame": 96,
+      "coverage": 0.9675500270416442,
+      "max_scale_error": 2.4601518600064765e-08
+    },
+    {
+      "frame": 101,
+      "coverage": 1.0,
+      "max_scale_error": 1.0784269477426278e-08
+    },
+    {
+      "frame": 106,
+      "coverage": 1.0,
+      "max_scale_error": 1.9403788686922496e-08
+    },
+    {
+      "frame": 111,
+      "coverage": 1.0,
+      "max_scale_error": 2.8563684528748468e-08
+    },
+    {
+      "frame": 116,
+      "coverage": null,
+      "max_scale_error": 0.0
+    },
+    {
+      "frame": 121,
+      "coverage": null,
+      "max_scale_error": 0.0
+    }
+  ],
+  "min_coverage": 0.7472185135736538,
+  "max_arrival_scale_error": 2.8563684528748468e-08,
+  "final_relief_vertices_in_frame": 1.0,
+  "final_relief_projected_bounds": {
+    "min": [
+      0.37952855229377747,
+      0.12207568436861038
+    ],
+    "max": [
+      0.6257439255714417,
+      0.8809376955032349
+    ]
+  },
+  "early_right_roi_luma_before": 0.16023122909051807,
+  "early_right_roi_luma_after": 0.0037822928472956026,
+  "roi_definition": "rightmost 35% of frame 41, includes wall and possible particles; camera changed; descriptive not isolated lighting test"
+}
