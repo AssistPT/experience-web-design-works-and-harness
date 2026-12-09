@@ -1,0 +1,185 @@
+{
+  "shards": [
+    {
+      "prototype": 0,
+      "source_particle": 11493,
+      "faces": 194,
+      "nonmanifold_edges": 0,
+      "cap_faces": 57
+    },
+    {
+      "prototype": 1,
+      "source_particle": 11550,
+      "faces": 212,
+      "nonmanifold_edges": 0,
+      "cap_faces": 30
+    },
+    {
+      "prototype": 2,
+      "source_particle": 11471,
+      "faces": 384,
+      "nonmanifold_edges": 0,
+      "cap_faces": 70
+    },
+    {
+      "prototype": 3,
+      "source_particle": 11529,
+      "faces": 141,
+      "nonmanifold_edges": 0,
+      "cap_faces": 47
+    }
+  ],
+  "states": [
+    {
+      "frame": 1,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5467664001061584,
+      "active_centers_in_frame": null
+    },
+    {
+      "frame": 6,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5467664001061584,
+      "active_centers_in_frame": null
+    },
+    {
+      "frame": 11,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5467664001061584,
+      "active_centers_in_frame": null
+    },
+    {
+      "frame": 16,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5467664001061584,
+      "active_centers_in_frame": null
+    },
+    {
+      "frame": 21,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5459095886467767,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 26,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.5256429168514443,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 31,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.4824371516992554,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 36,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.42671525289267687,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 41,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.364266347842767,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 46,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.29925734745295185,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 51,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.23297400111618496,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 56,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.16680296243747858,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 61,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.10385398531069237,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 66,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.049757081083533994,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 71,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.010514522058422664,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 76,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0.00019816969986287923,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 81,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 86,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 91,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 96,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 101,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 106,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 111,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 116,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    },
+    {
+      "frame": 121,
+      "nonmanifold_edges": 0,
+      "volume_abs": 0,
+      "active_centers_in_frame": 1.0
+    }
+  ],
+  "scope": "25 sampled cache states, centers only; changed erosion profile and old cache approximately synchronised; four repeated prototypes, no physical fracture or collision solver"
+}
