@@ -1,0 +1,61 @@
+{
+  "frames": {
+    "41": {
+      "old": {
+        "rgb_mae": 0.046607788652181625,
+        "luma_mae": 0.04716859247167508,
+        "luma_rmse": 0.08705729384787153,
+        "mean_luma": 0.07962633669434045
+      },
+      "new": {
+        "rgb_mae": 0.019517388194799423,
+        "luma_mae": 0.0192265831642944,
+        "luma_rmse": 0.03513913924099936,
+        "mean_luma": 0.05014939365274679
+      }
+    },
+    "81": {
+      "old": {
+        "rgb_mae": 0.04660326987504959,
+        "luma_mae": 0.0476708658118516,
+        "luma_rmse": 0.07252618906347574,
+        "mean_luma": 0.10882322277899666
+      },
+      "new": {
+        "rgb_mae": 0.05178053677082062,
+        "luma_mae": 0.051217372747597696,
+        "luma_rmse": 0.06129072185813664,
+        "mean_luma": 0.05361974197388418
+      }
+    },
+    "101": {
+      "old": {
+        "rgb_mae": 0.07719191163778305,
+        "luma_mae": 0.07677304489195039,
+        "luma_rmse": 0.10166422099014456,
+        "mean_luma": 0.2943468007454132
+      },
+      "new": {
+        "rgb_mae": 0.10760248452425003,
+        "luma_mae": 0.1070114894336486,
+        "luma_rmse": 0.13223548349520983,
+        "mean_luma": 0.2073647931914203
+      }
+    },
+    "121": {
+      "old": {
+        "rgb_mae": 0.11335981637239456,
+        "luma_mae": 0.1131460316197723,
+        "luma_rmse": 0.13740165597478307,
+        "mean_luma": 0.3332230469847895
+      },
+      "new": {
+        "rgb_mae": 0.14079229533672333,
+        "luma_mae": 0.13954008481835417,
+        "luma_rmse": 0.16108694885187191,
+        "mean_luma": 0.2395760603599029
+      }
+    }
+  },
+  "method": "PNG pixels loaded in Blender, resized to 640x360, equal-weight full-frame linear RGB and luminance error versus matching Cycles renders; not perceptual quality or exact registration proof"
+}

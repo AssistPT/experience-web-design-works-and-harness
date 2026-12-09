@@ -1,0 +1,24 @@
+{
+  "stone": {
+    "source": "Concrete036",
+    "license": "CC0",
+    "archive_sha256": "fc46d520135bb9c8aec364ea2694a4794facd58bee1c124b3f64f119a9b74603",
+    "resolution": [
+      768,
+      768
+    ],
+    "channels": "R roughness, G height, B metallic",
+    "bytes": 921690
+  },
+  "bronze": {
+    "source": "Metal013",
+    "license": "CC0",
+    "archive_sha256": "798e87f6d5140ccb579968ebdd314c7098a14407b9b86e44fde3a961bd90a864",
+    "resolution": [
+      768,
+      768
+    ],
+    "channels": "R roughness, G height, B metallic",
+    "bytes": 1799040
+  }
+}
