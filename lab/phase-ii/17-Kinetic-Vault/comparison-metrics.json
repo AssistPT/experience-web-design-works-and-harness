@@ -1,0 +1,20 @@
+{
+  "before": {
+    "leaf_mean_luma": 0.5195993823341823,
+    "adjacent_mean_luma": 0.20039091155709857,
+    "leaf_background_ratio": 2.5929288823367114,
+    "leaf_p95": 0.7832494015538686
+  },
+  "after": {
+    "leaf_mean_luma": 0.535034268734577,
+    "adjacent_mean_luma": 0.2075909768953989,
+    "leaf_background_ratio": 2.5773483835194364,
+    "leaf_p95": 0.8292353595972062
+  },
+  "early_roi_before": 0.0008335596936119634,
+  "early_roi_after": 0.0008147374778263786,
+  "contrast_retention": 0.9939911584450268,
+  "scope": "same mask and camera as FX10, sampled stills; early ROI includes any geometry and particles",
+  "provisional_gate": "contrast >= 95% of FX10, early ROI <= 0.0037823 (FX08), no final occlusion by new panels",
+  "passes": true
+}
