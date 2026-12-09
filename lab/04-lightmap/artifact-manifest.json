@@ -1,0 +1,47 @@
+[
+    {
+        "path":  "bake.py",
+        "sha256":  "5a467c10e3a82483faf74bb4f8b212036edcccf9fd2fd2de7c14d18f62be1a2e",
+        "bytes":  5172
+    },
+    {
+        "path":  "irradiance.exr",
+        "sha256":  "6f1c0d21e5a7c158ee147117a606fbf4b2590d969c4e1e5f898a35aad3fc0b3c",
+        "bytes":  12599632
+    },
+    {
+        "path":  "irradiance.png",
+        "sha256":  "19b177573df93fc131fbafcc48456dad3e6177c18d1a94a80ed6916ec3bdc349",
+        "bytes":  527538
+    },
+    {
+        "path":  "lightmap-proxy.glb",
+        "sha256":  "a657e01239507fdfb3ad950d0ce7284ec757babd52699ae7c2a2afc222924c1a",
+        "bytes":  1922196
+    },
+    {
+        "path":  "lightmap-study.blend",
+        "sha256":  "6c1a540a1f9ffb740236075a1723e0a73fbbf27f0ce210c92659c6e0e24b7aee",
+        "bytes":  26832575
+    },
+    {
+        "path":  "evidence/baked-replay.png",
+        "sha256":  "51785d1891041f4a30fb6affd42bfc01adb26a547f215cdc6a0aa972b4bb2e4f",
+        "bytes":  257648
+    },
+    {
+        "path":  "evidence/contact.jpg",
+        "sha256":  "c09a5954d6f57fcab722b3f5e63c5baee3c95eabff9a149f4d6f36b854fc4fb5",
+        "bytes":  13840
+    },
+    {
+        "path":  "evidence/direct-reference.png",
+        "sha256":  "03aa979dbf881b216da8d9fac2d2b10f1c2dfc806f72ae2bfdd3c9c4ace8cf42",
+        "bytes":  234793
+    },
+    {
+        "path":  "evidence/metrics.json",
+        "sha256":  "1b335e7569d393a5be1e7d25d6268a0798b09f8f1e352a05cc2f836860c12962",
+        "bytes":  828
+    }
+]

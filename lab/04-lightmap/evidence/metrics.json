@@ -1,0 +1,33 @@
+{
+  "atlas": [
+    1024,
+    1024
+  ],
+  "bake": "Cycles diffuse direct+indirect, without albedo; static neutral receiver",
+  "objects_combined": 18,
+  "triangles": 76810,
+  "camera": {
+    "position": [
+      3.9000000953674316,
+      3.450000047683716,
+      7.599999904632568
+    ],
+    "target": [
+      3.4578733444213867,
+      3.2005951404571533,
+      6.738419532775879
+    ],
+    "up": [
+      -0.11386688798666,
+      0.9683993458747864,
+      -0.22189436852931976
+    ],
+    "fov": 35.051134046820174
+  },
+  "files": {
+    "glb": 1922196,
+    "exr": 12599632,
+    "png": 527538
+  },
+  "limitations": "unique smart UV atlas, not measured overlap; floor hidden for reference after bake, so bounce mismatch; neutral material only, no PBR/specular parity; png display encoded separately"
+}
