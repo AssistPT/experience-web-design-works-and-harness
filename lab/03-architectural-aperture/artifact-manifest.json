@@ -5,6 +5,11 @@
         "bytes":  9697844
     },
     {
+        "path":  "aperture-refined.blend",
+        "sha256":  "3c9cd978ad76d91c1e38dfce12527a84910852a0472b12e5ec08010dd8deba5e",
+        "bytes":  9732186
+    },
+    {
         "path":  "aperture.glb",
         "sha256":  "555e829534494f025649f4a5c659d1475dd95ce8b2b157d6a5c6ace3fbb23053",
         "bytes":  9240168
@@ -13,6 +18,11 @@
         "path":  "aperture.py",
         "sha256":  "d641879a50736211f6f20e15b1d52317e32fba5fcde864e104ad10bd7c06ac0e",
         "bytes":  11626
+    },
+    {
+        "path":  "refine.py",
+        "sha256":  "51adcbe3964c6e06ec80ae196142f50d61b751758ef0da799fcee00ab6cdab2d",
+        "bytes":  2882
     },
     {
         "path":  "evidence/contact.jpg",
@@ -35,6 +45,11 @@
         "bytes":  837896
     },
     {
+        "path":  "evidence/hero-refined.png",
+        "sha256":  "6152932f4c2988507b73d31dd28ea11d8d4664150966b0e4aa169b218408888d",
+        "bytes":  842224
+    },
+    {
         "path":  "evidence/joint-macro.png",
         "sha256":  "f007bf9ab913fffecba5c186f7695fc77be8a513cebd23fc240570e712b61d31",
         "bytes":  933757
@@ -45,9 +60,24 @@
         "bytes":  879086
     },
     {
+        "path":  "evidence/macro-refined.png",
+        "sha256":  "7e1aa4c9a3c360709497d19b8974b1f63cc79cea6cbc92152bb6214076f5f013",
+        "bytes":  933786
+    },
+    {
         "path":  "evidence/metrics.json",
         "sha256":  "c6cfbefff271c534c026fafd5fdf70662ccf5c50c106157de054fbe04aa53556",
         "bytes":  2799
+    },
+    {
+        "path":  "evidence/rear-refined.png",
+        "sha256":  "34af130e8e61440d9857d25f3f27cbbaa7e3c201fa2d395946bdc2c1793dee1a",
+        "bytes":  847274
+    },
+    {
+        "path":  "evidence/refinement-contact.jpg",
+        "sha256":  "4b85c84decd21e222df90d688d66331b19591698ee23ba0abd4147fe74781a05",
+        "bytes":  46392
     },
     {
         "path":  "source/Marble020_Color.jpg",
