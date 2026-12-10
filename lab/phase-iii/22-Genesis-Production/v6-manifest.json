@@ -1,0 +1,42 @@
+﻿[
+    {
+        "path":  "v6.py",
+        "sha256":  "48dc68afdda6bab54b604e37da5e2eed144f19a84b33076d1d2ad2e1e993f24c",
+        "bytes":  9764
+    },
+    {
+        "path":  "v6-delivery.ps1",
+        "sha256":  "0456274c765cd665dbf38fa5e9492b176fa5eba5110c2e06d07fe6470bf21bd4",
+        "bytes":  5872
+    },
+    {
+        "path":  "v6-metrics.json",
+        "sha256":  "2d148ad124e9a16f88b64008daebd5b87a56d03df7e9f7de0119528a1544d52a",
+        "bytes":  1276
+    },
+    {
+        "path":  "genesis-opening-v6.blend",
+        "sha256":  "fbbbfb75dcc08a13a10e9387ecbf7cbe729ebb1d8bf6bd1961b0ae4367954d3e",
+        "bytes":  253285594
+    },
+    {
+        "path":  "evidence/opening-v6.png",
+        "sha256":  "4fbcf2de68c90e1b2446068511451e9c03a511fe2f10bc41fc259eb6c096bb4b",
+        "bytes":  1698760
+    },
+    {
+        "path":  "evidence/v6-comparison.jpg",
+        "sha256":  "47cd4658551f06a74dd4671c7b2685ad7b3ef065afb474fe91c1831ee64e8cd2",
+        "bytes":  404168
+    },
+    {
+        "path":  "genesis-opening-v5-refined.blend",
+        "sha256":  "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+        "bytes":  248282290
+    },
+    {
+        "path":  "evidence/opening-v5-refined.png",
+        "sha256":  "f26574f27c418fc2eb004d88f8db3867a05ebd8b8f22d86736661d8cce89c491",
+        "bytes":  1689007
+    }
+]

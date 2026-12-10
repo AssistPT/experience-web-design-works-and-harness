@@ -1,0 +1,78 @@
+﻿{
+    "comparisonMethod":  "V5 refined vs V6, same 2400x450 camera and lighting, Cycles 12 samples, 2 CPU threads; visually inspect rendered output, geometric checks as defined.",
+    "nextObjective":  "Retain V5 as baseline and selectively port flour; use a source-matched scored sourdough scan or photo-guided sculpt; rebuild one connected heart-shaped laminated palmier, validate isolated closeups before another panorama.",
+    "revision":  "opening-v6",
+    "limitations":  "Authored geometry not actual product scan; no full scene intersection, occlusion, motion, web, or concept similarity audit. No full HD height. Render timings are independent runs, not causal performance evidence.",
+    "editableMaster":  {
+                           "sha256":  "fbbbfb75dcc08a13a10e9387ecbf7cbe729ebb1d8bf6bd1961b0ae4367954d3e",
+                           "location":  "C:\\Users\\SOPORTE IT\\Documents\\Creative-3D-Production-Lab\\Phase-III\\22-Genesis-Production\\genesis-opening-v6.blend",
+                           "bytes":  253285594,
+                           "availability":  "Local SOPORTE-IT only; binary not backed up to Git"
+                       },
+    "measurements":  [
+                         {
+                             "tolerance":  0,
+                             "name":  "Minimum foreground projected vertex coverage",
+                             "direction":  "higher",
+                             "method":  "Same exact camera projection over four foreground base meshes (palmier replacement); not visibility",
+                             "before":  1,
+                             "unit":  "fraction",
+                             "after":  1.0
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Cloth-food triangle overlap pairs",
+                             "direction":  "lower",
+                             "method":  "Evaluated BVH triangle intersections; 11 V5 components vs 12 V6 components",
+                             "before":  0,
+                             "unit":  "pairs",
+                             "after":  0
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Explicit flour surface agglomerates",
+                             "direction":  "higher",
+                             "method":  "V5 mound alone, V6 ray-sampled surface agglomerates counted during generation; complexity only",
+                             "before":  0,
+                             "unit":  "closed mesh components",
+                             "after":  3875
+                         },
+                         {
+                             "tolerance":  3,
+                             "name":  "Render elapsed time",
+                             "direction":  "lower",
+                             "method":  "Independent Cycles panoramic 12-sample two-thread runs; no causal speed claim",
+                             "before":  64.68,
+                             "unit":  "seconds",
+                             "after":  63.56491449999885
+                         }
+                     ],
+    "status":  "rejected",
+    "evidence":  {
+                     "current":  {
+                                     "sha256":  "4fbcf2de68c90e1b2446068511451e9c03a511fe2f10bc41fc259eb6c096bb4b",
+                                     "path":  "evidence/opening-v6.png"
+                                 },
+                     "sourceManifest":  {
+                                            "sha256":  "3de88cdcab3ca96efba48572f3617c37c3f1af9a8f2b5a89694d0e4f5d4f94ff",
+                                            "path":  "v6-manifest.json"
+                                        },
+                     "metrics":  {
+                                     "sha256":  "2d148ad124e9a16f88b64008daebd5b87a56d03df7e9f7de0119528a1544d52a",
+                                     "path":  "v6-metrics.json"
+                                 },
+                     "comparison":  {
+                                        "sha256":  "47cd4658551f06a74dd4671c7b2685ad7b3ef065afb474fe91c1831ee64e8cd2",
+                                        "path":  "evidence/v6-comparison.jpg"
+                                    },
+                     "previous":  {
+                                      "sha256":  "f26574f27c418fc2eb004d88f8db3867a05ebd8b8f22d86736661d8cce89c491",
+                                      "path":  "evidence/opening-v5-refined.png"
+                                  }
+                 },
+    "candidate":  "Genesis II",
+    "referenceStatus":  "Original concept hash c96b01f78face037741efa5b6db45b1704e74470d85c6bed6e4d6bc8326e8b85 recorded from V5; exact image not accessible in this session, no direct concept comparison or similarity claim.",
+    "scope":  "Panoramic opening, geometry/material study only",
+    "artisticReview":  "Reject promotion: flour is more granular, but hero loses scan detail and scoring is poorly defined; palmier still appears as two separate hollow rolls, not a convincing puff pastry. Croissant retains strong glossy highlights; background pillars are basic. No global visual improvement claimed.",
+    "changes":  "New authored scored loaf; added croissant relief and lower gloss; rebuilt palmier coils; explicit flour agglomerates; three background pilasters."
+}

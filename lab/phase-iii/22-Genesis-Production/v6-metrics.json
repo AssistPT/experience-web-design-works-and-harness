@@ -1,0 +1,46 @@
+{
+  "topology": {
+    "V6 / scored sourdough hero": {
+      "triangles": 65024,
+      "nonmanifold_edges": 0
+    },
+    "V6 / palmier laminated folds": {
+      "triangles": 21208,
+      "nonmanifold_edges": 0
+    },
+    "Croissant / Poly Haven": {
+      "triangles": 191040,
+      "nonmanifold_edges": 0
+    }
+  },
+  "flour_agglomerates": 3875,
+  "croissant_added_relief_max_mm": 0.974999915342778,
+  "cloth_overlap": {
+    "3DBread001": 0,
+    "3DBread010": 0,
+    "3DBread013": 0,
+    "3DCookie001": 0,
+    "Croissant / Poly Haven": 0,
+    "Cookie / stacked instance": 0,
+    "Concha 1 / dough": 0,
+    "Concha 1 / segmented shell": 0,
+    "Concha 2 / dough": 0,
+    "Concha 2 / segmented shell": 0,
+    "V6 / scored sourdough hero": 0,
+    "V6 / palmier laminated folds": 0
+  },
+  "coverage": {
+    "Croissant / Poly Haven": 1.0,
+    "V6 / palmier laminated folds": 1.0,
+    "3DCookie001": 1.0,
+    "Cookie / stacked instance": 1.0
+  },
+  "min_foreground_coverage": 1.0,
+  "resolution": [
+    2400,
+    450
+  ],
+  "samples": 12,
+  "limitations": "Authored geometry, not product scan. No all-scene collision audit or artistic equivalence metric. Flour agglomerates not individual grains.",
+  "render_seconds": 63.56491449999885
+}
