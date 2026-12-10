@@ -1,0 +1,26 @@
+﻿[
+    {
+        "name":  "synthetic-pass",
+        "exit":  0,
+        "status":  "ready-for-manual-review",
+        "eligible":  54
+    },
+    {
+        "name":  "synthetic-negative",
+        "exit":  2,
+        "status":  "blocked",
+        "eligible":  54
+    },
+    {
+        "name":  "existing-references",
+        "exit":  2,
+        "status":  "blocked",
+        "eligible":  0
+    },
+    {
+        "name":  "empty-capture",
+        "exit":  2,
+        "status":  "blocked",
+        "eligible":  0
+    }
+]

@@ -1,0 +1,18 @@
+{
+  "captureId": "PT-PALMIER-001",
+  "productName": "",
+  "specimenId": "",
+  "widthMm": null,
+  "depthMm": null,
+  "heightMm": null,
+  "captureDate": "",
+  "device": "",
+  "lens": "",
+  "lighting": "",
+  "rings": {
+    "low": "15–25 degrees",
+    "mid": "35–45 degrees",
+    "high": "60–75 degrees"
+  },
+  "notes": "Record actual values; no personal or confidential background information. Do not treat underside as observed unless separately captured and registered."
+}
