@@ -1,0 +1,46 @@
+{
+  "cloth_triangle_overlap_pairs_before": {
+    "3DBread001": 515,
+    "3DBread010": 0,
+    "3DBread013": 1818,
+    "3DBread007": 2807,
+    "3DCookie001": 0,
+    "Croissant / Poly Haven": 457
+  },
+  "cloth_triangle_overlap_pairs_after": {
+    "3DBread001": 0,
+    "3DBread010": 0,
+    "3DBread013": 0,
+    "3DBread007": 0,
+    "3DCookie001": 0,
+    "Croissant / Poly Haven": 0
+  },
+  "method": "world-space evaluated mesh BVH triangle overlap, not containment or all-scene collision detection",
+  "source_maps": {
+    "Wood051": {
+      "sha256": "ef50cd051a1d998bf2a03e243e991474415d948af6d4b76d291c937654c97d4b",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "license": "CC0",
+      "url": "https://ambientcg.com/view?id=Wood051"
+    },
+    "Fabric030": {
+      "sha256": "7fc77fde6203911713a2fa41fa54f41f400c2670f7f7a3f4d57567dfdbf733e8",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "license": "CC0",
+      "url": "https://ambientcg.com/view?id=Fabric030"
+    }
+  },
+  "croissant": "art-directed coat and roughness remapping, original 4K normal/color retained",
+  "background": "authored vase and stylized stalks, not scanned wheat",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "samples": 12
+}

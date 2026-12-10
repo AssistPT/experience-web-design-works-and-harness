@@ -1,0 +1,92 @@
+﻿[
+    {
+        "path":  "genesis-opening-refined.blend",
+        "sha256":  "988702cacce0ca949fbac7143033328be637b35d4e80c66badbbd50e4aa11bc4",
+        "bytes":  167809614
+    },
+    {
+        "path":  "genesis-opening-v3.blend",
+        "sha256":  "2a468f4595380de7e6809f539df01eae15f341b1202d9e2fcfc775b2939634ad",
+        "bytes":  200776762
+    },
+    {
+        "path":  "genesis-opening-v4.blend",
+        "sha256":  "689e09fea9c1d1563472203e1cf271ba16695054ae9fcd06b666fc4420bc617a",
+        "bytes":  235838944
+    },
+    {
+        "path":  "genesis-opening.blend",
+        "sha256":  "8e64247a3c0c6ece38d0203440a4c7c68a48230b5fb24bbdd3c8fad53500fcee",
+        "bytes":  312655400
+    },
+    {
+        "path":  "finish.py",
+        "sha256":  "aa4cd1616027d8620e49952b84c563fd3b8883218fda3f8cba82671cfe27008e",
+        "bytes":  5785
+    },
+    {
+        "path":  "opening.py",
+        "sha256":  "601ec153a16619c3195075f9ced0263d42d9343a43d60e59529237139a700d30",
+        "bytes":  10329
+    },
+    {
+        "path":  "polish.py",
+        "sha256":  "d2d5bf9cc00975b6d179e0babe0b45541e41d2a8434ebe7bdc2bdd88cad38eea",
+        "bytes":  8075
+    },
+    {
+        "path":  "refine.py",
+        "sha256":  "56c880099787108675b832813825f05c2695e29074ce99261bfc7531023f991c",
+        "bytes":  2656
+    },
+    {
+        "path":  "metrics.json",
+        "sha256":  "3e59c2a79feb375bb64d5926bdad9dd37d31746011fe188495c552b65347fdba",
+        "bytes":  3510
+    },
+    {
+        "path":  "v3-metrics.json",
+        "sha256":  "0c1b3aab8fd98465d4e41311db29a27be7a2bc835a77e1483909ca5146fe9219",
+        "bytes":  760
+    },
+    {
+        "path":  "v4-metrics.json",
+        "sha256":  "2a6d5a16ffeb5b258e07d953eb0b76df32bf98a3104b471b04d15347f958f73f",
+        "bytes":  1280
+    },
+    {
+        "path":  "evidence/comparison.jpg",
+        "sha256":  "557b0ebf1e775b801c0254abfcc4d6dcd46217a33e702449231ce4698dc5f93f",
+        "bytes":  212512
+    },
+    {
+        "path":  "evidence/opening-draft.png",
+        "sha256":  "e8dfff0f08ea94b1e07bfc76d2c2fd7262ee64919969f533dad4e134b5fcbf0d",
+        "bytes":  709002
+    },
+    {
+        "path":  "evidence/opening-refined-draft.png",
+        "sha256":  "83fcf5409d369d8815cdd8e4f26befdaf1dcdc1b3b9dad15ebc432009607a8c0",
+        "bytes":  770044
+    },
+    {
+        "path":  "evidence/opening-v3-1080.png",
+        "sha256":  "35c5be306e52b60688aa24814d2c1771c44f4b462638cc7111a1abf7b08319e4",
+        "bytes":  2912373
+    },
+    {
+        "path":  "evidence/opening-v3-review.jpg",
+        "sha256":  "8597a3820932bf949c5acfc146fb200f62e2bf2317a488a1d734584df44250ba",
+        "bytes":  98497
+    },
+    {
+        "path":  "evidence/opening-v4-1080.png",
+        "sha256":  "836318f51f809aa09360803764bd057bf1f15117ac7462976f8b3ecc8b20d76a",
+        "bytes":  3160859
+    },
+    {
+        "path":  "evidence/opening-v4-review.jpg",
+        "sha256":  "7ac45b01e2650ebcb83e718c87af29c506d4d60d047c3ceb289c8c4af2427020",
+        "bytes":  119847
+    }
+]
