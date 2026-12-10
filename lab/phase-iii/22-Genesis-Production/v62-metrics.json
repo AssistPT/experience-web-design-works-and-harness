@@ -1,0 +1,62 @@
+{
+  "baseline_sha256": "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+  "flour_master_sha256": "dfa2122853d5a92e34683e72cebef52e5f042e9454ead5ba7e529f82a7682252",
+  "changed_original_objects": [
+    "Flour mound"
+  ],
+  "added_objects": [
+    "V61 / flour agglomerates",
+    "V61 / flour mound"
+  ],
+  "removed_objects": [],
+  "same_camera_render_settings": true,
+  "settings": {
+    "camera": "Genesis opening camera",
+    "lens": 40.0,
+    "dof": true,
+    "focus": 1.2300000190734863,
+    "exposure": -0.3499999940395355,
+    "resolution": [
+      2400,
+      450,
+      100
+    ],
+    "samples": 12
+  },
+  "limitations": "Snapshot covers object transforms, vertex coordinates, material names, render visibility, light energy/size/color, camera parameters and output settings; not a hash of all shader graphs. Alternate pastry is not a palmier.",
+  "flour_full_seconds": 56.49890830000368,
+  "alternate": {
+    "source": "https://ambientcg.com/view?id=3DPastry003",
+    "license": "CC0",
+    "archive_sha256": "d6db442272a57d3debb75b75b5cb9ee929fd51f5b43676b2bdc2f5bcc4354c3c",
+    "triangles": 49999,
+    "nonmanifold_edges": 3,
+    "width_m": 0.115,
+    "overlap_pairs": {
+      "3DBread001": 0,
+      "3DBread010": 0,
+      "3DBread013": 0,
+      "3DBread007": 0,
+      "Croissant / Poly Haven": 0,
+      "3DCookie001": 0,
+      "Cookie / stacked instance": 0,
+      "Editorial cloth / visible folds": 0,
+      "Concha 1 / dough": 0,
+      "Concha 1 / segmented shell": 0,
+      "Concha 2 / dough": 0,
+      "Concha 2 / segmented shell": 0
+    },
+    "coverage": 1.0,
+    "maps": {
+      "3DPastry003_HQ-2K-JPG_Color.jpg.001": [
+        2048,
+        2048
+      ],
+      "3DPastry003_HQ-2K-JPG_NormalGL.jpg.001": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "alternate_crop_seconds": 24.823062800001935
+}

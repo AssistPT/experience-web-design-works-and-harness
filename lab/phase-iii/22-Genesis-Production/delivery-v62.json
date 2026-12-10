@@ -1,0 +1,69 @@
+﻿{
+    "comparisonMethod":  "Full V5 vs flour-only 2400x450, 12 samples, same camera and lighting settings; compare per-channel absolute pixel differences left 1896 pixels vs rightmost 504 pixels; alternate pastry crop at native scale from locked camera vs matching crop of flour-only render.",
+    "nextObjective":  "Acquire authorized exact palmier scan or capture company product photos; avoid further blind procedural spirals. Use controlled asset acceptance test and port only approved changes. Keep V5 original unchanged; flour-only preferred working candidate, not release.",
+    "revision":  "v6.2-controlled-recovery",
+    "limitations":  "Snapshot not full shader graph identity; pixel differences not perceptual quality. Flour remains coarse; no motion, WebGL or full-scene collision audit. Paid exact scans identified but not acquired. Binary masters local only.",
+    "editableMaster":  {
+                           "sha256":  "dfa2122853d5a92e34683e72cebef52e5f042e9454ead5ba7e529f82a7682252",
+                           "location":  "C:\\Users\\SOPORTE IT\\Documents\\Creative-3D-Production-Lab\\Phase-III\\22-Genesis-Production\\genesis-opening-v5-flour-only.blend",
+                           "bytes":  250093452,
+                           "availability":  "Local SOPORTE-IT, not backed up to Git; independent alternate master in manifest"
+                       },
+    "measurements":  [
+                         {
+                             "tolerance":  0,
+                             "name":  "Original object changes outside allowlist",
+                             "direction":  "lower",
+                             "method":  "Object snapshot of V5 vs flour-only: vertex coordinates, material names, render visibility, transforms and light settings",
+                             "before":  0,
+                             "unit":  "objects",
+                             "after":  0
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Explicit flour surface agglomerates",
+                             "direction":  "higher",
+                             "method":  "V6 generation count, same agglomerate object linked into flour-only master; counts geometry not realism",
+                             "before":  0,
+                             "unit":  "mesh components",
+                             "after":  3875
+                         },
+                         {
+                             "tolerance":  10,
+                             "name":  "Full panorama render elapsed",
+                             "direction":  "lower",
+                             "method":  "Separate Cycles 12-sample two-thread runs; timing subject to load, no causal speedup claim",
+                             "before":  64.68,
+                             "unit":  "seconds",
+                             "after":  56.49890830000368
+                         }
+                     ],
+    "status":  "work-in-progress",
+    "evidence":  {
+                     "current":  {
+                                     "sha256":  "086620b49a59297a7871477a87b2a851d40ccd5b21b666d1b33861215955746a",
+                                     "path":  "evidence/v62-flour-full.png"
+                                 },
+                     "sourceManifest":  {
+                                            "sha256":  "107ae5b0fe3b2f73be2079d323683c0a63046ddc5a453e370a05b4d65f1ae67a",
+                                            "path":  "v62-manifest.json"
+                                        },
+                     "metrics":  {
+                                     "sha256":  "0309cc00ba0544c0a15f1bb1e567b4b779f98107f7be88e8c30d147658b547f5",
+                                     "path":  "v62-image-diff.json"
+                                 },
+                     "comparison":  {
+                                        "sha256":  "1ef45bd95ed2a175a42a77dba5cf8dc78c19886a9560f0bc748edb4e639207b3",
+                                        "path":  "evidence/v62-flour-full-comparison.jpg"
+                                    },
+                     "previous":  {
+                                      "sha256":  "f26574f27c418fc2eb004d88f8db3867a05ebd8b8f22d86736661d8cce89c491",
+                                      "path":  "evidence/opening-v5-refined.png"
+                                  }
+                 },
+    "candidate":  "Genesis II",
+    "referenceStatus":  "Original concept hash recorded in V5, exact reference unavailable in this session. No claim of equivalence.",
+    "scope":  "Full V5 flour-only render and independent scanned alternative pastry crop",
+    "artisticReview":  "Flour-only is a small positive change with negligible differences outside target region. Scanned swirl looks more organic than procedural coils but is not a palmier and has 3 nonmanifold edges; keep separate, not approved for substitution. No global quality or release claim.",
+    "changes":  "Verified structural snapshot; rendered full flour-only candidate with unchanged V5 camera and lights. Independently imported CC0 3DPastry003 and rendered central crop; no purchase."
+}

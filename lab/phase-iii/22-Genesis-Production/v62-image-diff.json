@@ -1,0 +1,7 @@
+﻿{
+    "right_fraction_max_channel_delta_gt_10":  0.077742504409171076,
+    "left_mean_abs_rgb_8bit":  0.057855914986716675,
+    "left_fraction_max_channel_delta_gt_10":  2.4613220815752462E-05,
+    "right_mean_abs_rgb_8bit":  9.7433495002939452,
+    "method":  "Pixel-space RGB differences between V5 and full flour-only render; rightmost 504 pixels are expected region including flour; other region can contain indirect light or Monte Carlo changes. Not a perceptual or regression classifier."
+}

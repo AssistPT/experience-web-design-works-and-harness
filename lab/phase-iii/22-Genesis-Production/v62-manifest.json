@@ -1,0 +1,62 @@
+﻿[
+    {
+        "path":  "v62-study.py",
+        "sha256":  "4a508bdd974fe2e749a94f186eac8f1955d924d8f9418c9287539b690b405ba3",
+        "bytes":  6107
+    },
+    {
+        "path":  "v62-delivery.ps1",
+        "sha256":  "8a17d129413b531277d146b57b7ed194a42b048ce4e740841e7f6bfa43e08d4d",
+        "bytes":  3644
+    },
+    {
+        "path":  "v62-metrics.json",
+        "sha256":  "dbeda2bb3f6cd1086791f64607e5656df0f1f77fdab2d2472560b6d0dcd12752",
+        "bytes":  1897
+    },
+    {
+        "path":  "v62-image-diff.json",
+        "sha256":  "0309cc00ba0544c0a15f1bb1e567b4b779f98107f7be88e8c30d147658b547f5",
+        "bytes":  507
+    },
+    {
+        "path":  "genesis-opening-v5-refined.blend",
+        "sha256":  "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+        "bytes":  248282290
+    },
+    {
+        "path":  "genesis-opening-v5-flour-only.blend",
+        "sha256":  "dfa2122853d5a92e34683e72cebef52e5f042e9454ead5ba7e529f82a7682252",
+        "bytes":  250093452
+    },
+    {
+        "path":  "genesis-v62-alt-pastry.blend",
+        "sha256":  "f5f3d9eaac850696a151d9598895f0d76797ed862f7962ac004fcbed0617cc61",
+        "bytes":  274896620
+    },
+    {
+        "path":  "source/3DPastry003-v62.zip",
+        "sha256":  "d6db442272a57d3debb75b75b5cb9ee929fd51f5b43676b2bdc2f5bcc4354c3c",
+        "bytes":  27952462
+    },
+    {
+        "path":  "evidence/v62-flour-full.png",
+        "sha256":  "086620b49a59297a7871477a87b2a851d40ccd5b21b666d1b33861215955746a",
+        "bytes":  1694744
+    },
+    {
+        "path":  "evidence/v62-flour-full-comparison.jpg",
+        "sha256":  "1ef45bd95ed2a175a42a77dba5cf8dc78c19886a9560f0bc748edb4e639207b3",
+        "bytes":  391550
+    },
+    {
+        "path":  "evidence/v62-pastry-crop.png",
+        "sha256":  "1c1980f0de51d9c980595a39e4354b8762dfbf81225c4fb9b6ed665426036697",
+        "bytes":  763523
+    },
+    {
+        "path":  "evidence/v62-pastry-comparison.jpg",
+        "sha256":  "916ccee4d6be0bb3551bfe6c798a9c676a0358d3d8a6311933d9ca0e44a5ba33",
+        "bytes":  212037
+    }
+]
