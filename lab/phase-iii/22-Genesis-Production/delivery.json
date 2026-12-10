@@ -1,0 +1,61 @@
+{
+    "comparisonMethod":  "V3 and V4 at native 1920x1080 in Cycles, visual comparison; BVH cloth overlap test, render time cross-run",
+    "nextObjective":  "Improve laminated geometry, crumb porosity and source-matched composition before WebGL",
+    "revision":  "opening-v4",
+    "limitations":  "No full collision audit, no native motion, no complete source backup, no runtime test or numerical reference fidelity",
+    "editableMaster":  {
+                           "sha256":  "689e09fea9c1d1563472203e1cf271ba16695054ae9fcd06b666fc4420bc617a",
+                           "location":  "C:\\Users\\SOPORTE IT\\Documents\\Creative-3D-Production-Lab\\Phase-III\\22-Genesis-Production\\genesis-opening-v4.blend",
+                           "bytes":  235838944,
+                           "availability":  "Local on SOPORTE-IT, not backed up to Git"
+                       },
+    "measurements":  [
+                         {
+                             "tolerance":  0,
+                             "name":  "Cloth/food triangle overlap pairs",
+                             "direction":  "lower",
+                             "method":  "Evaluated mesh BVH intersection, six product meshes",
+                             "after":  0,
+                             "before":  5597,
+                             "unit":  "pairs"
+                         },
+                         {
+                             "unit":  "seconds",
+                             "after":  162.829,
+                             "before":  108.128,
+                             "method":  "Separate CPU 2-thread Cycles 12-sample FullHD runs; not causal isolation",
+                             "direction":  "lower",
+                             "name":  "Render elapsed time",
+                             "tolerance":  0,
+                             "tradeoff":  "More complex scene and source maps; rendering cost increased, no performance improvement claimed"
+                         }
+                     ],
+    "status":  "work-in-progress",
+    "evidence":  {
+                     "current":  {
+                                     "sha256":  "836318f51f809aa09360803764bd057bf1f15117ac7462976f8b3ecc8b20d76a",
+                                     "path":  "evidence/opening-v4-1080.png"
+                                 },
+                     "sourceManifest":  {
+                                            "sha256":  "c8c8d6ed5cda1fc8928fa1dc915f0553923e77ab2ab9f0040cf21e9e9398ce44",
+                                            "path":  "manifest.json"
+                                        },
+                     "metrics":  {
+                                     "sha256":  "2a6d5a16ffeb5b258e07d953eb0b76df32bf98a3104b471b04d15347f958f73f",
+                                     "path":  "v4-metrics.json"
+                                 },
+                     "comparison":  {
+                                        "sha256":  "557b0ebf1e775b801c0254abfcc4d6dcd46217a33e702449231ce4698dc5f93f",
+                                        "path":  "evidence/comparison.jpg"
+                                    },
+                     "previous":  {
+                                      "sha256":  "35c5be306e52b60688aa24814d2c1771c44f4b462638cc7111a1abf7b08319e4",
+                                      "path":  "evidence/opening-v3-1080.png"
+                                  }
+                 },
+    "candidate":  "Genesis II",
+    "referenceStatus":  "Approved generated concept; locked standalone source frames unavailable in repo; no reference equivalence measured",
+    "scope":  "Opening shot lookdev, not complete candidate",
+    "artisticReview":  "Better material definition, no cloth intersections with six food meshes, but composition, background and laminated pastry still below target",
+    "changes":  "Sourced wood and fabric PBR, pastry grading and coat, additional vase and stalks, corrected fabric placement"
+}

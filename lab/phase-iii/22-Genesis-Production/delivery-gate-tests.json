@@ -1,0 +1,41 @@
+{
+    "actual_progress_pass":  true,
+    "actual_release_blocked":  true,
+    "negative_tests":  [
+                           {
+                               "case":  "wrong-hash",
+                               "rejected":  true,
+                               "issues":  [
+                                              "current: hash mismatch"
+                                          ]
+                           },
+                           {
+                               "case":  "missing-current",
+                               "rejected":  true,
+                               "issues":  [
+                                              "current: path and SHA256 required"
+                                          ]
+                           },
+                           {
+                               "case":  "same-image",
+                               "rejected":  true,
+                               "issues":  [
+                                              "identical previous/current evidence"
+                                          ]
+                           },
+                           {
+                               "case":  "hidden-regression",
+                               "rejected":  true,
+                               "issues":  [
+                                              "unexplained regression: Render elapsed time"
+                                          ]
+                           },
+                           {
+                               "case":  "missing-master",
+                               "rejected":  true,
+                               "issues":  [
+                                              "editable master location, bytes, sha256 and availability required"
+                                          ]
+                           }
+                       ]
+}
