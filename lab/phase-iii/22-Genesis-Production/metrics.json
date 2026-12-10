@@ -1,0 +1,122 @@
+{
+  "hero_assets": [
+    {
+      "asset": "3DBread001",
+      "url": "https://ambientcg.com/view?id=3DBread001",
+      "license": "CC0",
+      "triangles": 50000,
+      "vertices": 25004,
+      "nonmanifold_edges": 0,
+      "maps": {
+        "3DBread001_HQ-4K-JPG_Color.jpg.001": [
+          4096,
+          4096
+        ],
+        "3DBread001_HQ-4K-JPG_NormalGL.jpg.001": [
+          4096,
+          4096
+        ]
+      },
+      "archive_sha256": "13def25730e4ebdfea0348683fa739a6fcbc9a10c69dd74e8a1bc827cb3b19f5",
+      "scale_m": 0.235,
+      "roughness": "constant unless source roughness exists"
+    },
+    {
+      "asset": "3DBread010",
+      "url": "https://ambientcg.com/view?id=3DBread010",
+      "license": "CC0",
+      "triangles": 49950,
+      "vertices": 24967,
+      "nonmanifold_edges": 0,
+      "maps": {
+        "3DBread010_HQ-4K-JPG_Color.jpg.001": [
+          4096,
+          4096
+        ],
+        "3DBread010_HQ-4K-JPG_NormalGL.jpg.001": [
+          4096,
+          4096
+        ]
+      },
+      "archive_sha256": "5c524051ba6afb7d166d32b9ffb87f37934f250fb4882e4f033b2840a1f131fa",
+      "scale_m": 0.2,
+      "roughness": "constant unless source roughness exists"
+    },
+    {
+      "asset": "3DBread013",
+      "url": "https://ambientcg.com/view?id=3DBread013",
+      "license": "CC0",
+      "triangles": 50000,
+      "vertices": 25002,
+      "nonmanifold_edges": 0,
+      "maps": {
+        "3DBread013_HQ-4K-JPG_Color.jpg.001": [
+          4096,
+          4096
+        ],
+        "3DBread013_HQ-4K-JPG_NormalGL.jpg.001": [
+          4096,
+          4096
+        ],
+        "3DBread013_HQ-4K-JPG_Roughness.jpg.001": [
+          4096,
+          4096
+        ]
+      },
+      "archive_sha256": "27302a758ed80ed85c93ca1d575b5e5b6c6e0ea499c08f15f55df77d96bac028",
+      "scale_m": 0.18,
+      "roughness": "constant unless source roughness exists"
+    },
+    {
+      "asset": "3DCookie001",
+      "url": "https://ambientcg.com/view?id=3DCookie001",
+      "license": "CC0",
+      "triangles": 50000,
+      "vertices": 25004,
+      "nonmanifold_edges": 0,
+      "maps": {
+        "3DCookie001_HQ-4K-JPG_Color.jpg.001": [
+          4096,
+          4096
+        ],
+        "3DCookie001_HQ-4K-JPG_NormalGL.jpg.001": [
+          4096,
+          4096
+        ]
+      },
+      "archive_sha256": "2607e5949fe5dcc23988da549281d138b635e15254c64018b549237f972d9e4f",
+      "scale_m": 0.092,
+      "roughness": "constant unless source roughness exists"
+    },
+    {
+      "asset": "3DBread007",
+      "url": "https://ambientcg.com/view?id=3DBread007",
+      "license": "CC0",
+      "triangles": 50000,
+      "vertices": 25034,
+      "nonmanifold_edges": 0,
+      "maps": {
+        "3DBread007_HQ-2K-JPG_Color.jpg.001": [
+          2048,
+          2048
+        ],
+        "3DBread007_HQ-2K-JPG_NormalGL.jpg.001": [
+          2048,
+          2048
+        ]
+      },
+      "archive_sha256": "a91c4ea5eee132a591db186211ccbfcfa407456159af2eb7e0b8c5e39d7a0bc6",
+      "scale_m": 0.135,
+      "roughness": "constant unless source roughness exists"
+    }
+  ],
+  "distinct_hero_assets": 5,
+  "hero_triangles": 249950,
+  "scene_mesh_objects": 352,
+  "master_resolution": [
+    1920,
+    1080
+  ],
+  "samples": 12,
+  "provenance": "CC0 reference assets, not company product scans; procedural authored stage, linen, flour, ceramic. Roughness may be heuristic; not exact generated reference."
+}
