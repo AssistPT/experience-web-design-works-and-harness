@@ -1,0 +1,49 @@
+{
+  "initial": {
+    "coverage": {
+      "Croissant / Poly Haven": 0.6957454827160235,
+      "Palmier / rolled laminated dough": 0.019190871369294607,
+      "3DCookie001": 0.3657414813629819,
+      "Cookie / stacked instance": 0.8639017757158854
+    },
+    "cloth_overlap": {
+      "3DBread001": 0,
+      "3DBread010": 0,
+      "3DBread013": 0,
+      "3DBread007": 0,
+      "3DCookie001": 0,
+      "Croissant / Poly Haven": 0,
+      "Cookie / stacked instance": 0,
+      "Concha 1 / dough": 0,
+      "Concha 1 / segmented shell": 0,
+      "Concha 2 / dough": 0,
+      "Concha 2 / segmented shell": 0,
+      "Palmier / rolled laminated dough": 0
+    },
+    "min_foreground_coverage": 0.019190871369294607
+  },
+  "refined": {
+    "coverage": {
+      "Croissant / Poly Haven": 1.0,
+      "Palmier / rolled laminated dough": 1.0,
+      "3DCookie001": 1.0,
+      "Cookie / stacked instance": 1.0
+    },
+    "cloth_overlap": {
+      "3DBread001": 0,
+      "3DBread010": 0,
+      "3DBread013": 0,
+      "3DBread007": 0,
+      "3DCookie001": 0,
+      "Croissant / Poly Haven": 0,
+      "Cookie / stacked instance": 0,
+      "Concha 1 / dough": 0,
+      "Concha 1 / segmented shell": 0,
+      "Concha 2 / dough": 0,
+      "Concha 2 / segmented shell": 0,
+      "Palmier / rolled laminated dough": 0
+    },
+    "min_foreground_coverage": 1.0
+  },
+  "method": "exact camera projection for all base-mesh vertices of four foreground objects; evaluated cloth BVH intersection against 11 food components; not rendered visibility or all-scene collision"
+}

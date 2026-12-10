@@ -1,0 +1,67 @@
+[
+    {
+        "path":  "v5-refine.py",
+        "sha256":  "034c97bc56a822e5fb7821a6acd98c895460171f647696ed863e0e7cbcfe52df",
+        "bytes":  4326
+    },
+    {
+        "path":  "v5-validate.py",
+        "sha256":  "dd7379edcc4eaf5da6a3b4df1d54645c24969107eb74ad07727d251bfcad3edf",
+        "bytes":  1834
+    },
+    {
+        "path":  "v5.py",
+        "sha256":  "01bca74a9d84547d2547b0bcc5b16076e80ff7f017fff3fe727a8146ee4eb251",
+        "bytes":  13196
+    },
+    {
+        "path":  "v5-metrics.json",
+        "sha256":  "a41da5761901328083b4318829055912a8ce0c9a6b2471f8e6e93c1aecb85dda",
+        "bytes":  1638
+    },
+    {
+        "path":  "v5-refinement-metrics.json",
+        "sha256":  "f411e04ba5ccc2a399c0bc8eb7ed572343634153f556c8e5fc64518f0c9f2a73",
+        "bytes":  335
+    },
+    {
+        "path":  "v5-validation.json",
+        "sha256":  "43a8980a676087d74418002ebb677d47eefd00506a809ff2897eb6d13bc44c9a",
+        "bytes":  1587
+    },
+    {
+        "path":  "genesis-opening-v5-refined.blend",
+        "sha256":  "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+        "bytes":  248282290
+    },
+    {
+        "path":  "genesis-opening-v5.blend",
+        "sha256":  "d2e20594999203ec5f947d7811594d2ec1403140e33de4433e02f8f90348a6ca",
+        "bytes":  248264978
+    },
+    {
+        "path":  "evidence/croissant-v5-clay.png",
+        "sha256":  "4dc500dc809e4794d18538ccf47e3745aebdc3021f6422c76ebfdc0353b02dc1",
+        "bytes":  318948
+    },
+    {
+        "path":  "evidence/croissant-v5-wire.png",
+        "sha256":  "995cbbafb509295c7cda6a77a6020bd0271f72a0ba798189208ac3f217d78cd9",
+        "bytes":  370450
+    },
+    {
+        "path":  "evidence/opening-v5-panorama.png",
+        "sha256":  "9c65dde5d46194830cb1cc060a774c2a36caae2cbc02d33fb50b53c32db56503",
+        "bytes":  1711210
+    },
+    {
+        "path":  "evidence/opening-v5-refined.png",
+        "sha256":  "f26574f27c418fc2eb004d88f8db3867a05ebd8b8f22d86736661d8cce89c491",
+        "bytes":  1689007
+    },
+    {
+        "path":  "evidence/v5-comparison.jpg",
+        "sha256":  "e57e835443c4473495edae4c971fb00b60439624f9a7c1bee5ea871636a7894c",
+        "bytes":  277046
+    }
+]

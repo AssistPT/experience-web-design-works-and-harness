@@ -1,0 +1,55 @@
+{
+  "croissant_triangles_before": 1990,
+  "croissant_triangles_after": 191040,
+  "relief_displacement_max_mm": 0.6230674975773053,
+  "silhouette_warp_max_mm": 20,
+  "new_designs": [
+    "Concha dough and segmented sugar shell",
+    "Palmier swept pastry"
+  ],
+  "concha_instances": 2,
+  "topology": {
+    "Concha 1 / dough": {
+      "triangles": 3968,
+      "nonmanifold_edges": 0
+    },
+    "Concha 1 / segmented shell": {
+      "triangles": 11692,
+      "nonmanifold_edges": 0
+    },
+    "Concha 2 / dough": {
+      "triangles": 3968,
+      "nonmanifold_edges": 0
+    },
+    "Concha 2 / segmented shell": {
+      "triangles": 11692,
+      "nonmanifold_edges": 0
+    },
+    "Palmier / rolled laminated dough": {
+      "triangles": 19272,
+      "nonmanifold_edges": 0
+    },
+    "Croissant / Poly Haven": {
+      "triangles": 191040,
+      "nonmanifold_edges": 0
+    }
+  },
+  "cloth_overlap": {
+    "3DBread001": 0,
+    "3DBread010": 0,
+    "3DBread013": 0,
+    "3DBread007": 0,
+    "3DCookie001": 0,
+    "Croissant / Poly Haven": 0,
+    "Cookie / stacked instance": 0,
+    "Concha 1 / dough": 0,
+    "Concha 1 / segmented shell": 0,
+    "Concha 2 / dough": 0,
+    "Concha 2 / segmented shell": 0,
+    "Palmier / rolled laminated dough": 0
+  },
+  "visible_crumbs_before": 330,
+  "visible_crumbs_after": 110,
+  "composition": "reference top panel 1672x309; horizontal crop 2400x450, 5.333 aspect. Authored visual approximation, not exact match.",
+  "limitations": "procedural sugar shell and palmier, no product scans, relief authored not measured, whole-scene collision not checked"
+}

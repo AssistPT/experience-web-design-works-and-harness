@@ -1,0 +1,9 @@
+{
+  "projected_foreground_vertex_coverage": {
+    "Croissant / Poly Haven": 1.0,
+    "Palmier / rolled laminated dough": 1.0,
+    "3DCookie001": 1.0,
+    "Cookie / stacked instance": 1.0
+  },
+  "scope": "mesh vertices in camera frustum, not visibility or occlusion; same panoramic output resolution; artistic review required"
+}

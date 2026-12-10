@@ -1,0 +1,60 @@
+{
+    "comparisonMethod":  "V4 and two V5 renders, different framing and aspect ratios; V5 initial vs refined identical output resolution and same camera projection method; visual comparison against original concept",
+    "nextObjective":  "Rebuild hero scored sourdough and laminated pastry with source-matched shapes, granular flour and richer background before web",
+    "revision":  "opening-v5-refined",
+    "limitations":  "No actual product scans, no scene-wide intersection test, no native motion or web test. 2400x450 matches panorama, not full HD height. First sculpt solver stopped due expensive per-vertex normal recomputation; revised batch method succeeded.",
+    "editableMaster":  {
+                           "sha256":  "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+                           "location":  "C:\\Users\\SOPORTE IT\\Documents\\Creative-3D-Production-Lab\\Phase-III\\22-Genesis-Production\\genesis-opening-v5-refined.blend",
+                           "bytes":  248282290,
+                           "availability":  "Local SOPORTE-IT, not backed up to Git"
+                       },
+    "measurements":  [
+                         {
+                             "tolerance":  0,
+                             "name":  "Minimum foreground projected vertex coverage",
+                             "direction":  "higher",
+                             "method":  "All base-mesh vertices of four foreground objects using exact Blender camera projection, not occlusion",
+                             "after":  1,
+                             "before":  0.019190871369294607,
+                             "unit":  "fraction"
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Cloth-food triangle overlap pairs",
+                             "direction":  "lower",
+                             "method":  "Evaluated BVH triangle intersections for 11 components",
+                             "after":  0,
+                             "before":  0,
+                             "unit":  "pairs"
+                         }
+                     ],
+    "status":  "work-in-progress",
+    "evidence":  {
+                     "current":  {
+                                     "sha256":  "f26574f27c418fc2eb004d88f8db3867a05ebd8b8f22d86736661d8cce89c491",
+                                     "path":  "evidence/opening-v5-refined.png"
+                                 },
+                     "sourceManifest":  {
+                                            "sha256":  "15e8f8049ecda1a3ae6555571fbdab09b42f36def2af6ade4b234d4960defbef",
+                                            "path":  "v5-manifest.json"
+                                        },
+                     "metrics":  {
+                                     "sha256":  "43a8980a676087d74418002ebb677d47eefd00506a809ff2897eb6d13bc44c9a",
+                                     "path":  "v5-validation.json"
+                                 },
+                     "comparison":  {
+                                        "sha256":  "e57e835443c4473495edae4c971fb00b60439624f9a7c1bee5ea871636a7894c",
+                                        "path":  "evidence/v5-comparison.jpg"
+                                    },
+                     "previous":  {
+                                      "sha256":  "9c65dde5d46194830cb1cc060a774c2a36caae2cbc02d33fb50b53c32db56503",
+                                      "path":  "evidence/opening-v5-panorama.png"
+                                  }
+                 },
+    "candidate":  "Genesis II",
+    "referenceStatus":  "Original generated triptych recovered, original SHA256 c96b01f78face037741efa5b6db45b1704e74470d85c6bed6e4d6bc8326e8b85, 1672x941. First panel crop x=0..1671 y=0..308. Reference delivered separately to user, not stored in repository. No similarity score",
+    "scope":  "Panoramic opening shot geometry and framing; not a candidate release",
+    "artisticReview":  "More complete assortment and panoramic framing; clay croissant relief too shallow, palmier resembles two coils rather than puff pastry, concha seams still mechanical, background and flour lack realism. Not artistic approval.",
+    "changes":  "Two conchas and palmier authored as real meshes; croissant relief and silhouette deformation, panoramic layout; foreground framing correction"
+}
