@@ -1,0 +1,18 @@
+{
+  "source": "https://polyhaven.com/a/croissant",
+  "license": "CC0",
+  "triangles": 1990,
+  "files": {
+    "croissant_4k.blend": "3276948b40443c01b472c11ba8634d61277ef2847aa1032345bef5eac02a26c1",
+    "provenance.json": "c5b6652fbbae1feaffe451786cb857f32fb2c9ea09cdcbbcab1f3f532d9b7f96",
+    "textures\\croissant_diff_4k.jpg": "f70d05e6b1566474911e11efcf9247b2ce2f900c61117df2664a5fb67bc2fff8",
+    "textures\\croissant_nor_gl_4k.exr": "8602f0e9e3f857b20dc9b5f1117fc394703d00cc0ff25e11b4072cfcda33ea61",
+    "textures\\croissant_rough_4k.exr": "235f05a5951eb8f321e20565aa3885d982d775a984a24cf58fdfdb2cfe840dc8"
+  },
+  "grading": "art-directed toast tint; not measured food albedo",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "samples": 12
+}
