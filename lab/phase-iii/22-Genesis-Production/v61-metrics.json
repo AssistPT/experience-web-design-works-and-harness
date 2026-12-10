@@ -1,0 +1,41 @@
+{
+  "bread_v5": {
+    "triangles": 50000,
+    "connected_components": 17,
+    "nonmanifold_edges": 0
+  },
+  "bread_v61": {
+    "triangles": 50000,
+    "connected_components": 1,
+    "nonmanifold_edges": 0
+  },
+  "palmier_v5": {
+    "triangles": 19272,
+    "connected_components": 2,
+    "nonmanifold_edges": 0
+  },
+  "palmier_v61": {
+    "triangles": 35324,
+    "connected_components": 1,
+    "nonmanifold_edges": 0
+  },
+  "source": {
+    "id": "3DBread003",
+    "license": "CC0",
+    "url": "https://ambientcg.com/view?id=3DBread003",
+    "archive_sha256": "cac1eb38e72486ece491ff36e96ef71610e7a2c8e7307286b4b83cc6f8c803d2",
+    "maps": {
+      "3DBread003_HQ-2K-JPG_Color.jpg.001": [
+        2048,
+        2048
+      ],
+      "3DBread003_HQ-2K-JPG_NormalGL.jpg.001": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "limitations": "Palmier authored, not scanned. Manifold and connectivity do not prove lack of self-intersections or physical realism. Same width within pairs; isolated studio is not production shot.",
+  "bread_seconds": 32.07986000000528,
+  "palmier_seconds": 35.389344100003655
+}

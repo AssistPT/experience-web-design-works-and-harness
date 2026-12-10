@@ -1,0 +1,82 @@
+﻿[
+    {
+        "path":  "v61-study.py",
+        "sha256":  "6b615ddc51e8743a642a6c8d52a4244209f41e01da0f950cea2bc1defd530208",
+        "bytes":  7838
+    },
+    {
+        "path":  "v61-flour.py",
+        "sha256":  "12ca428e3bd1346dd83e4456e227610b60b16ad7f9cbcf1208c5e551afec522e",
+        "bytes":  1141
+    },
+    {
+        "path":  "v61-sources.ps1",
+        "sha256":  "73085de115f31748296670b7ffc1160547579ee66ad80119c4edf2f1bebda58d",
+        "bytes":  1060
+    },
+    {
+        "path":  "v61-delivery.ps1",
+        "sha256":  "ee24276d13317d950d69ff5c9935df1c3d08959b86966afc0680e295e0d0d081",
+        "bytes":  6082
+    },
+    {
+        "path":  "v61-metrics.json",
+        "sha256":  "219de3d583ac7f46afdd09765448f51478a38a3346daa2555f722c018ef320bc",
+        "bytes":  1139
+    },
+    {
+        "path":  "genesis-v61-asset-studio.blend",
+        "sha256":  "91cf0fdcae9223ec9a3471c1fbbf6dca354361ab07828c944d7bdf06dd75d56f",
+        "bytes":  241997815
+    },
+    {
+        "path":  "genesis-opening-v5-flour-only.blend",
+        "sha256":  "dfa2122853d5a92e34683e72cebef52e5f042e9454ead5ba7e529f82a7682252",
+        "bytes":  250093452
+    },
+    {
+        "path":  "genesis-opening-v5-refined.blend",
+        "sha256":  "95787fad13b1e3b27ad62c657d4cf0e1768368bb77ce0049b4ad31a93e12133a",
+        "bytes":  248282290
+    },
+    {
+        "path":  "source/3DBread003-v61.zip",
+        "sha256":  "cac1eb38e72486ece491ff36e96ef71610e7a2c8e7307286b4b83cc6f8c803d2",
+        "bytes":  29297668
+    },
+    {
+        "path":  "evidence/v61-source-contact.jpg",
+        "sha256":  "aa094055cb0285ec3682e219f44bf541b256803f4af8f7d68c1ca8572d45001f",
+        "bytes":  240197
+    },
+    {
+        "path":  "evidence/v61-bread-comparison.png",
+        "sha256":  "406fd629565933f03fe209b69e212f6404cbb26096a4dbf4dff17421044fdf8b",
+        "bytes":  1348984
+    },
+    {
+        "path":  "evidence/v61-palmier-comparison.png",
+        "sha256":  "2bcdabc1713729b6aef79ea5866a96f6c91b023407f9737cef7f9afc1307f2e5",
+        "bytes":  1270209
+    },
+    {
+        "path":  "evidence/v61-palmier-0.png",
+        "sha256":  "092f76fb6c7b88e08650014cb3a7144877154b36f48282b22a639d244cedb478",
+        "bytes":  527309
+    },
+    {
+        "path":  "evidence/v61-palmier-1.png",
+        "sha256":  "8b462de8274e30935bf244e8681d27d857b0a62d7975f47ef0a36373f5eb3574",
+        "bytes":  537383
+    },
+    {
+        "path":  "evidence/v61-flour-crop.png",
+        "sha256":  "6cfbedd6201958e4c0685807a3824d3f7cd7ba82853c806a0d6306fbbcc0262b",
+        "bytes":  183964
+    },
+    {
+        "path":  "evidence/v61-flour-comparison.jpg",
+        "sha256":  "9ad327c92e27c8c2e579a354bafc777cb84b926ca7f9cd6c3b96ff82077bd553",
+        "bytes":  39857
+    }
+]

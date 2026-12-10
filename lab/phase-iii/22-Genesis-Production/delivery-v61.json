@@ -1,0 +1,69 @@
+﻿{
+    "comparisonMethod":  "Bread and palmier pair renders under identical studio conditions within each pair, equal maximum horizontal dimensions, left V5 right V6.1. Flour comparison uses crop of locked V5 render vs cropped camera render, near-identical pixel coordinates subject to rounding and render sampling.",
+    "nextObjective":  "Obtain photogrammetry of real palmier or use a solid silhouette with shallow compressed layer grooves and toasted texture rather than hollow spiral tubes. Test under controlled lower exposure; recover exact reference and evaluate actual product photographs before reintegration.",
+    "revision":  "v6.1-asset-studio",
+    "limitations":  "No scan of actual Pan Trillizos product; no self-intersection audit, exact concept match, full scene comparison, motion, or web test. Connectivity is structural only. Studio master has bread visibility as saved; script toggles palmier visibility.",
+    "editableMaster":  {
+                           "sha256":  "91cf0fdcae9223ec9a3471c1fbbf6dca354361ab07828c944d7bdf06dd75d56f",
+                           "location":  "C:\\Users\\SOPORTE IT\\Documents\\Creative-3D-Production-Lab\\Phase-III\\22-Genesis-Production\\genesis-v61-asset-studio.blend",
+                           "bytes":  241997815,
+                           "availability":  "Local SOPORTE-IT, not backed up to Git; second flour-only master in manifest"
+                       },
+    "measurements":  [
+                         {
+                             "tolerance":  0,
+                             "name":  "Palmier connected components",
+                             "direction":  "lower",
+                             "method":  "BMesh edge-connected vertex traversal, normalized base meshes",
+                             "before":  2,
+                             "unit":  "components",
+                             "after":  1
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Palmier nonmanifold edges",
+                             "direction":  "lower",
+                             "method":  "BMesh edge manifold predicate",
+                             "before":  0,
+                             "unit":  "edges",
+                             "after":  0
+                         },
+                         {
+                             "tolerance":  0,
+                             "name":  "Bread nonmanifold edges",
+                             "direction":  "lower",
+                             "method":  "BMesh edge manifold predicate",
+                             "before":  0,
+                             "unit":  "edges",
+                             "after":  0
+                         }
+                     ],
+    "status":  "work-in-progress",
+    "evidence":  {
+                     "current":  {
+                                     "sha256":  "8b462de8274e30935bf244e8681d27d857b0a62d7975f47ef0a36373f5eb3574",
+                                     "path":  "evidence/v61-palmier-1.png"
+                                 },
+                     "sourceManifest":  {
+                                            "sha256":  "3de4c1739f5f4b9c71c205ffb8765b7f7b2dfc08f1ab5729e1fe8378dd2a4dec",
+                                            "path":  "v61-manifest.json"
+                                        },
+                     "metrics":  {
+                                     "sha256":  "219de3d583ac7f46afdd09765448f51478a38a3346daa2555f722c018ef320bc",
+                                     "path":  "v61-metrics.json"
+                                 },
+                     "comparison":  {
+                                        "sha256":  "2bcdabc1713729b6aef79ea5866a96f6c91b023407f9737cef7f9afc1307f2e5",
+                                        "path":  "evidence/v61-palmier-comparison.png"
+                                    },
+                     "previous":  {
+                                      "sha256":  "092f76fb6c7b88e08650014cb3a7144877154b36f48282b22a639d244cedb478",
+                                      "path":  "evidence/v61-palmier-0.png"
+                                  }
+                 },
+    "candidate":  "Genesis II",
+    "referenceStatus":  "Exact concept original recorded by V5 SHA256 but not retrieved in this session. No direct reference fidelity comparison.",
+    "scope":  "Isolated asset comparison and separate flour-only transfer, not recomposed panorama",
+    "artisticReview":  "Bread source scan is more flour-coated and lower profile than baseline, not approved as replacement. Palmier connects both spirals but large gaps, seams and pale raw-dough appearance remain; rejected for integration. Flour transfer is visually improved versus smooth mound, still coarse rather than fine powder; separate candidate only.",
+    "changes":  "Inspected 16 ambientCG thumbnails, downloaded 3DBread003 HQ 2K CC0 archive and rendered scan against V5. Authored connected palmier strip; copied V6 flour only into separate V5 master."
+}
