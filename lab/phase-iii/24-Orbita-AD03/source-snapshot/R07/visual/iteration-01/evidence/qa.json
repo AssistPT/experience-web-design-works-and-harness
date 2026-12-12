@@ -1,0 +1,139 @@
+{
+  "first": {
+    "ready": true,
+    "failed": false,
+    "p": 0,
+    "goal": 0,
+    "selected": -1,
+    "weights": [
+      0,
+      0,
+      0
+    ],
+    "renders": 1,
+    "width": 1440,
+    "height": 810,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "a": {
+    "ready": true,
+    "failed": false,
+    "p": 0.6801801801801802,
+    "goal": 0.6801801801801802,
+    "selected": -1,
+    "weights": [
+      0,
+      0,
+      0
+    ],
+    "renders": 70,
+    "width": 1280,
+    "height": 720,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "r": {
+    "ready": true,
+    "failed": false,
+    "p": 0.12012012012012012,
+    "goal": 0.12012012012012012,
+    "selected": -1,
+    "weights": [
+      0,
+      0,
+      0
+    ],
+    "renders": 133,
+    "width": 1280,
+    "height": 720,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "a2": {
+    "ready": true,
+    "failed": false,
+    "p": 0.6801801801801802,
+    "goal": 0.6801801801801802,
+    "selected": -1,
+    "weights": [
+      0,
+      0,
+      0
+    ],
+    "renders": 196,
+    "width": 1280,
+    "height": 720,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "f": {
+    "ready": true,
+    "failed": false,
+    "p": 0.7601351351351351,
+    "goal": 0.7601351351351351,
+    "selected": 1,
+    "weights": [
+      0,
+      1,
+      0
+    ],
+    "renders": 264,
+    "width": 1280,
+    "height": 720,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "resize": {
+    "ready": true,
+    "failed": false,
+    "p": 0.7601664929030945,
+    "goal": 0.760166506564201,
+    "selected": -1,
+    "weights": [
+      0,
+      0.00043546331575316534,
+      0
+    ],
+    "renders": 325,
+    "width": 390,
+    "height": 844,
+    "webgl": true,
+    "reduced": false,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "aria": "true",
+  "idle": 0,
+  "interrupted": {
+    "ready": true,
+    "failed": false,
+    "p": 0.3000320204931156,
+    "goal": 0.3000320204931156,
+    "selected": -1,
+    "weights": [
+      0,
+      0,
+      0
+    ],
+    "renders": 327,
+    "width": 390,
+    "height": 844,
+    "webgl": true,
+    "reduced": true,
+    "error": 0,
+    "trianglesPerPanel": 2016
+  },
+  "unique": null,
+  "errors": []
+}

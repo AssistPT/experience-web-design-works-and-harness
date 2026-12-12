@@ -1,0 +1,70 @@
+{
+  "assets": [
+    {
+      "file": "hero-02.glb",
+      "bytes": 4084692,
+      "embedded_image_bytes": 4068585,
+      "other_buffer_view_bytes": 13255,
+      "other_bytes": 2852,
+      "morph_primitives": 0
+    },
+    {
+      "file": "hero-01.glb",
+      "bytes": 3640704,
+      "embedded_image_bytes": 3532974,
+      "other_buffer_view_bytes": 104896,
+      "other_bytes": 2834,
+      "morph_primitives": 0
+    },
+    {
+      "file": "hero-03.glb",
+      "bytes": 3555772,
+      "embedded_image_bytes": 2692648,
+      "other_buffer_view_bytes": 855155,
+      "other_bytes": 7969,
+      "morph_primitives": 0
+    }
+  ],
+  "initial_asset_bytes": 4084692,
+  "all_asset_bytes": 11281168,
+  "r04_original": {
+    "file": "fold.glb",
+    "bytes": 47433160,
+    "embedded_image_bytes": 38949896,
+    "other_buffer_view_bytes": 8444872,
+    "other_bytes": 38392,
+    "morph_primitives": 22
+  },
+  "initial_requests": [
+    "hero-02.glb"
+  ],
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "unique_frames": 192,
+  "hero_size": [
+    1920,
+    1080
+  ],
+  "reveal_size": [
+    1920,
+    1080
+  ],
+  "initial_triangles_render_counter": 153840,
+  "initial_calls_render_counter": 18,
+  "peak_sampled_triangles_render_counter": 373104,
+  "peak_sampled_calls_render_counter": 30,
+  "limitations": [
+    "Render counters can include shadow passes; no steady-state FPS certification.",
+    "Procedural architectural surfaces are not photogrammetric pastry.",
+    "2K runtime assets are derived from preserved masters, not proof of equal texture detail.",
+    "No official SKU identification."
+  ]
+}

@@ -1,0 +1,35 @@
+# Órbita AD-03 — handoff desde casa, 2026-12-12
+
+## Leer primero
+Última revisión R08, **rechazada internamente como arte final**. No existe autorización artística ni de producción. Rama de continuidad `orbita-ad03-home-handoff`; main no se modifica. Este directorio conserva contexto y código de laboratorio, no una candidatura ni un build publicable. Leer también el HANDOFF.md anterior y harness/v1.6/ART-DIRECTION-AND-PRODUCTION.md. No crear otro harness ni AD-04 para evadir el gate. Mantener todas las versiones.
+
+## Objetivo y restricciones
+Experiencia digital Pan Trillizos excepcional, estándar interno mínimo 8,5/10, aspiración 9,5/10 (no puntuaciones oficiales). Órbita = relaciones humanas, encuentros, momentos cotidianos y continuidad entre contextos. Atlas = territorio, historia, distribución, mapa. Materia = elaboración y experiencia sensorial. No mezclarlos. No tocar sitio oficial, ERP, recursos originales, main ni publicar activos privados. Sin gastos no autorizados. Aprobación humana explícita antes de producción completa. Los alimentos ilustrativos, fotografías sintéticas y personas generadas no son SKU ni clientes/trabajadores reales.
+
+## Historia y decisiones
+| Revisión | Aporte que se conserva | Resultado y motivo de rechazo |
+|---|---|---|
+| AD-02 | Evidencia histórica y aprendizajes | Rechazadas todas las opciones; no revivir como nueva candidatura. |
+| R01–R03 | Blender/Cycles editable, tres líneas: núcleo escultórico, coreografía de encuentros, escala/contexto. 39 renders, 9 escenas, CC0 croissant 4K, recuperación WebGL. | Expositor/maqueta, productos pobres, contexto vacío. Se conserva A como investigación; B y C aportan mecanismos, no candidatas. |
+| R04/R04-R2 | Misma geometría Blender–Three.js, 22 piezas con morph target, 192 fotogramas reales / 8 s / 24 fps, 1920×1080 still, selección, reversibilidad; GLB 47,43→33,67 MB. | Superficie ondulada parece madera/espuma/fieltro; todos los productos visibles; aplanamiento no es revelación. Auditoría orientativa ~6/10. |
+| R05 | Umbral del sabor: fractura y segunda apertura, scroll reversible, selección amortiguada, oclusiones, tipografía sincronizada, carga progresiva, 4,08 MB inicial / 11,28 MB tres GLB; 192 frames / 8 s. | Arquitectura sigue pareciendo papel/madera, productos separados, calidad gastronómica insuficiente. No aprobar. |
+| R06 | De mano en mano: historia de reparto desde 1993, azul/crema con rojo experimental, gráfica impresa, logo auténtico, fotografía de sitio identificada; DOM/SVG, 144 frames / 6 s, 408 KB recursos, recuperación WebGL en copia aislada. | Parece cartel animado; bordes y repetición de recortes; ruta recuerda Atlas; no hay acontecimiento. |
+| R07 | La mesa que crece: narrativa humana y gesto de compartir; dos estudios, planos y gesto, 288 frames / dos secuencias de 6 s. Scroll, arrastre, selección, móvil, reposo. | Planos parecen galería; gesto es interpolación/máscara radial con deformación UV entre fotos, no transformación espacial. Pierde personalidad de R06. No volver a esa solución. |
+| R08 | Haz lugar: separador articulado se convierte en extensión de mesa; mismo plato atraviesa unión o permanece al centro según elección; silla cambia posición. Blender R1/R2, 144 frames reales WebGL / 6 s, 24 fps; color recuperado tras primera exportación blanca. | Maqueta sin actores, alimento CC0 insuficiente como publicidad, interfaz de laboratorio, no hero extraordinario; no se obtuvo fotograma objetivo adicional, no película Cycles completa ni audio. No aprobar. |
+
+## Estado verificable R08
+- `R08-previs.blend`, `R08-previs-R2.blend`, `renders/hero-R2.png` nativo 1920×1080.
+- `film-6s.mp4`: 960×540, 144 fotogramas distintos, 24 fps, 6 s (captura de navegador, no master audiovisual).
+- GLB master 26.171.080 bytes; runtime corregido 4.587.580 bytes. Texturas UV derivadas de rangos de color, NO bake exacto; se preservó export inicial.
+- 312 draw calls iniciales; pendiente batching/medición sostenida y paridad material. No equiparar compresión a rendimiento.
+- Scroll, interrupción, retorno exacto, dos destinos físicos del plato, selección persistente al redimensionar, reducción de movimiento, reposo sin nuevos renders y 0 errores JS observados. 18 imágenes de revisión y enlaces locales comprobados. Ver QA y resultados.
+- `REVIEW-R08.html` y `ABRIR-R08.cmd` en el árbol privado restaurado; `BRIEF-CAPTURA.md` contiene guion de seis segundos y captura necesaria.
+
+## Investigación aplicada y límites
+Oryzo/Lusion: jerarquía del producto y composición; Bonnie Plants/BUCK: continuidad del alimento/cámara y realismo mágico; The Boat/Distil: control narrativo; Gucci Flora/AQuest: composición híbrida; Magical Forest/Dept+Dogstudio: universo comercial. R08 visitó Oryzo en vivo; otros cuatro casos/fichas documentales, no navegación completa. R05 Igloo y Planetoño parciales, Rainforest fallo certificado. R06 Simply Chocolate, A Bella Andrade, BelVita/Trizz y fotografía gastronómica; R07 Impossible Experience/MOWE. No copiar estéticas ni confundir premios. Capturas y resultados originales en paquete privado. Catálogo 2024 confirma línea de hojaldre, pan galleta, pan levadura; no afirmar que sean las únicas ni que ilustraciones sean SKU. Historia 1993 vs logotipo EST. 2012 son referencias diferentes.
+
+## Método obligatorio para continuar
+No empezar por frontend, shader o geometría genérica. Dirección cinematográfica → acontecimiento → storyboard → recursos independientes concebidos para el movimiento → composición → animación → control interactivo. Un acontecimiento de 5–12 s con expectativa, continuidad física/visual, transformación significativa, contexto distinto y resolución humana. Recuperar gráfica R06, humanidad R07, profundidad R05, integración R04, DCC R03 sin sacrificar dimensiones. No otra tabla, pedestal, cueva, galería, zoom, transición radial, montaje de fotos incompatibles o simple fondo con titulares. Diseñar recursos de captura, escala, óptica, dirección de luz, sombras, alfa/mattes, fondos limpios, manos y continuidad. Usar offline/híbrido si aporta valor. Comparar objetivo → DCC/film → interacción. Referentes internacionales deben tener consecuencias verificables. Entregables: hero publicitario, película continua, control aislado reversible. No aplicación completa ni aprobación fabricada. R08 sigue abierta; no empezar R09 automáticamente.
+
+## Recuperación
+El repo público solo contiene fuentes de laboratorio y evidencia textual no sensible. El paquete privado contiene el árbol completo de experimentos, activos CC0, recursos históricos, modelos, imágenes, capturas y clips; no ponerlo en Git público. Restaurar bajo C:\CreativeProduction, sin sobreescribir archivos existentes. Ver RESTORE.md y el manifiesto de transferencia. Los HTML de revisión no funcionan solo con el clone; requieren sus recursos privados. Los scripts históricos conservan rutas absolutas y versiones originales: adaptar al entorno del trabajo en una copia. No reconstruir infraestructura sin comprobarla. SOPORTE-IT estaba offline al preparar este handoff; no afirmar paridad de ese equipo.

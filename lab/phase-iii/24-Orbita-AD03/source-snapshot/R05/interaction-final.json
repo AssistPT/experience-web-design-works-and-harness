@@ -1,0 +1,68 @@
+{
+  "before": {
+    "p": 0.8922681325465306,
+    "scrollGoal": 0.9000771604938271,
+    "focus": 0.9913240461039895,
+    "focusGoal": 1,
+    "selected": 1,
+    "loaded": 3,
+    "webgl2": true,
+    "triangles": 239242,
+    "drawCalls": 22,
+    "position": [
+      -4.252550516365701,
+      1.9095446913325023,
+      -5.714109538392165
+    ],
+    "error": 0,
+    "width": 1280,
+    "height": 720
+  },
+  "after": {
+    "p": 0.9000742467588001,
+    "scrollGoal": 0.9000771604938271,
+    "focus": 0.9999967627941753,
+    "focusGoal": 1,
+    "selected": 2,
+    "loaded": 3,
+    "webgl2": true,
+    "triangles": 323402,
+    "drawCalls": 25,
+    "position": [
+      6.49446344707075,
+      1.3801810665454832,
+      -6.699504360678353
+    ],
+    "error": 0,
+    "width": 1280,
+    "height": 720
+  },
+  "switchSamples": 65,
+  "maxCameraStep": 1.0922026182250437,
+  "reduced": {
+    "aria": "true",
+    "p": 0.9000771604938271,
+    "scrollGoal": 0.9000771604938271,
+    "focus": 1,
+    "focusGoal": 1,
+    "selected": 0,
+    "loaded": 3,
+    "webgl2": true,
+    "triangles": 349248,
+    "drawCalls": 28,
+    "position": [
+      3.2,
+      2.0931777397991884,
+      1.2000000000000002
+    ],
+    "error": 0,
+    "width": 1280,
+    "height": 720
+  },
+  "review": {
+    "images": 14,
+    "broken": [],
+    "missingLinks": []
+  },
+  "errors": []
+}

@@ -1,0 +1,90 @@
+{
+  "first": {
+    "ready": true,
+    "failed": false,
+    "p": 0,
+    "goal": 0,
+    "selected": 0,
+    "renders": 1,
+    "reduced": false,
+    "width": 1440,
+    "height": 810,
+    "error": 0
+  },
+  "a": {
+    "ready": true,
+    "failed": false,
+    "p": 0,
+    "goal": 0,
+    "selected": 0,
+    "renders": 1,
+    "reduced": false,
+    "width": 1280,
+    "height": 720,
+    "error": 0
+  },
+  "r": {
+    "ready": true,
+    "failed": false,
+    "p": 0.13002525922932628,
+    "goal": 0.13020833333333334,
+    "selected": 0,
+    "renders": 46,
+    "reduced": false,
+    "width": 1280,
+    "height": 720,
+    "error": 0
+  },
+  "f": {
+    "ready": true,
+    "failed": false,
+    "p": 0.8296622511052124,
+    "goal": 0.8298611111111112,
+    "selected": 1,
+    "renders": 103,
+    "reduced": false,
+    "width": 1280,
+    "height": 720,
+    "error": 0
+  },
+  "resize": {
+    "ready": true,
+    "failed": false,
+    "p": 0.82976236015467,
+    "goal": 0.8298611111111112,
+    "selected": 1,
+    "renders": 104,
+    "reduced": false,
+    "width": 390,
+    "height": 844,
+    "error": 0
+  },
+  "aria": "true",
+  "idle": 0,
+  "interrupted": {
+    "ready": true,
+    "failed": false,
+    "p": 0.23000987166831188,
+    "goal": 0.23000987166831194,
+    "selected": 1,
+    "renders": 106,
+    "reduced": true,
+    "width": 390,
+    "height": 844,
+    "error": 0
+  },
+  "drag": {
+    "ready": true,
+    "failed": false,
+    "p": 0.8298611111111112,
+    "goal": 0.8298611111111112,
+    "selected": 1,
+    "renders": 126,
+    "reduced": true,
+    "width": 1280,
+    "height": 720,
+    "error": 0
+  },
+  "unique": null,
+  "errors": []
+}

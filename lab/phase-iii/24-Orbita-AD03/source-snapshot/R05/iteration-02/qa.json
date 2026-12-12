@@ -1,0 +1,295 @@
+{
+  "initialRequests": [
+    "hero-02.glb"
+  ],
+  "shots": [
+    {
+      "p": 0,
+      "scrollGoal": 0,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 1,
+      "webgl2": true,
+      "triangles": 289360,
+      "drawCalls": 18,
+      "position": [
+        -0.8,
+        2.3,
+        12.6
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.26,
+      "scrollGoal": 0.26,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 289360,
+      "drawCalls": 18,
+      "position": [
+        0.0863895710539646,
+        2.124144354253652,
+        9.1864512336493
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.52,
+      "scrollGoal": 0.52,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 248592,
+      "drawCalls": 16,
+      "position": [
+        1.3837741359180378,
+        1.7936973087802328,
+        3.3337082313293633
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.73,
+      "scrollGoal": 0.73,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 447472,
+      "drawCalls": 27,
+      "position": [
+        1.9838953692847516,
+        3.0971012172957235,
+        1.8371040537948458
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 1,
+      "scrollGoal": 1,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 508624,
+      "drawCalls": 30,
+      "position": [
+        -0.3500000000000001,
+        5.200000000000001,
+        7.4
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.9,
+      "scrollGoal": 0.9,
+      "focus": 1,
+      "focusGoal": 1,
+      "selected": 0,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 467856,
+      "drawCalls": 28,
+      "position": [
+        3.2,
+        2.0931777397991884,
+        1.2000000000000002
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.9,
+      "scrollGoal": 0.9,
+      "focus": 1,
+      "focusGoal": 1,
+      "selected": 1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 329256,
+      "drawCalls": 20,
+      "position": [
+        -4.3,
+        1.8865506454664756,
+        -5.800000000000001
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    },
+    {
+      "p": 0.9,
+      "scrollGoal": 0.9,
+      "focus": 1,
+      "focusGoal": 1,
+      "selected": 2,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 425098,
+      "drawCalls": 25,
+      "position": [
+        6.5,
+        1.379911789455278,
+        -6.699999999999999
+      ],
+      "error": 0,
+      "width": 1440,
+      "height": 810
+    }
+  ],
+  "live": {
+    "a": {
+      "p": 0.5784623476402179,
+      "scrollGoal": 0.5798611111111112,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 207824,
+      "drawCalls": 14,
+      "position": [
+        1.6259988187284347,
+        1.8629594452076816,
+        2.228986422135928
+      ],
+      "error": 0,
+      "width": 1280,
+      "height": 720
+    },
+    "rev": {
+      "p": 0.12142928255059912,
+      "scrollGoal": 0.11998456790123457,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 289360,
+      "drawCalls": 18,
+      "position": [
+        -0.4457178706493532,
+        2.2019241861284082,
+        11.249839572100798
+      ],
+      "error": 0,
+      "width": 1280,
+      "height": 720
+    },
+    "last": {
+      "p": 0.9278774268081489,
+      "scrollGoal": 0.9301697530864198,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 508624,
+      "drawCalls": 30,
+      "position": [
+        0.6547341291048638,
+        4.749059623513992,
+        5.2121686004598295
+      ],
+      "error": 0,
+      "width": 1280,
+      "height": 720
+    },
+    "select": {
+      "p": 0.9301682935448063,
+      "scrollGoal": 0.9301697530864198,
+      "focus": 0.9985049565365197,
+      "focusGoal": 1,
+      "selected": 1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 329256,
+      "drawCalls": 20,
+      "position": [
+        -4.299967037811913,
+        1.886569908324137,
+        -5.799925740503319
+      ],
+      "error": 0,
+      "width": 1280,
+      "height": 720
+    },
+    "resize": {
+      "p": 0.9301984374649532,
+      "scrollGoal": 0.9301989150090416,
+      "focus": 0.9999766846822679,
+      "focusGoal": 1,
+      "selected": 1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 308870,
+      "drawCalls": 18,
+      "position": [
+        -4.299999991976243,
+        1.8865506501562073,
+        -5.799999981920302
+      ],
+      "error": 0,
+      "width": 1024,
+      "height": 768
+    },
+    "interrupt": {
+      "p": 0.41185700717811824,
+      "scrollGoal": 0.41012658227848103,
+      "focus": 0.0033272028412504374,
+      "focusGoal": 0,
+      "selected": 1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 488240,
+      "drawCalls": 29,
+      "position": [
+        0.8575689663037376,
+        2.089644691070987,
+        6.040170118682722
+      ],
+      "error": 0,
+      "width": 1024,
+      "height": 768
+    },
+    "final": {
+      "p": 0.0012279392248766556,
+      "scrollGoal": 0,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 3,
+      "webgl2": true,
+      "triangles": 289360,
+      "drawCalls": 18,
+      "position": [
+        -0.796318770834971,
+        2.299077233663647,
+        12.585890670738301
+      ],
+      "error": 0,
+      "width": 1024,
+      "height": 768
+    }
+  },
+  "errors": []
+}

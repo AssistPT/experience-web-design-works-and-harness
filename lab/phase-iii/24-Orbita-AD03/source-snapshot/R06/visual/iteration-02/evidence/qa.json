@@ -1,0 +1,110 @@
+{
+  "a": {
+    "pos": 1.9994581128667468,
+    "goal": 2,
+    "selection": 0,
+    "choice": [
+      1,
+      0,
+      0
+    ],
+    "renders": 78,
+    "mobile": false,
+    "reduced": false,
+    "chapter": 2,
+    "active": true
+  },
+  "r": {
+    "pos": 0.7198305000111476,
+    "goal": 0.7194444444444444,
+    "selection": 0,
+    "choice": [
+      1,
+      0,
+      0
+    ],
+    "renders": 154,
+    "mobile": false,
+    "reduced": false,
+    "chapter": 1,
+    "active": false
+  },
+  "c": {
+    "pos": 1.9995705509753732,
+    "goal": 2,
+    "selection": 0,
+    "choice": [
+      1,
+      0,
+      0
+    ],
+    "renders": 229,
+    "mobile": false,
+    "reduced": false,
+    "chapter": 2,
+    "active": true
+  },
+  "f": {
+    "pos": 2.999857088957917,
+    "goal": 3,
+    "selection": 1,
+    "choice": [
+      0.0001428664900254163,
+      0.9998571335099745,
+      0
+    ],
+    "renders": 315,
+    "mobile": false,
+    "reduced": false,
+    "chapter": 3,
+    "active": true
+  },
+  "resize": {
+    "pos": 3,
+    "goal": 3,
+    "selection": 1,
+    "choice": [
+      0,
+      1,
+      0
+    ],
+    "renders": 319,
+    "mobile": true,
+    "reduced": false,
+    "chapter": 3,
+    "active": true
+  },
+  "interrupt": {
+    "pos": 0.8001733278518594,
+    "goal": 0.7997630331753555,
+    "selection": 1,
+    "choice": [
+      0,
+      1,
+      0
+    ],
+    "renders": 395,
+    "mobile": true,
+    "reduced": false,
+    "chapter": 1,
+    "active": false
+  },
+  "reduced": {
+    "pos": 0.7997630331753555,
+    "goal": 0.7997630331753555,
+    "selection": 1,
+    "choice": [
+      0,
+      1,
+      0
+    ],
+    "renders": 397,
+    "mobile": true,
+    "reduced": true,
+    "chapter": 1,
+    "active": false
+  },
+  "aria": "true",
+  "idleDraws": 0,
+  "errors": []
+}

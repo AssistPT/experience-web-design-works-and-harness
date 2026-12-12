@@ -1,0 +1,96 @@
+{
+  "unique_motion_frames": 192,
+  "video": {
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "24/1",
+    "duration": "8.000000",
+    "nb_frames": "192",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "compressed_frame_mae_rgb_0_255": [
+    0.17282342910766602,
+    0.28113362193107605,
+    0.2530844807624817,
+    0.204603910446167,
+    0.14463670551776886,
+    0.13702867925167084
+  ],
+  "web": {
+    "init": {
+      "webgl2": true,
+      "meshes": 32,
+      "morphCount": 22,
+      "missing": [],
+      "frames": 192,
+      "error": 0,
+      "triangles": 450508,
+      "drawCalls": 63
+    },
+    "timing": {
+      "median": 0.3999999761581421,
+      "p95": 1.5,
+      "min": 0.19999992847442627,
+      "max": 1.5,
+      "samples": 36
+    },
+    "intervals": {
+      "samples": 63,
+      "median": 13.300000000000182,
+      "p95": 13.400000000000091,
+      "max": 253.30000000000018
+    },
+    "focus": [
+      {
+        "name": "Hero01",
+        "ok": true,
+        "hash": "3f7b2a3bb77d08ca0ca50dc54a8170cdd6e5584a13dcbafb646406720fd89d37"
+      },
+      {
+        "name": "Hero02",
+        "ok": true,
+        "hash": "5d81404962925fcd6ce9fb0a400ef8f5def1bc2bc1795bad94151dc1e7a753f7"
+      },
+      {
+        "name": "Hero03",
+        "ok": true,
+        "hash": "c02d7b24e160b6f1bca6bbce5e078d61746b24fec950e53fb34a31bcefa853df"
+      }
+    ],
+    "reverseExact": true,
+    "errors": [],
+    "video": {
+      "frames": 192,
+      "fps": 24,
+      "seconds": 8,
+      "bytes": 1139785,
+      "avgCaptureMs": 11.416666666666666
+    }
+  },
+  "compressed": {
+    "stat": {
+      "webgl2": true,
+      "meshes": 32,
+      "morphCount": 22,
+      "missing": [],
+      "frames": 192,
+      "error": 0,
+      "triangles": 450508,
+      "drawCalls": 63
+    },
+    "errors": [],
+    "reverseExact": true,
+    "originalBytes": 47433160,
+    "compressedBytes": 33670468
+  },
+  "hero_dimensions": [
+    1920,
+    1080
+  ],
+  "composite_dimensions": [
+    1920,
+    1080
+  ]
+}

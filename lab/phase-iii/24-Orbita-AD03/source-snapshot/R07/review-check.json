@@ -1,0 +1,18 @@
+{
+  "images": 20,
+  "broken": [],
+  "videos": [
+    {
+      "duration": 6,
+      "w": 960,
+      "h": 540
+    },
+    {
+      "duration": 6,
+      "w": 960,
+      "h": 540
+    }
+  ],
+  "missing": [],
+  "errors": []
+}

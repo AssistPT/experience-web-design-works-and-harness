@@ -1,0 +1,181 @@
+{
+  "video": {
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "24/1",
+    "duration": "6.000000",
+    "nb_frames": "144",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "unique_frames": 144,
+  "asset_bytes": 408256,
+  "hybrid": {
+    "a": {
+      "pos": 1.9993296112697607,
+      "goal": 2,
+      "selection": 0,
+      "choice": [
+        1,
+        0,
+        0
+      ],
+      "renders": 77,
+      "mobile": false,
+      "reduced": false,
+      "chapter": 2,
+      "active": true
+    },
+    "r": {
+      "pos": 0.7198307701917267,
+      "goal": 0.7194444444444444,
+      "selection": 0,
+      "choice": [
+        1,
+        0,
+        0
+      ],
+      "renders": 153,
+      "mobile": false,
+      "reduced": false,
+      "chapter": 1,
+      "active": false
+    },
+    "c": {
+      "pos": 1.9996138975155644,
+      "goal": 2,
+      "selection": 0,
+      "choice": [
+        1,
+        0,
+        0
+      ],
+      "renders": 229,
+      "mobile": false,
+      "reduced": false,
+      "chapter": 2,
+      "active": true
+    },
+    "f": {
+      "pos": 2.9998568646854396,
+      "goal": 3,
+      "selection": 1,
+      "choice": [
+        0.00014309525937613319,
+        0.9998569047406239,
+        0
+      ],
+      "renders": 315,
+      "mobile": false,
+      "reduced": false,
+      "chapter": 3,
+      "active": true
+    },
+    "resize": {
+      "pos": 3,
+      "goal": 3,
+      "selection": 1,
+      "choice": [
+        0,
+        1,
+        0
+      ],
+      "renders": 319,
+      "mobile": true,
+      "reduced": false,
+      "chapter": 3,
+      "active": true
+    },
+    "interrupt": {
+      "pos": 0.8002198724464854,
+      "goal": 0.7997630331753555,
+      "selection": 1,
+      "choice": [
+        0,
+        1,
+        0
+      ],
+      "renders": 395,
+      "mobile": true,
+      "reduced": false,
+      "chapter": 1,
+      "active": false
+    },
+    "reduced": {
+      "pos": 0.7997630331753555,
+      "goal": 0.7997630331753555,
+      "selection": 1,
+      "choice": [
+        0,
+        1,
+        0
+      ],
+      "renders": 397,
+      "mobile": true,
+      "reduced": true,
+      "chapter": 1,
+      "active": false
+    },
+    "aria": "true",
+    "idleDraws": 0,
+    "errors": []
+  },
+  "baseline_repair": {
+    "initialAria": "true",
+    "selected": {
+      "p": 0.8999341672152732,
+      "scrollGoal": 0.8999341672152732,
+      "focus": 1,
+      "focusGoal": 1,
+      "selected": 1,
+      "loaded": 3,
+      "rendered": 4,
+      "webgl2": true,
+      "triangles": 224200,
+      "drawCalls": 19,
+      "position": [
+        -2.35,
+        2.0865506454664757,
+        -2.587230769230768
+      ],
+      "error": 0,
+      "width": 390,
+      "height": 844
+    },
+    "idleDraws": 0,
+    "contextLossSimulated": true,
+    "mainFailure": "Pan Trillizos\n\nLa experiencia 3D no está disponible en este dispositivo.\n\nReintentar Consultar catálogo",
+    "secondary": {
+      "notice": "Algunas referencias no están disponibles.",
+      "stats": {
+        "p": 0.7478769086584881,
+        "scrollGoal": 0.75,
+        "focus": 0,
+        "focusGoal": 0,
+        "selected": -1,
+        "loaded": 2,
+        "rendered": 35,
+        "webgl2": true,
+        "triangles": 330738,
+        "drawCalls": 26,
+        "position": [
+          2.004762491218572,
+          3.26734908831226,
+          1.8829378180473642
+        ],
+        "error": 0,
+        "width": 1280,
+        "height": 720
+      },
+      "loading": true
+    },
+    "noWebgl": "Pan Trillizos\n\nLa experiencia 3D no está disponible en este dispositivo.\n\nReintentar Consultar catálogo"
+  },
+  "brand_catalog_verified": [
+    "Linea de hojaldre",
+    "Linea pan galleta",
+    "Linea pan levadura"
+  ],
+  "source_policy": "Private review only; concepts synthetic, not final product images. Public brand files retained unmodified. Original R05 unchanged."
+}

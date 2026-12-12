@@ -1,0 +1,51 @@
+{
+  "initialAria": "true",
+  "selected": {
+    "p": 0.8999341672152732,
+    "scrollGoal": 0.8999341672152732,
+    "focus": 1,
+    "focusGoal": 1,
+    "selected": 1,
+    "loaded": 3,
+    "rendered": 4,
+    "webgl2": true,
+    "triangles": 224200,
+    "drawCalls": 19,
+    "position": [
+      -2.35,
+      2.0865506454664757,
+      -2.587230769230768
+    ],
+    "error": 0,
+    "width": 390,
+    "height": 844
+  },
+  "idleDraws": 0,
+  "contextLossSimulated": true,
+  "mainFailure": "Pan Trillizos\n\nLa experiencia 3D no está disponible en este dispositivo.\n\nReintentar Consultar catálogo",
+  "secondary": {
+    "notice": "Algunas referencias no están disponibles.",
+    "stats": {
+      "p": 0.7478769086584881,
+      "scrollGoal": 0.75,
+      "focus": 0,
+      "focusGoal": 0,
+      "selected": -1,
+      "loaded": 2,
+      "rendered": 35,
+      "webgl2": true,
+      "triangles": 330738,
+      "drawCalls": 26,
+      "position": [
+        2.004762491218572,
+        3.26734908831226,
+        1.8829378180473642
+      ],
+      "error": 0,
+      "width": 1280,
+      "height": 720
+    },
+    "loading": true
+  },
+  "noWebgl": "Pan Trillizos\n\nLa experiencia 3D no está disponible en este dispositivo.\n\nReintentar Consultar catálogo"
+}

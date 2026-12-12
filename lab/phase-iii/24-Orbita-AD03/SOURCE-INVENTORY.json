@@ -1,0 +1,774 @@
+{
+  "files": [
+    {
+      "path": "browser/qa.json",
+      "sha256": "d03cf23943eb1f189f1912a55cdb395ead363bf8ffc9012a3ad8c030a7f3cd01",
+      "bytes": 1232,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "build-review.py",
+      "sha256": "015a8c9a1875dfc519d54e26d9647c72af7a3790f6778802c973706deaee5372",
+      "bytes": 6119,
+      "type": "source"
+    },
+    {
+      "path": "final-check.cjs",
+      "sha256": "4aa2ea7b94ed6af21e8ea4e3b76e91af1ae2cb064826e8c49bd026d5de6aeb0f",
+      "bytes": 1710,
+      "type": "source"
+    },
+    {
+      "path": "final-check.json",
+      "sha256": "9fbe75c522816e2f7a9d6aef477b19a3a56c6642353797a494bec0f9d17dde03",
+      "bytes": 186,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "make-studies-R02.py",
+      "sha256": "0c9bf79b941969ef72f30f8dd9219bf6dbe709998714d887e65b59170a76da49",
+      "bytes": 14996,
+      "type": "source"
+    },
+    {
+      "path": "make-studies.py",
+      "sha256": "afd51d2bd514801134b94fad78853cc9fe2fb4152b31544ea3612ff4311619d9",
+      "bytes": 13496,
+      "type": "source"
+    },
+    {
+      "path": "patch-R02.py",
+      "sha256": "9a41cee9eb864d090d2a98fa209c52e27dd785b485881ffdf40a2b874386edcf",
+      "bytes": 6611,
+      "type": "source"
+    },
+    {
+      "path": "R04/r04.py",
+      "sha256": "b5dc3bb1080d1d2b53cb52cd4e9d6a58c7fab4ace1fde2700e8d067294e37571",
+      "bytes": 10608,
+      "type": "source"
+    },
+    {
+      "path": "R04/web/index.html",
+      "sha256": "d3ff7a8be377ff51bc0e8c36a4e4dd5664162f5ca564c52d604a665c89a4d25d",
+      "bytes": 7147,
+      "type": "source"
+    },
+    {
+      "path": "R04/web/qa.json",
+      "sha256": "8dd7984d59344528367b5b568b8e02970a8079eb974b1745f8bd783d30048df4",
+      "bytes": 471,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04/web/states.json",
+      "sha256": "50efd95bcd41fc8b0f38693aab4f9658962a6c051d0bda48e901d5f9e7f3908b",
+      "bytes": 413092,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04-R2/ABRIR-ESTUDIO-WEB.cmd",
+      "sha256": "b9effb3d2c04da8adebf40e6d8c2975bea2a1ab54613b53a66cebc6576e1b20a",
+      "bytes": 63,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/build-r04-review.py",
+      "sha256": "b2c1f0a24b1d590bc6ff819646ae9cef9f196bb7907f405d7ceab0d0bf23674b",
+      "bytes": 8314,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/check-review.cjs",
+      "sha256": "9c4624872c5dfd9a9eea60c945f1c17e51d7278c17278cf06c90359ded230b41",
+      "bytes": 1512,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/compose-hero.py",
+      "sha256": "a3bc07e92f9cbb8d45072e4381558166349e211fcb83c863b9ebc80f1cd955b7",
+      "bytes": 1423,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/material-details.py",
+      "sha256": "695fe39d65941fca445218cd84359b6d77b561a8d5c68a94cd2c711cf61e8a74",
+      "bytes": 1167,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/R04-check.json",
+      "sha256": "9e858a4ebc35b75db3b95293c0083bfae95ad0b4b6c8552baaa27726d359691d",
+      "bytes": 1978,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04-R2/r04.py",
+      "sha256": "27b3f48920cc649f439b7f00238cb4f475b654bb80e8a3cd175b9f9569332d29",
+      "bytes": 10938,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/review-check.json",
+      "sha256": "e92f76589b5d7ba8c506898b4d15a8c22c4ec7a7cdf60daa5c5aef7c46ae6855",
+      "bytes": 146,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04-R2/REVIEW-R04.html",
+      "sha256": "e7e0b6a81382bab64b08ec31fefc3d29b8dc841dc9bf0972174c5ef75d0956c7",
+      "bytes": 8813,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/serve-and-check.cjs",
+      "sha256": "4f2e8698a90816725e4fd1cf3a3448d87e5b60046e20acbf57d4cf1c0eb26a6d",
+      "bytes": 2744,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/web/compressed-qa.json",
+      "sha256": "8f5fd36239fb1afe6fe467d9d53dbdc97026d45b2f6af4edd662c2e43fe9616b",
+      "bytes": 279,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04-R2/web/index.html",
+      "sha256": "4332a6da90591f10fd7531c04099e850d4eb748a1df3aa97e3eca8788ffc5a6b",
+      "bytes": 7705,
+      "type": "source"
+    },
+    {
+      "path": "R04-R2/web/qa.json",
+      "sha256": "9a339d18b5964160bb60266a4ba8e8483bfdaec194f16e3a523a93cedaf09f85",
+      "bytes": 1046,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R04-R2/web/states.json",
+      "sha256": "73bbfec2a05abc3b392e495b44060ce716f3c806a784167a078d41524ccfa42c",
+      "bytes": 413239,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/ABRIR-R05.cmd",
+      "sha256": "64926c80ba98ebd50785808d2af0c128f25971bf68ce92f2423a55f4204fa7be",
+      "bytes": 52,
+      "type": "source"
+    },
+    {
+      "path": "R05/benchmark.cjs",
+      "sha256": "241349075655eb227328a25c885e21d6367b7863c07625378e9e88d16d277d7e",
+      "bytes": 1423,
+      "type": "source"
+    },
+    {
+      "path": "R05/build-review.py",
+      "sha256": "330e142f288a9a7bd6c0524b4d3751a5079fdcb35cc6d4c535129ed8586f9238",
+      "bytes": 9650,
+      "type": "source"
+    },
+    {
+      "path": "R05/check-final.cjs",
+      "sha256": "37e959b8b41082a7bce7f1d7df5136bf78512b71653de04577015b2769254ae2",
+      "bytes": 3199,
+      "type": "source"
+    },
+    {
+      "path": "R05/export-heroes.py",
+      "sha256": "ee37cbf9f95f2c94e46a50b16bb6fca51556083cc47e3d16e771265bcacb4c98",
+      "bytes": 800,
+      "type": "source"
+    },
+    {
+      "path": "R05/interaction-final.json",
+      "sha256": "1db9d844b07f8a7cceff2f705b505b3ddb57e95608ba6d9fdf34cd91555a95cd",
+      "bytes": 1333,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/iteration-01/index.html",
+      "sha256": "44b94248e12f046e73d056a696161fb7020f482df90f581c7fc1cc6436edbded",
+      "bytes": 5731,
+      "type": "source"
+    },
+    {
+      "path": "R05/iteration-01/qa.json",
+      "sha256": "fdd09b9b84880795a5cf4ad27dc7f77b4233ef5c123de10ec79ff1d681fb81c3",
+      "bytes": 5959,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/iteration-01/scene.js",
+      "sha256": "61b1381ccbc15161a3d61a784ff452cc769f9b528aea93c5887b37ae14ad561e",
+      "bytes": 12426,
+      "type": "source"
+    },
+    {
+      "path": "R05/iteration-02/index.html",
+      "sha256": "7ff130ea6b357e7c589d7e2ab91b97c54030c9e61c0bad0b9893106c6fcaddd2",
+      "bytes": 5731,
+      "type": "source"
+    },
+    {
+      "path": "R05/iteration-02/qa.json",
+      "sha256": "6127f02d2164d9f236ce47c5fd912575659d51e8bffb0252552142821805b24e",
+      "bytes": 5964,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/iteration-02/scene.js",
+      "sha256": "2e909c8747deb04ec4f6d1bf130f1aa889c573922e8749163e6463b85ac88632",
+      "bytes": 12727,
+      "type": "source"
+    },
+    {
+      "path": "R05/qa.json",
+      "sha256": "cf58e87c207cb05f297f77fc2c0e4fc9a0c6df625dbf97ce314cd682e772c6b4",
+      "bytes": 5961,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/R05-results.json",
+      "sha256": "7cabfc44aa6fe547c9662156e9ca130aa29519e790709139af92e11f50a09bea",
+      "bytes": 1716,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R05/refine-03.py",
+      "sha256": "a3c67a6208da1234cda60d3de791f86ecb97fafb4f8c42e9b98b09d5130d0973",
+      "bytes": 3640,
+      "type": "source"
+    },
+    {
+      "path": "R05/refine.py",
+      "sha256": "9935c2384b2ef545d7222376ec8350a6c965ac6555bc6ef0a9e065e99ab5d1df",
+      "bytes": 3722,
+      "type": "source"
+    },
+    {
+      "path": "R05/REVIEW-R05.html",
+      "sha256": "0fc279567fdb07c2c6b3e124e8f67156c1eb4306cd8ede141dcb76e4c5425c1e",
+      "bytes": 7430,
+      "type": "source"
+    },
+    {
+      "path": "R05/review.cjs",
+      "sha256": "32ddde0be2b44acd43b7c348f53288ae5b35209a4b5d03dc6944d971900ad20e",
+      "bytes": 4831,
+      "type": "source"
+    },
+    {
+      "path": "R05/web/index.html",
+      "sha256": "7ff130ea6b357e7c589d7e2ab91b97c54030c9e61c0bad0b9893106c6fcaddd2",
+      "bytes": 5731,
+      "type": "source"
+    },
+    {
+      "path": "R05/web/scene.js",
+      "sha256": "8441e6081bbb9a7f1efd25333aea713df344a63213938d4a60b3b61324c934bb",
+      "bytes": 13256,
+      "type": "source"
+    },
+    {
+      "path": "R06/ABRIR-R06.cmd",
+      "sha256": "80fad884ad3566659ef8812106709c5a406d876e24e988b17bbfa9425ec000d8",
+      "bytes": 57,
+      "type": "source"
+    },
+    {
+      "path": "R06/benchmark-r06.cjs",
+      "sha256": "985e5dd96c9cb5073ad30dacdc75e869b21c0740af342b2c644fb5fd51807306",
+      "bytes": 1821,
+      "type": "source"
+    },
+    {
+      "path": "R06/build-review.py",
+      "sha256": "9929316bb823660afc6a8f9397ad087b81c68cca3ff0b5d57957ab531aebeefe",
+      "bytes": 10575,
+      "type": "source"
+    },
+    {
+      "path": "R06/check-brand.cjs",
+      "sha256": "c8530b8e899dd5955148a9261526866796e10b19b6e39c2d679278097cfb4a0f",
+      "bytes": 1059,
+      "type": "source"
+    },
+    {
+      "path": "R06/check-repairs.cjs",
+      "sha256": "1716dfcee50352544c3984227aaa9f9650d56ec51405c33675493efd23776dab",
+      "bytes": 3633,
+      "type": "source"
+    },
+    {
+      "path": "R06/check-review.cjs",
+      "sha256": "0e2066c320048df9b1842b3506c377454d460dddaa5fe7ae5801a3e21792ed4c",
+      "bytes": 1324,
+      "type": "source"
+    },
+    {
+      "path": "R06/R06-results.json",
+      "sha256": "399e7a38e569e1f29244e41258f379ca7f3c5ce5f6d4acd8a1a379c3a155f5ad",
+      "bytes": 3833,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/repair-baseline.py",
+      "sha256": "ef1596a5130b8cf0423f1f2e457331cd42fb2f0c772a6a94f1174151176c0df5",
+      "bytes": 4640,
+      "type": "source"
+    },
+    {
+      "path": "R06/review-check.json",
+      "sha256": "2fc2380ef051931ca4ac2f70ad044d18b12896a1402f03169cd0fdc4ef856e49",
+      "bytes": 82,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/REVIEW-R06.html",
+      "sha256": "d5e27c046af94640371d6f4765ab78175ba3c13c4c8d1c43bf3ca73f382fd32d",
+      "bytes": 11077,
+      "type": "source"
+    },
+    {
+      "path": "R06/technical-baseline/check-final.cjs",
+      "sha256": "37e959b8b41082a7bce7f1d7df5136bf78512b71653de04577015b2769254ae2",
+      "bytes": 3199,
+      "type": "source"
+    },
+    {
+      "path": "R06/technical-baseline/qa.json",
+      "sha256": "a70a758adb0f33b5dd689837ca9ca5af3cddaeedeb259b1cb5c3e11bddc5f5d2",
+      "bytes": 6294,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/technical-baseline/repair-qa.json",
+      "sha256": "ba992c118502f0bd7fe340c7d1a4b5d39f1816717a056cb144733892532f464c",
+      "bytes": 1244,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/technical-baseline/review.cjs",
+      "sha256": "32ddde0be2b44acd43b7c348f53288ae5b35209a4b5d03dc6944d971900ad20e",
+      "bytes": 4831,
+      "type": "source"
+    },
+    {
+      "path": "R06/technical-baseline/web/index.html",
+      "sha256": "f030e56e835ec5f04947c749504b3572801f804884780dd676dc816a12cb61b2",
+      "bytes": 6887,
+      "type": "source"
+    },
+    {
+      "path": "R06/technical-baseline/web/scene.js",
+      "sha256": "5e69ef9b0ba9c23009ee6cf00cabc6e8ac92d277e26f93b90cc0bf10bfaec6ce",
+      "bytes": 14682,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/check.cjs",
+      "sha256": "11cf23ca5b5e95f3b1a20319bee137a65ed44ff8de6f02b1f90cb7995e0506bb",
+      "bytes": 4156,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/evidence/qa.json",
+      "sha256": "4a5d2431c78069dbbbeb9ff7886f01393a0b18fa870a0b39452ee246d4058ee3",
+      "bytes": 1747,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/visual/extract_assets.py",
+      "sha256": "c05fd746e0d18313c006131315d73f77216129b183e815a7dc5a80e304b4cbcb",
+      "bytes": 2343,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/index.html",
+      "sha256": "41c34f2811872ba7cee3969bdf734dc5a07fb23be133efe10fbb17a4d471d86e",
+      "bytes": 8251,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/iteration-01/evidence/qa.json",
+      "sha256": "11fb8108e8b78e8f44e9b81fe1fae3a28a320590b25cad4360e9413aad2e9666",
+      "bytes": 1745,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/visual/iteration-01/index.html",
+      "sha256": "72134b27ab3c09c38d0d4c55c2142d09bcc936d60ed18da223a3e74535e003db",
+      "bytes": 7416,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/iteration-01/study.js",
+      "sha256": "0de6c88b12e000cdf8c84e02ffc2fa5de8f0303edd1b896a8502221e0a272f51",
+      "bytes": 11061,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/iteration-02/evidence/qa.json",
+      "sha256": "19097b238854d3475a0c90d4147ad9bdc3ffaa9b9e791214b864c1888c253193",
+      "bytes": 1745,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R06/visual/iteration-02/index.html",
+      "sha256": "e5b750d6bd946c48502e43d3da57a0f5a16f773657eaa6d4becc4152dd615eed",
+      "bytes": 7686,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/iteration-02/study.js",
+      "sha256": "13d0d5d42bee22891a7b34d8ed3266787415edc924321740db19c7693d812426",
+      "bytes": 11850,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/refine-brand.py",
+      "sha256": "27579f511be23508a0e51233959d5746e3dc3c3be46601ce9e00b020f9db3a08",
+      "bytes": 2687,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/refine.py",
+      "sha256": "b8b18e5d51271906e13bf541c8a2c344f1bee69cc4672bdc722a74a57ec31ecf",
+      "bytes": 5396,
+      "type": "source"
+    },
+    {
+      "path": "R06/visual/study.js",
+      "sha256": "e8b45c1fc7e6dcda09f7f53a09cd223d4e011b92cd16693e7328c82a40aabb89",
+      "bytes": 12093,
+      "type": "source"
+    },
+    {
+      "path": "R07/ABRIR-GESTO-R07.cmd",
+      "sha256": "4449c104d3ed237d46e1882095792543cc50bd82cbaa9a09dd3808dd0525f2be",
+      "bytes": 65,
+      "type": "source"
+    },
+    {
+      "path": "R07/ABRIR-PLANOS-R07.cmd",
+      "sha256": "80fad884ad3566659ef8812106709c5a406d876e24e988b17bbfa9425ec000d8",
+      "bytes": 57,
+      "type": "source"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/check-final.cjs",
+      "sha256": "37e959b8b41082a7bce7f1d7df5136bf78512b71653de04577015b2769254ae2",
+      "bytes": 3199,
+      "type": "source"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/qa.json",
+      "sha256": "a70a758adb0f33b5dd689837ca9ca5af3cddaeedeb259b1cb5c3e11bddc5f5d2",
+      "bytes": 6294,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/repair-qa.json",
+      "sha256": "ba992c118502f0bd7fe340c7d1a4b5d39f1816717a056cb144733892532f464c",
+      "bytes": 1244,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/review.cjs",
+      "sha256": "32ddde0be2b44acd43b7c348f53288ae5b35209a4b5d03dc6944d971900ad20e",
+      "bytes": 4831,
+      "type": "source"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/web/index.html",
+      "sha256": "f030e56e835ec5f04947c749504b3572801f804884780dd676dc816a12cb61b2",
+      "bytes": 6887,
+      "type": "source"
+    },
+    {
+      "path": "R07/baseline/R06-WebGL/web/scene.js",
+      "sha256": "5e69ef9b0ba9c23009ee6cf00cabc6e8ac92d277e26f93b90cc0bf10bfaec6ce",
+      "bytes": 14682,
+      "type": "source"
+    },
+    {
+      "path": "R07/benchmark.cjs",
+      "sha256": "1879051e3b4641462171d790e7d4b1396092b3b8c79440b4176341bd2e8acab2",
+      "bytes": 1268,
+      "type": "source"
+    },
+    {
+      "path": "R07/build-review.py",
+      "sha256": "bf44825b9b64302cdd05a852c6a516705f91cc5bbf326bf8e104b03681e230a3",
+      "bytes": 9937,
+      "type": "source"
+    },
+    {
+      "path": "R07/check-review.cjs",
+      "sha256": "f5676fde965237c10632e3a6c4e0fbfd09a27beebd0faaf95bafd7e1b02d6d7e",
+      "bytes": 1395,
+      "type": "source"
+    },
+    {
+      "path": "R07/R07-results.json",
+      "sha256": "added3f8b6410a7d492a47ca6acf3f0fd6380cf2ccd0723f485deb8172324a04",
+      "bytes": 5026,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/review-check.json",
+      "sha256": "c99337b112d3a49dcf99abad953b89a3ab57f95b98f42c15e1962e3a8a1ba3d7",
+      "bytes": 216,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/REVIEW-R07.html",
+      "sha256": "8af633e03457db05cdebaa6052e2a8706c21a2511f6d26920e3cf4ee1440c662",
+      "bytes": 10872,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/check-gesture.cjs",
+      "sha256": "0c10e2a27f8c6ca6a8476fab6dfc95bf1299a70fd8eccfe715ea587862a88a50",
+      "bytes": 4391,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/check.cjs",
+      "sha256": "aee6866bc29c36cf29eff957aad9c133c52def5e5fb1b357fd32785a854976c1",
+      "bytes": 4063,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/encounter.html",
+      "sha256": "c057faa2a077eb540a4a8f2a4a679f7c0745cb36da64b4f0be6f9e126d0348d4",
+      "bytes": 4855,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/encounter.js",
+      "sha256": "e0efde16546835327c18df4540be1ae856ddb7a5932aa066761191879b9e9a31",
+      "bytes": 7873,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/evidence/qa.json",
+      "sha256": "aeb02868a7cd8cd21a9c5fb57cedb31ca082a13e91f3cd813f525d73e4b7f8a2",
+      "bytes": 2355,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/visual/gesture-evidence/qa.json",
+      "sha256": "f062c8ea43351d681943fd8ab747f1c2d73cab08f9b54c06e69e8efeabd55ec8",
+      "bytes": 1654,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/visual/gesture-iteration-01/encounter.html",
+      "sha256": "c057faa2a077eb540a4a8f2a4a679f7c0745cb36da64b4f0be6f9e126d0348d4",
+      "bytes": 4855,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/gesture-iteration-01/encounter.js",
+      "sha256": "be08ae62074e8ae877b2ba669ceb02af32f9b9c7687904b0bbb7ba2f5201a201",
+      "bytes": 7547,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/gesture-iteration-01/evidence/qa.json",
+      "sha256": "f0d678c12a20e1e75229b00d1b412aa82bdca085ef6d4e95d56bed37528c4b7d",
+      "bytes": 1618,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/visual/index.html",
+      "sha256": "a84fe1d4195bf17a984f57e89ab9690fbe0280f362bb17eb6e65901722ce8505",
+      "bytes": 6014,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/iteration-01/evidence/qa.json",
+      "sha256": "b7a628f97544015e6253ca2d8dcd8e93c7b78c09a44aacd6e9e30926ee614185",
+      "bytes": 2379,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R07/visual/iteration-01/index.html",
+      "sha256": "83b3fc85988e5db24e9f5d5c8b08762a59d977b0a8c32fffa58ef6f69ca17b5d",
+      "bytes": 4794,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/iteration-01/study.js",
+      "sha256": "cd5ba26957d7f83039cfa5f7bf066d58964916bc41512eba982383a39078f425",
+      "bytes": 9445,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/refine-gesture.py",
+      "sha256": "2ca530f39c2235cb02e892360f8c756e3c2b4012fd76ed2bc3edcf59fd47f7d1",
+      "bytes": 2261,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/refine.py",
+      "sha256": "a9d352a3d7573eb1bd04a04432e29a20c908a5d53c3bf17bb1f68732928604bb",
+      "bytes": 6278,
+      "type": "source"
+    },
+    {
+      "path": "R07/visual/study.js",
+      "sha256": "9cc2c4614d9497ad4313028af133b16f0309bafaaf3db12614ec7f695d4c304d",
+      "bytes": 10083,
+      "type": "source"
+    },
+    {
+      "path": "R08/ABRIR-R08.cmd",
+      "sha256": "ade8aa8ba427d7a217f7661ec67405bdf7abcea123ea10a81c3c4f40115f0c21",
+      "bytes": 51,
+      "type": "source"
+    },
+    {
+      "path": "R08/benchmark.cjs",
+      "sha256": "de2b4cf290003f591359fd40f59cdd102855ccc7f74ae6d73d496a532907116e",
+      "bytes": 1515,
+      "type": "source"
+    },
+    {
+      "path": "R08/BRIEF-CAPTURA.md",
+      "sha256": "0b555086c5c14531fa817078e76bb59f7ff88575c475f042b5253eceb80a00c4",
+      "bytes": 3511,
+      "type": "source"
+    },
+    {
+      "path": "R08/build-review.py",
+      "sha256": "9b2965662621d66dff49e5822d53473232be5d50f13c5feda1f41cf968ab3eac",
+      "bytes": 12610,
+      "type": "source"
+    },
+    {
+      "path": "R08/check-review.cjs",
+      "sha256": "d6a3a39cfe1f7210e586c52ee8a050b1080f4d34f5a2a32bd69106dc2605b741",
+      "bytes": 1329,
+      "type": "source"
+    },
+    {
+      "path": "R08/check.cjs",
+      "sha256": "5867577f6d480ba23003f97045bdcbade80ceb8b612dd26632681d5a85b43bf7",
+      "bytes": 4880,
+      "type": "source"
+    },
+    {
+      "path": "R08/iteration-web-01/qa.json",
+      "sha256": "ad37f7858062d74be72ee5a8990e743a1634df00a452731e51b5bab25e739d66",
+      "bytes": 7049,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R08/make-previs.py",
+      "sha256": "f9eba2f13b1be58ddbf0ebc36ddd542fdd2719952381c683f460cf3a5a51a7ce",
+      "bytes": 13213,
+      "type": "source"
+    },
+    {
+      "path": "R08/qa.json",
+      "sha256": "90f921f76b3f9104311411c3d398b461934c5b7321dea696cb191fa8024752a1",
+      "bytes": 7051,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R08/R08-results.json",
+      "sha256": "9d2be6f6aa7d0ef604de7d505427c37caa0d83aa032348d505aaf1893584d568",
+      "bytes": 1121,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R08/refine-previs.py",
+      "sha256": "0ad677d40230014f652cf347c4ab5a855d2664b0d6acc482b4d9c4321ece214e",
+      "bytes": 3249,
+      "type": "source"
+    },
+    {
+      "path": "R08/repair-materials.py",
+      "sha256": "fef1167c697a829f8e22a8c733a510880a7f4794a8ea38dddad90db3ac08ff64",
+      "bytes": 3759,
+      "type": "source"
+    },
+    {
+      "path": "R08/review-check.json",
+      "sha256": "3e3a5834489f298d2c76f1d81c787fb1da48d2abf8b08ff24e1e7bbb0efddcc4",
+      "bytes": 82,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "R08/REVIEW-R08.html",
+      "sha256": "efdafe6a1e4bb3f14c6836734575609edc4b5eb7560b3820f6e737cfa6996e4a",
+      "bytes": 9454,
+      "type": "source"
+    },
+    {
+      "path": "R08/test-motion.py",
+      "sha256": "291108f3eaa4e4f6cd586a25e904de3d355f5c5d5739c4d6c45850408588b355",
+      "bytes": 575,
+      "type": "source"
+    },
+    {
+      "path": "R08/web/film.js",
+      "sha256": "ba807a60c193004d70d662da0e9c8c29f7a448bc6828d440f99135d9ba0f8204",
+      "bytes": 6922,
+      "type": "source"
+    },
+    {
+      "path": "R08/web/index.html",
+      "sha256": "62660ade350aaf6418083415c38ed83652579348b3091844881db6182a3e589e",
+      "bytes": 4570,
+      "type": "source"
+    },
+    {
+      "path": "R08/web/states.json",
+      "sha256": "e9824040dd4911fd6364444b3d7c2569c49662a7b44ebfc4284ea3aa7a599c86",
+      "bytes": 157616,
+      "type": "sanitized QA"
+    },
+    {
+      "path": "refine-R03.py",
+      "sha256": "91a936ae3386f9c2d905d2723bc88491da72333eb1881132c12e559370b2ac11",
+      "bytes": 3806,
+      "type": "source"
+    },
+    {
+      "path": "refine-r04-web.py",
+      "sha256": "5275f6dc0424ca9887676dd6a485dc0c2d538cfae2875d64a6fb1afd35054605",
+      "bytes": 4435,
+      "type": "source"
+    },
+    {
+      "path": "refine-R04.py",
+      "sha256": "993d679f0772cdadb01ea8b2bc30608f890a42e66564489d20d426cfa0f5b5f2",
+      "bytes": 4008,
+      "type": "source"
+    },
+    {
+      "path": "REVIEW.html",
+      "sha256": "18f01064ee3221da2ebe14d63a5cbe290168d1327544f36378434aa2d16c024c",
+      "bytes": 6884,
+      "type": "source"
+    },
+    {
+      "path": "test-r04-web.cjs",
+      "sha256": "ff31b5c8323c465343e4352a0f994f3a029481e62a9e911ffdb28aaebac328c8",
+      "bytes": 5342,
+      "type": "source"
+    },
+    {
+      "path": "verify-restored.cjs",
+      "sha256": "019d6cbb376f16cdd49863a8a9cdeba28ccdd3a2860ba759d695e30e95584c57",
+      "bytes": 2273,
+      "type": "source"
+    }
+  ],
+  "skipped": [],
+  "note": "Code and sanitized QA with normalized text line endings; not a substitute for the exact private workspace."
+}

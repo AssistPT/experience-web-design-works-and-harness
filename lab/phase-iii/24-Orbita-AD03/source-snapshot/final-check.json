@@ -1,0 +1,13 @@
+{
+  "review": {
+    "images": 21,
+    "missing": [],
+    "videos": 3
+  },
+  "gl": {
+    "status": "WebGL2 · ensayo espacial",
+    "width": 1400,
+    "height": 875
+  },
+  "errors": []
+}
