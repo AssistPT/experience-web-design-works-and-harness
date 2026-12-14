@@ -56,9 +56,24 @@ async function capture(out,lib,browser){
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});
  const profile=path.join(out,'.browser-profile'), screenshot=path.join(out,'preview.png');
  try{
- const args=['--headless','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-extensions','--use-angle=swiftshader','--enable-unsafe-swiftshader','--hide-scrollbars','--window-size=1200,800','--virtual-time-budget=12000','--user-data-dir='+profile,'--screenshot='+screenshot,'http://127.0.0.1:'+server.address().port+'/review.html'];
- const result=await new Promise((resolve,reject)=>{const c=spawn(browser,args,{shell:false,stdio:['ignore','ignore','pipe'],windowsHide:true});let stderr='';c.stderr.on('data',x=>stderr=(stderr+x).slice(-3000));let t=setTimeout(()=>{c.kill();reject(Error('browser timeout'))},60000);c.once('error',e=>{clearTimeout(t);reject(e)});c.once('close',code=>{clearTimeout(t);resolve({code,stderr})})});
- need(result.code===0,'browser failed '+result.stderr);need(proof?.ok===true&&proof.meshes?.every(x=>x>0)&&proof.calls>0&&proof.triangles>0,'render proof missing '+JSON.stringify(proof));
+ const args=['--headless=new','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-extensions','--use-angle=swiftshader','--enable-unsafe-swiftshader','--hide-scrollbars','--window-size=1200,800','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'];
+ const child=spawn(browser,args,{shell:false,stdio:['ignore','ignore','pipe'],windowsHide:true});let stderr='',spawnError;child.stderr.on('data',x=>stderr=(stderr+x).slice(-3000));child.on('error',e=>spawnError=e);
+ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ async function wait(fn,label,ms=25000){const until=Date.now()+ms;while(Date.now()<until){if(spawnError)throw spawnError;let x=await fn();if(x)return x;await sleep(100)}throw Error(label+'; '+stderr)}
+ let ws;
+ try{
+ const port=await wait(()=>{try{return Number(fs.readFileSync(path.join(profile,'DevToolsActivePort'),'utf8').split(/\r?\n/)[0])||0}catch{return 0}},'DevTools port unavailable');
+ const target=await wait(async()=>{try{return (await (await fetch('http://127.0.0.1:'+port+'/json/list',{signal:AbortSignal.timeout(1000)})).json()).find(t=>t.type==='page')}catch{return null}},'page target unavailable');
+ ws=new WebSocket(target.webSocketDebuggerUrl);await new Promise((resolve,reject)=>{let t=setTimeout(()=>reject(Error('DevTools connection timeout')),5000);ws.addEventListener('open',()=>{clearTimeout(t);resolve()},{once:true});ws.addEventListener('error',()=>{clearTimeout(t);reject(Error('DevTools connection failed'))},{once:true})});
+ let id=0;const pending=new Map();ws.addEventListener('message',e=>{let m=JSON.parse(e.data);if(pending.has(m.id)){let f=pending.get(m.id);pending.delete(m.id);f(m)}});
+ function send(method,params={}){return new Promise((resolve,reject)=>{let n=++id,t=setTimeout(()=>{pending.delete(n);reject(Error(method+' timeout'))},10000);pending.set(n,m=>{clearTimeout(t);m.error?reject(Error(JSON.stringify(m.error))):resolve(m.result)});ws.send(JSON.stringify({id:n,method,params}))})}
+ await send('Page.enable');await send('Emulation.setDeviceMetricsOverride',{width:1200,height:800,deviceScaleFactor:1,mobile:false});
+ await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/review.html'});
+ await wait(()=>proof,'render proof missing');need(proof?.ok===true&&proof.meshes?.every(x=>x>0)&&proof.calls>0&&proof.triangles>0,'render proof failed '+JSON.stringify(proof));
+ const shot=await send('Page.captureScreenshot',{format:'png',fromSurface:true,captureBeyondViewport:false});fs.writeFileSync(screenshot,Buffer.from(shot.data,'base64'));
+ try{await send('Browser.close')}catch{}
+ }finally{if(ws)ws.close();if(child.exitCode===null)child.kill()}
+
  let png=fs.readFileSync(screenshot);need(png.length>1000&&png.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))&&png.readUInt32BE(16)===1200&&png.readUInt32BE(20)===800,'invalid screenshot');
  return {proof,artifact:artifact(out,'preview.png')};
  }finally{server.closeAllConnections();await new Promise(r=>server.close(r));try{fs.rmSync(profile,{recursive:true,force:true,maxRetries:3,retryDelay:100})}catch{}}
