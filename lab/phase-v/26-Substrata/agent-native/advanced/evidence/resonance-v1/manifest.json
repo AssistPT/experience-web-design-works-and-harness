@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "recipe": "resonance-chamber",
+  "artApproved": false,
+  "productionAuthorized": false,
+  "versions": {
+    "node": "v24.20.0",
+    "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "dependencies": {
+      "@gltf-transform/core": "4.5.1",
+      "@gltf-transform/functions": "4.5.1",
+      "gltf-validator": "2.0.0-dev.3.10",
+      "meshoptimizer": "1.3.0"
+    },
+    "lockSha256": "f934e7613baa154d536e7de84b4bc5015f33be369497731427ccc7a9cd668624"
+  },
+  "steps": [
+    {
+      "id": "ANI-03+05",
+      "status": "pass",
+      "elapsedMs": 490
+    },
+    {
+      "id": "ANI-08",
+      "status": "pass",
+      "elapsedMs": 115
+    },
+    {
+      "id": "ANI-06",
+      "status": "pass",
+      "elapsedMs": 36643
+    },
+    {
+      "id": "ANI-04",
+      "status": "pass",
+      "elapsedMs": 1685
+    },
+    {
+      "id": "ANI-07",
+      "status": "pass",
+      "elapsedMs": 20
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "assets.json",
+      "bytes": 4429,
+      "sha256": "c6dc47248436009366f6c83e39bf518caea62a033fc61cd016acf89b86d403a6"
+    },
+    {
+      "path": "patina.png",
+      "bytes": 131249,
+      "sha256": "bdda227557a17de962a53b0dee2d2d0b3807d9cef6a0a029f2c55fdabf9dac6e"
+    },
+    {
+      "path": "metalrough.png",
+      "bytes": 71249,
+      "sha256": "59af7be8f7ec25db5f105bca072c09b8001097307e66bef291d5bd0ec2a83e24"
+    },
+    {
+      "path": "turbine-patina.glb",
+      "bytes": 421624,
+      "sha256": "7904e500b61d549b0be5aae4c755312792b9ffa35cd11a80d8c13bb23d149524"
+    },
+    {
+      "path": "growth-optimized.glb",
+      "bytes": 173692,
+      "sha256": "6d6311419f059b8d4c2d5d84bab42a9069130bd262c6d104015c94da350abe48"
+    },
+    {
+      "path": "turbine-original.glb",
+      "bytes": 204200,
+      "sha256": "da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb"
+    },
+    {
+      "path": "growth-original.glb",
+      "bytes": 369328,
+      "sha256": "2b8e5af69cc28156e53ed930ffb4b39f1d4f8def00665b380e5603e95c719b4d"
+    },
+    {
+      "path": "strata-lod.glb",
+      "bytes": 36340,
+      "sha256": "f121004e352c5ac3d4951c00db6b3dfde453106af6c4e349f8a305e08c43b29a"
+    },
+    {
+      "path": "particles.bin",
+      "bytes": 110592,
+      "sha256": "c60ef241d5232344c48e6234fbfa2b47c374953fcb82754c27f9e2195e5f56f1"
+    },
+    {
+      "path": "particles.json",
+      "bytes": 4404,
+      "sha256": "60535eddf56813ddca8817042f5184a42b48170dffa336a3315d1741e7f2c776"
+    },
+    {
+      "path": "scene.html",
+      "bytes": 6004,
+      "sha256": "32e3d8cb41df916e7221f21691b43bfaa8012133dc4bad7f8f8082bf816dde09"
+    },
+    {
+      "path": "visual.json",
+      "bytes": 15649,
+      "sha256": "9d6016cdd86b8a507fa749061372fe0cf7c19081f053e7069b9042c77861b3af"
+    },
+    {
+      "path": "opening.png",
+      "bytes": 565695,
+      "sha256": "de1dee423649c7a32278325cf8ccb8b5bef92e9dcfa666d1db7cbe3ba3c616c1"
+    },
+    {
+      "path": "midpoint.png",
+      "bytes": 478635,
+      "sha256": "4b0dea43b06449bc78b5cc0bdb4e4c5675986fc668d86f709f55263312c45df8"
+    },
+    {
+      "path": "closing.png",
+      "bytes": 456934,
+      "sha256": "b3b7b82699e42b64959677856e4adcc609e694fe4f7ec72eeb5b6abc57a8d9e5"
+    },
+    {
+      "path": "reference.png",
+      "bytes": 555102,
+      "sha256": "8cbc4bc73121ae5f5b4631080e72dad23345b7437f0b68c71ea1105d1a4e116e"
+    },
+    {
+      "path": "full-geometry.png",
+      "bytes": 566613,
+      "sha256": "84f4040a890e47df3a69848129f91cffae9dd2a6bedf0b8e3fedd37db8e09d2c"
+    },
+    {
+      "path": "score.wav",
+      "bytes": 576044,
+      "sha256": "96d16f809d7762bdf10b694c8612d0d3ea70368b206188be7e243c6044b98410"
+    },
+    {
+      "path": "resonance.mp4",
+      "bytes": 810655,
+      "sha256": "5e601bd323f521170fba12f0329295f7547b631cd94bb71b9ff045c903931228"
+    },
+    {
+      "path": "av.json",
+      "bytes": 742,
+      "sha256": "986dd3f7c539aa72bf2b08aecd4a97a00a441de589321059b6b60180f815b219"
+    }
+  ],
+  "status": "pass",
+  "summary": {
+    "optimizedTriangles": 8892,
+    "sourceTriangles": 19760,
+    "sceneTriangleReduction": 0.4697789304680746,
+    "contacts": 12672,
+    "video": {
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "frames": 36,
+      "duration": 3
+    },
+    "audio": {
+      "codec": "aac",
+      "channels": 2,
+      "sampleRate": 48000,
+      "duration": 3
+    }
+  },
+  "elapsedMs": 38955
+}

@@ -1,0 +1,213 @@
+{
+  "turbine": {
+    "bytes": 204200,
+    "triangles": 10516,
+    "vertices": 5619,
+    "localBounds": {
+      "min": [
+        -3.005000114440918,
+        -0.2849999964237213,
+        -3.005000114440918
+      ],
+      "max": [
+        3.005000114440918,
+        0.5094514489173889,
+        3.005000114440918
+      ]
+    },
+    "meshes": 4,
+    "materials": 2,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 3,
+      "hints": 0,
+      "messages": [
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+        },
+        {
+          "code": "UNUSED_OBJECT",
+          "message": "This object may be unused.",
+          "severity": 2,
+          "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+        }
+      ]
+    }
+  },
+  "strata": {
+    "bytes": 77600,
+    "triangles": 4244,
+    "vertices": 2124,
+    "localBounds": {
+      "min": [
+        -1.3371254205703735,
+        -0.07878462225198746,
+        -1.7343231439590454
+      ],
+      "max": [
+        1.6448769569396973,
+        8.079248428344727,
+        1.4095945358276367
+      ]
+    },
+    "meshes": 1,
+    "materials": 1,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    }
+  },
+  "strata-lod": {
+    "bytes": 36340,
+    "triangles": 1952,
+    "vertices": 978,
+    "localBounds": {
+      "min": [
+        -1.3371254205703735,
+        -0.08817878365516663,
+        -1.7343231439590454
+      ],
+      "max": [
+        1.644870638847351,
+        8.081716537475586,
+        1.4124888181686401
+      ]
+    },
+    "meshes": 1,
+    "materials": 1,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    },
+    "boundDeltaFraction": 0.0011515228419541692,
+    "triangleReduction": 0.5400565504241281,
+    "byteReduction": 0.531701030927835
+  },
+  "growth": {
+    "bytes": 369328,
+    "triangles": 19760,
+    "vertices": 10400,
+    "localBounds": {
+      "min": [
+        -2.1942780017852783,
+        -0.05230005085468292,
+        -2.178471088409424
+      ],
+      "max": [
+        2.1512629985809326,
+        5.003075122833252,
+        2.166201591491699
+      ]
+    },
+    "meshes": 1,
+    "materials": 1,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    }
+  },
+  "growth-lod": {
+    "bytes": 88732,
+    "triangles": 4543,
+    "vertices": 2513,
+    "localBounds": {
+      "min": [
+        -2.1951589584350586,
+        -0.05309181287884712,
+        -2.1807963848114014
+      ],
+      "max": [
+        2.149808645248413,
+        5.001676559448242,
+        2.1646790504455566
+      ]
+    },
+    "meshes": 1,
+    "materials": 1,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    },
+    "boundDeltaFraction": 0.00045996515037700306,
+    "triangleReduction": 0.770091093117409,
+    "byteReduction": 0.7597474331759303
+  },
+  "look": {
+    "bytes": 421624,
+    "triangles": 10516,
+    "vertices": 5619,
+    "localBounds": {
+      "min": [
+        -3.005000114440918,
+        -0.2849999964237213,
+        -3.005000114440918
+      ],
+      "max": [
+        3.005000114440918,
+        0.5094514489173889,
+        3.005000114440918
+      ]
+    },
+    "meshes": 4,
+    "materials": 2,
+    "geometryUnchanged": true,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    }
+  },
+  "optimized": {
+    "bytes": 173692,
+    "triangles": 8892,
+    "vertices": 4966,
+    "localBounds": {
+      "min": [
+        -2.1942780017852783,
+        -0.05230005085468292,
+        -2.178471088409424
+      ],
+      "max": [
+        2.1512629985809326,
+        5.003075122833252,
+        2.166201591491699
+      ]
+    },
+    "meshes": 1,
+    "materials": 1,
+    "validation": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0,
+      "hints": 0,
+      "messages": []
+    },
+    "boundDeltaFraction": 0,
+    "triangleReduction": 0.55,
+    "byteReduction": 0.5297080102239744
+  }
+}
