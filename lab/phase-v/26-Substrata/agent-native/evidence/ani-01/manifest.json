@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "recipe": "lookdev.review",
+  "asset": "turbine",
+  "sourceSha256": "da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb",
+  "geometryBinSha256": "019e86a32900cbeaf15043bb665a0574b151382495eb3c49c282a5e93a948318",
+  "geometryUnchanged": true,
+  "original": {
+    "meshes": 4,
+    "materials": 2,
+    "primitives": 4,
+    "accessors": 13
+  },
+  "variant": {
+    "meshes": 4,
+    "materials": 2,
+    "primitives": 4,
+    "accessors": 13
+  },
+  "artApproved": false,
+  "productionAuthorized": false,
+  "artifacts": [
+    {
+      "path": "original.glb",
+      "bytes": 204200,
+      "sha256": "da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb"
+    },
+    {
+      "path": "variant.glb",
+      "bytes": 204060,
+      "sha256": "bfd2f7e9590910ae182b6ff785e44288a5d59451f429f8ad206b1d712a6df456"
+    },
+    {
+      "path": "review.html",
+      "bytes": 2553,
+      "sha256": "e098db32a358a1daea24e99aea80a4ab92ef5d864850858592280e673225c9eb"
+    },
+    {
+      "path": "preview.png",
+      "bytes": 134851,
+      "sha256": "4841d316441d90e6c4743b0b1920e4100abf248fbdadf9578242d44ebcd6dcd5"
+    }
+  ],
+  "preview": {
+    "ok": true,
+    "meshes": [
+      4,
+      4
+    ],
+    "calls": 8,
+    "triangles": 21032,
+    "three": "187"
+  },
+  "status": "pass",
+  "elapsedMs": 4024
+}
