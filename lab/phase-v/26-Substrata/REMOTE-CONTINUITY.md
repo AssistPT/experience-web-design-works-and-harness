@@ -13,3 +13,6 @@ Los dos commits locales exactos no son ancestros de la rama remota, porque la au
 Desde la raíz, ejecutar node lab/phase-v/26-Substrata/continuity/restore-history.mjs. Verifica el pack, importa los objetos y crea la rama local lab/substrata-original-history sin modificar la rama activa. Conserva los hashes originales de ambos commits. Los archivos ignorados (dist, frames intermedios y copias duplicadas de capturas) son regenerables y no constituyen fuentes únicas de trabajo.
 ## Límites
 Continúa siendo investigación experimental sin aprobación artística. No declara un nuevo harness estable ni equivalencia con Active Theory.
+
+## Portabilidad de la evidencia
+El lanzador CMD conserva sus bytes originales CRLF, sin conversión automática por Git. La restauración ejecuta index-pack desde la raíz del repositorio, no desde el directorio de continuidad.
