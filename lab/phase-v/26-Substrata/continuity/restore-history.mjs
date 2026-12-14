@@ -1,0 +1,21 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const dir=path.dirname(fileURLToPath(import.meta.url));
+const git=(args,options={})=>execFileSync('git',args,{cwd:dir,encoding:'utf8',...options}).trim();
+const current='633a85dea4b5cb57379fb812ec23f3d95217afee';
+const first='8a04524ae5d3ffe0b054b31b83519ac6a4fbbc0a';
+const prerequisite='c830341162de80a5b42e4f03a0d6c03e6d2e98dd';
+git(['cat-file','-e',prerequisite+'^{commit}']);
+const pack=Buffer.concat(Array.from({length:5},(_,i)=>readFileSync(path.join(dir,'history.part0'+(i+1)+'.bin'))));
+if(pack.length!==10785838||createHash('sha256').update(pack).digest('hex')!=='955173be1caf76f256c51f27e5e45a00b1ee1abafD329B864DC89B8F78799A91'.toLowerCase())throw Error('History pack integrity mismatch');
+console.log(git(['index-pack','--stdin'],{input:pack}));
+git(['cat-file','-e',first+'^{commit}']);git(['cat-file','-e',current+'^{commit}']);git(['merge-base','--is-ancestor',first,current]);
+const branch='lab/substrata-original-history';
+let existing='';try{existing=git(['rev-parse','--verify','refs/heads/'+branch],{stdio:['ignore','pipe','ignore']})}catch{}
+if(existing&&existing!==current)throw Error('Existing history branch points elsewhere; not overwritten');
+if(!existing)git(['branch',branch,current]);
+console.log(git(['log','-2','--oneline',branch]));
+console.log('Original local commits restored. Working branch and files unchanged.');
