@@ -1,0 +1,6 @@
+# Source checkpoint — 13 December 2026
+
+Research only. Local full history: baseline f72ed63e6e52f98b186f6dd0820e443206823352; final 515da659a9ba5aae08043552bda9f67e4049cc11. The workstation's Git HTTPS authentication was unavailable, so this connector-created checkpoint contains source, baseline source and actual JSON evidence, not the full local binary evidence or exact local commit history. The local checkout remains intact at C:\CreativeProduction\lab-editorial-20261213. No changes to main or R08.
+
+## Reproduce
+From this folder, run `node make-art.mjs` then `node portable.mjs`. Open Entre-Horas-offline.html locally. Baseline source is in baseline-v1; run its own make-art.mjs from that folder. The existing compare.cjs references the original local baseline commit; the exact comparative run was performed on the workstation. To rerun from the remote checkpoint, adapt its baseline retrieval to baseline-v1. The full 56-file receipt is retained for continuity but cannot pass here until missing binary evidence is restored from the full local commit or reproduced and a new receipt generated. The JSON evidence records measured results; it is not a substitute for captures. No release or artistic approval.

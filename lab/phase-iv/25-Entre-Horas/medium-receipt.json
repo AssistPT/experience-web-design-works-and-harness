@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "status": "research",
+  "artApproval": false,
+  "releaseAuthorized": false,
+  "hypothesis": "Same story and original illustrations acquire visible meaning through separately authored scene-local layers rather than a flat image strip.",
+  "medium": "Original editorial SVG plates / DOM CSS JS",
+  "baselineCommit": "f72ed63e6e52f98b186f6dd0820e443206823352",
+  "chapters": [
+    {
+      "id": "dawn",
+      "purpose": "La tierra y el tiempo",
+      "action": "Ascenso del sol y movimiento de espigas",
+      "fallback": "art/01-dawn.svg",
+      "layers": [
+        "art/01-sky.svg",
+        "art/01-sun.svg",
+        "art/01-land.svg",
+        "art/01-wheat.svg"
+      ],
+      "start": "evidence/v2-p0.png",
+      "intermediate": "evidence/v2-p0_3.png"
+    },
+    {
+      "id": "dough",
+      "purpose": "Trabajo y espera",
+      "action": "Manos independientes se aproximan y la masa se comprime",
+      "fallback": "art/02-dough.svg",
+      "layers": [
+        "art/02-bowl.svg",
+        "art/02-mass.svg",
+        "art/02-hand-left.svg",
+        "art/02-hand-right.svg",
+        "art/02-flour.svg"
+      ],
+      "start": "evidence/v2-p1.png",
+      "intermediate": "evidence/v2-p1_3.png"
+    },
+    {
+      "id": "oven",
+      "purpose": "Transformación",
+      "action": "Hogazas cambian volumen aparente, vapor y luz",
+      "fallback": "art/03-oven.svg",
+      "layers": [
+        "art/03-arch.svg",
+        "art/03-loaves.svg",
+        "art/03-steam.svg",
+        "art/03-foreground.svg"
+      ],
+      "start": "evidence/v2-p2.png",
+      "intermediate": "evidence/v2-p2_3.png"
+    },
+    {
+      "id": "table",
+      "purpose": "Compartir",
+      "action": "Separación y reunión de las mitades mediante un range accesible",
+      "fallback": "art/04-table.svg",
+      "layers": [
+        "art/04-table.svg",
+        "art/04-left.svg",
+        "art/04-right.svg"
+      ],
+      "start": "evidence/desktop-3.png",
+      "intermediate": "evidence/desktop-share.png"
+    }
+  ],
+  "userAction": {
+    "description": "Range 0-100 cambia posición/rotación de ambas mitades y conserva el valor al redimensionar.",
+    "evidence": "evidence/desktop-share.png"
+  },
+  "qa": "evidence/qa.json",
+  "comparison": "evidence/comparison.json",
+  "referenceTransfers": [
+    {
+      "source": "https://www.awwwards.com/sites/jesko-jets",
+      "observation": "Recognized narrative progression, recurring circular window visual",
+      "transfer": "Recurring circle motivates transition",
+      "limit": "No equivalent aviation footage or real camera match"
+    },
+    {
+      "source": "https://tympanus.net/codrops/2025/10/07/ponpon-mania-how-webgl-and-gsap-bring-a-comic-sheeps-dream-to-life/",
+      "observation": "Authored illustration layers exported independently",
+      "transfer": "16 runtime SVG layers in common coordinates",
+      "limit": "No shader or character acting, no equivalent artistry"
+    },
+    {
+      "source": "https://locomotive.ca/en/work/au-fil-de-l-eau",
+      "observation": "Custom illustrations and narrative progressing toward action",
+      "transfer": "Final act of sharing changes artwork",
+      "limit": "No human validation of emotional effect"
+    }
+  ],
+  "limitations": [
+    "Same-author artistic assessment, not professional acceptance",
+    "No physical mobile/device, Firefox/Safari, screen reader or field CWV validation",
+    "Exact visual reversal not universal after responsive resizing; one-pixel difference measured in prior repeat",
+    "Vector medium intentionally stylized; no verified corporate product or actors, no audio",
+    "A/B p95 frame intervals are callbacks, not actual presentation FPS",
+    "No full video transcript, timed visual review only"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 7131,
+      "sha256": "4ff299e55a013619155152c7986c29758a5a4d7a6616fda4c9c3a8bd95c4b55c",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "style.css",
+      "bytes": 9600,
+      "sha256": "4f4811314a92e4d446b0ab58e518598a1e03f4f6378db6660967847d56d588a8",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "motion.js",
+      "bytes": 4453,
+      "sha256": "29998cf658fff3172d18a3e0a4be164b4dea5e6a8fa1b85f29b3f0b77447b196",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "make-art.mjs",
+      "bytes": 12698,
+      "sha256": "7ca948a3ae417b2c9d48b1c3ecf455e8d2ea5beee9fce010e9eea9ef3f2b9763",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "test.cjs",
+      "bytes": 4647,
+      "sha256": "b033c4e9116a11f3b29a0ed5bef59f5fe0f0e464891bd08915f415ac62c9a9fe",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "compare.cjs",
+      "bytes": 6102,
+      "sha256": "f554f78268e27082d7643bb5fdaa06a75edfeb0e5c6779e1f8507ff672f1a882",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "capture.cjs",
+      "bytes": 1893,
+      "sha256": "5d5d550e66abaaab2ecc717d691fffa1b79e80e6fa8be2414084ff8bc49dd12b",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "offline-check.cjs",
+      "bytes": 1049,
+      "sha256": "5c6a869e4972bfd3cf7a44a8c0e2a5d73b71939cec392750461aac91b66b1c00",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "RESEARCH.md",
+      "bytes": 8992,
+      "sha256": "c2845edbd08e8a9f906d905e5c6dbbc44cdc8c38972eb6d5717f79571c1b5b9e",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1610,
+      "sha256": "549f2a77cccfdc4b66cc32ad731280c491c444c0670889eacc721ccbbc3569c0",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "portable.mjs",
+      "bytes": 731,
+      "sha256": "16c60df5e7c961159049dc117017fc6b0ee3a4574359f4fb2347fe1cda59fdd1",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "standalone-check.cjs",
+      "bytes": 1262,
+      "sha256": "9b859c0097975f5640fda4e9a788d3842ad9cc3571e76c93d026e5b014ddc8b3",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "Entre-Horas-offline.html",
+      "bytes": 1843036,
+      "sha256": "2dd09381772695c951591bd909cb209694768e392d9f48a8bd6bec3f2e0ad6b4",
+      "provenance": "Original research source/document"
+    },
+    {
+      "path": "evidence/standalone-qa.json",
+      "bytes": 535,
+      "sha256": "8429aaeb5431a283274b249fade781a24373d7731f9f8c2b534c8ee711ddd0bf",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "art/01-dawn.svg",
+      "bytes": 243067,
+      "sha256": "8b3284b29eb61cba22bddcbc73f6eb7f5b2a97518dee3ac9b8b291698374db9a",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/01-land.svg",
+      "bytes": 11605,
+      "sha256": "a8af2f4fc07ee6085de0a245417031a14aef6398c0bfc855a6b228713df0c67b",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/01-sky.svg",
+      "bytes": 3479,
+      "sha256": "d0fe5ebb9f03a9cc67451276c89e79309de9c0eb274dfb23d149f75a166adc93",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/01-sun.svg",
+      "bytes": 4279,
+      "sha256": "981012cc20f49bb85dc8175eaaf02f630d9d3d1b13201aed200faab1cc711b7b",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/01-wheat.svg",
+      "bytes": 226939,
+      "sha256": "c3b862cea07574544f87f8465ecf764976b9cdc4e37acc3cc16f9bf753bd6fd5",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-bowl.svg",
+      "bytes": 31733,
+      "sha256": "8a2275767044a3dad2d8c8388bdf66a3cfa728ca0bf8d0830a9b5495a3f627f9",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-dough.svg",
+      "bytes": 153337,
+      "sha256": "eee751f807adbf17e49b81863970ae685b4ad48f95d7267d0adb898420709e85",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-flour.svg",
+      "bytes": 100276,
+      "sha256": "b032596c17aa4492113946864a2ab421ca39166d7d506cbbe8ea3f219b9b9865",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-hand-left.svg",
+      "bytes": 2952,
+      "sha256": "dace8af0ac1d368347cdc4ed433bc8cd19ec379a6ca474d656819244d6e31fc9",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-hand-right.svg",
+      "bytes": 2952,
+      "sha256": "e98018654c934772d5e3423245f11d4e0f6457a018eeb7af28eddaf0d724857c",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/02-mass.svg",
+      "bytes": 19759,
+      "sha256": "db15c33a60d771816d8e4013b58c3aa33369f0bcdb73df0e3691c2321765c8c7",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/03-arch.svg",
+      "bytes": 9114,
+      "sha256": "4ff4acec330fb1d8fbe4b1f29d2e4e9089f40f53afde69e314ff72aa59f6cddc",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/03-foreground.svg",
+      "bytes": 108460,
+      "sha256": "ddd5342a143e64ad7788931c7fef187c18ad37ac62f641672c4acc177155c3fe",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/03-loaves.svg",
+      "bytes": 21681,
+      "sha256": "fde9361a7b055482edfd22d6310e12e1039dd0ecb6f9907985d1cfac2f6060c7",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/03-oven.svg",
+      "bytes": 139269,
+      "sha256": "78c13f99472b5b63ae404b7e36b31e84521711ee452a345b774ac23c04c67235",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/03-steam.svg",
+      "bytes": 3266,
+      "sha256": "2ed58d85cc7c731f6b4dd00a0f46abd482b9a8a42f11d3c73d7f1b5a0a385841",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/04-left.svg",
+      "bytes": 9777,
+      "sha256": "b54f35eeabe7aff5b03d100b00d90e6a8d7c6018a1a6c569d5854fcfd94ddf77",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/04-right.svg",
+      "bytes": 9767,
+      "sha256": "db5d50a7c2c002894d4f3ae277e7c007a1146141104f54f5887564d95b1bae78",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "art/04-table.svg",
+      "bytes": 122513,
+      "sha256": "a4a3bf30f3dd33450f3a5a896fa19b05e4dfffc792fb632a7e923c2a7e4449b4",
+      "provenance": "Original authored vector; reproducible make-art.mjs"
+    },
+    {
+      "path": "evidence/qa.json",
+      "bytes": 12379,
+      "sha256": "04e2afeb1273bbdef37a2da39ac4914c8cb1eff1e11404fa17cf6955cd62077b",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/comparison.json",
+      "bytes": 20924,
+      "sha256": "4a79ac256dad173f0b3a0b550aad0e32a0ea8dfdc6b069ae23af6cedb43e5d1f",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p0.png",
+      "bytes": 295309,
+      "sha256": "198d4dda52c40895214b91b924d3a44ed19528d0ac66d7168652dad21ee9e16a",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p0_3.png",
+      "bytes": 294002,
+      "sha256": "2f0449c2b6905e47cacab26c73390e15c3f1bf260839f0bc1e1c323928d80d96",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p1.png",
+      "bytes": 271092,
+      "sha256": "613f4724dc1529943a1cce972cec426a99cd19f686aa190ca6c62bf33627163a",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p1_3.png",
+      "bytes": 266635,
+      "sha256": "a7452755e196a705e8a3235e7cfbbeb2f89e1b5b6846d0d68ca3a1b1603b43b4",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p2.png",
+      "bytes": 279784,
+      "sha256": "565684d3059ef36854f1b552444773c59877085f6d2236e6d6fd21c6a3856b52",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p2_3.png",
+      "bytes": 286422,
+      "sha256": "5b6da65e6e51eb15303aa3b070487f740ee0da6c511cbd0cde8ba2df74b39496",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/desktop-3.png",
+      "bytes": 288738,
+      "sha256": "28015dfa56fbc7d3b5f70847ac54882d9499beb4a4cd5a2a272d4e146c7b8fa5",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/desktop-share.png",
+      "bytes": 294740,
+      "sha256": "52a4df41d6c7616d63a07b1bca69efdfd80bc801e5c7deff4408a8d45c3188c6",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v1-p0_3.png",
+      "bytes": 294592,
+      "sha256": "178c4914fd55a7e8a77ca2d4f3fbc877e7a4f6890e73dd73f522850d906e12d7",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v1-p1_3.png",
+      "bytes": 267529,
+      "sha256": "2a89e7e80b9b40d1ef1d4d8f9257cb0120225a0e93b3f69286a9dc4a8e9c370a",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v1-p2_3.png",
+      "bytes": 289824,
+      "sha256": "6a0a8f27a55900354fa87bcb1e96418162667797c000922536c8e5cd03575d37",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p0_8.png",
+      "bytes": 280322,
+      "sha256": "cfc3290507c31882b20ef93c94767c161c66cf38afccee61a4a20e977c2bb42e",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p1_8.png",
+      "bytes": 279784,
+      "sha256": "565684d3059ef36854f1b552444773c59877085f6d2236e6d6fd21c6a3856b52",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/v2-p2_8.png",
+      "bytes": 227157,
+      "sha256": "dfcedcaf9acbbe086f6c6aa41b189b4c494cc6255986b33c583b0f5fc7a6210b",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/mobile-0.png",
+      "bytes": 128525,
+      "sha256": "eba9efe87117599a53af5189dbfc24ad17d8cd5a951c057a301cdc3315a3e20c",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/mobile-share.png",
+      "bytes": 114231,
+      "sha256": "f9cadd65014c2b4e9f90388a584e8e1e725c6b116eb00d9fca31da807a197726",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/no-js-mobile.png",
+      "bytes": 444483,
+      "sha256": "a17ae013890c67aa208e6bd767b461de9c436b3aaf19f39b33c94a5dfc9334c1",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/laptop-reverse-before.png",
+      "bytes": 193393,
+      "sha256": "1a792822f2dc91f337e8661b43d3e9eeb6474698ccc8964be76218e48d792439",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/laptop-reverse-after.png",
+      "bytes": 193395,
+      "sha256": "50b9f9729971139d50054d0b71fa7e6237727f7ca4cabf7aa2448b6b222e764b",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/motion-capture.json",
+      "bytes": 252,
+      "sha256": "176a0a6afd53472257ccd8a184df83e3917b16008fee9a1e8a88fd49edb427ae",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    },
+    {
+      "path": "evidence/entre-horas.mp4",
+      "bytes": 3832129,
+      "sha256": "cedfcb8d76393853f0fecacf3ba6b0a1c31935db6c05167a999ebf092def7eaf",
+      "provenance": "Actual local Chrome/FFmpeg evidence, own artwork only"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "external": [],
+  "errors": [],
+  "stats": {
+    "active": 3,
+    "q": 3,
+    "draws": 2,
+    "share": 100,
+    "reduced": false,
+    "geometry": [
+      0,
+      830,
+      1660,
+      2490
+    ],
+    "local": 0,
+    "transition": 0,
+    "progress": 3,
+    "viewport": [
+      1440,
+      900
+    ],
+    "stage": [
+      850,
+      780
+    ],
+    "visible": [
+      "hidden",
+      "hidden",
+      "hidden",
+      "visible"
+    ],
+    "clips": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ]
+  },
+  "share": "100"
+}

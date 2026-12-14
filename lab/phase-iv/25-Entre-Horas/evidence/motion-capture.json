@@ -1,0 +1,10 @@
+{
+  "frames": 240,
+  "unique": 240,
+  "width": 1280,
+  "height": 800,
+  "encodingFps": 24,
+  "duration": 10,
+  "scope": "Programmed scroll and actual range input, sampled browser screenshots; no audio; not measured real-time playback",
+  "errors": []
+}

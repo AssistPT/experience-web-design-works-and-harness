@@ -1,0 +1,789 @@
+{
+  "results": [
+    {
+      "variant": "v1",
+      "runs": [
+        {
+          "run": 0,
+          "decodedResourceBytes": 694959,
+          "requests": 9,
+          "frames": 361,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000546,
+          "over33ms": 0,
+          "errors": [],
+          "final": 3,
+          "samples": [
+            {
+              "pos": 0,
+              "hash": "178c4914fd55a7e8a77ca2d4f3fbc877e7a4f6890e73dd73f522850d906e12d7",
+              "state": {
+                "active": 0,
+                "q": 0,
+                "draws": 215,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(0px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 0.3,
+              "hash": "178c4914fd55a7e8a77ca2d4f3fbc877e7a4f6890e73dd73f522850d906e12d7",
+              "state": {
+                "active": 0,
+                "q": 0,
+                "draws": 215,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(0px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 0.8,
+              "hash": "2aa7f900b1bad42ceea8565077813b3975bc58baee5a15d5a87df72cecf8a62e",
+              "state": {
+                "active": 1,
+                "q": 0.7252859895854691,
+                "draws": 216,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-616.493px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 1,
+              "hash": "eda4c3cf0687276b52a7f8300a45feb4114e87810ac6b4576852e730e53f31f7",
+              "state": {
+                "active": 1,
+                "q": 1,
+                "draws": 217,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-850px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 1.3,
+              "hash": "2a89e7e80b9b40d1ef1d4d8f9257cb0120225a0e93b3f69286a9dc4a8e9c370a",
+              "state": {
+                "active": 1,
+                "q": 1,
+                "draws": 217,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-850px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 1.8,
+              "hash": "140030fb12257c8a50a6e4a8b65cb64da6f51e497c96bbcb13569a69be11ee59",
+              "state": {
+                "active": 2,
+                "q": 1.725285989585469,
+                "draws": 218,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-1466.49px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 2,
+              "hash": "4d04980d5587e8e6a441312930438209c8b0a3c35e59ab045a1c30d86ad687b5",
+              "state": {
+                "active": 2,
+                "q": 2,
+                "draws": 219,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-1700px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 2.3,
+              "hash": "6a0a8f27a55900354fa87bcb1e96418162667797c000922536c8e5cd03575d37",
+              "state": {
+                "active": 2,
+                "q": 2,
+                "draws": 219,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-1700px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 2.8,
+              "hash": "a9dac520857ad6f901d10ab4c03442fec5a836faa0ef4671d03ec60d59934b22",
+              "state": {
+                "active": 3,
+                "q": 2.7252859895854686,
+                "draws": 220,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-2316.49px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            },
+            {
+              "pos": 3,
+              "hash": "527eb66f0dc87f2786d92d447c3f6c81e3b18cab5045fdecc87f483520a80c60",
+              "state": {
+                "active": 3,
+                "q": 3,
+                "draws": 221,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "transform": "translate3d(-2550px, 0px, 0px)",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "run": 1,
+          "decodedResourceBytes": 694959,
+          "requests": 9,
+          "frames": 361,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000546,
+          "over33ms": 0,
+          "errors": [],
+          "final": 3
+        },
+        {
+          "run": 2,
+          "decodedResourceBytes": 694959,
+          "requests": 9,
+          "frames": 361,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000091,
+          "over33ms": 0,
+          "errors": [],
+          "final": 3
+        }
+      ]
+    },
+    {
+      "variant": "v2",
+      "runs": [
+        {
+          "run": 0,
+          "decodedResourceBytes": 709736,
+          "requests": 19,
+          "frames": 344,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000091,
+          "over33ms": 3,
+          "errors": [],
+          "final": 3,
+          "samples": [
+            {
+              "pos": 0,
+              "hash": "198d4dda52c40895214b91b924d3a44ed19528d0ac66d7168652dad21ee9e16a",
+              "state": {
+                "active": 0,
+                "q": 0,
+                "draws": 345,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0,
+                "transition": 0,
+                "progress": 0,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "visible",
+                  "hidden",
+                  "hidden",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 0.3,
+              "hash": "2f0449c2b6905e47cacab26c73390e15c3f1bf260839f0bc1e1c323928d80d96",
+              "state": {
+                "active": 0,
+                "q": 0,
+                "draws": 346,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0.5,
+                "transition": 0,
+                "progress": 0.3,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "visible",
+                  "hidden",
+                  "hidden",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 0.8,
+              "hash": "cfc3290507c31882b20ef93c94767c161c66cf38afccee61a4a20e977c2bb42e",
+              "state": {
+                "active": 1,
+                "q": 0.5182890555853806,
+                "draws": 347,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 1,
+                "transition": 0.5182890555853806,
+                "progress": 0.8,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "visible",
+                  "visible",
+                  "hidden",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "circle(75.1519% at 61.1159% 40.9938%)",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 1,
+              "hash": "613f4724dc1529943a1cce972cec426a99cd19f686aa190ca6c62bf33627163a",
+              "state": {
+                "active": 1,
+                "q": 1,
+                "draws": 348,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0,
+                "transition": 0,
+                "progress": 1,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "visible",
+                  "hidden",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 1.3,
+              "hash": "a7452755e196a705e8a3235e7cfbbeb2f89e1b5b6846d0d68ca3a1b1603b43b4",
+              "state": {
+                "active": 1,
+                "q": 1,
+                "draws": 349,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0.5000000000000001,
+                "transition": 0,
+                "progress": 1.3,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "visible",
+                  "hidden",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 1.8,
+              "hash": "565684d3059ef36854f1b552444773c59877085f6d2236e6d6fd21c6a3856b52",
+              "state": {
+                "active": 2,
+                "q": 1.5182890555853805,
+                "draws": 350,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 1,
+                "transition": 0.5182890555853806,
+                "progress": 1.8,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "visible",
+                  "visible",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "circle(75.1519% at 50.4817% 49.3354%)",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 2,
+              "hash": "565684d3059ef36854f1b552444773c59877085f6d2236e6d6fd21c6a3856b52",
+              "state": {
+                "active": 2,
+                "q": 2,
+                "draws": 351,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0,
+                "transition": 0,
+                "progress": 2,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "hidden",
+                  "visible",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 2.3,
+              "hash": "5b6da65e6e51eb15303aa3b070487f740ee0da6c511cbd0cde8ba2df74b39496",
+              "state": {
+                "active": 2,
+                "q": 2,
+                "draws": 352,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0.49999999999999956,
+                "transition": 0,
+                "progress": 2.3,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "hidden",
+                  "visible",
+                  "hidden"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            },
+            {
+              "pos": 2.8,
+              "hash": "dfcedcaf9acbbe086f6c6aa41b189b4c494cc6255986b33c583b0f5fc7a6210b",
+              "state": {
+                "active": 3,
+                "q": 2.51828905558538,
+                "draws": 353,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 1,
+                "transition": 0.5182890555853799,
+                "progress": 2.8,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "hidden",
+                  "visible",
+                  "visible"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "circle(75.1519% at 50% 47.5914%)"
+                ]
+              }
+            },
+            {
+              "pos": 3,
+              "hash": "dfcedcaf9acbbe086f6c6aa41b189b4c494cc6255986b33c583b0f5fc7a6210b",
+              "state": {
+                "active": 3,
+                "q": 3,
+                "draws": 354,
+                "share": 0,
+                "reduced": false,
+                "geometry": [
+                  0,
+                  830,
+                  1660,
+                  2490
+                ],
+                "local": 0,
+                "transition": 0,
+                "progress": 3,
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "stage": [
+                  850,
+                  780
+                ],
+                "visible": [
+                  "hidden",
+                  "hidden",
+                  "hidden",
+                  "visible"
+                ],
+                "clips": [
+                  "none",
+                  "none",
+                  "none",
+                  "none"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "run": 1,
+          "decodedResourceBytes": 709736,
+          "requests": 19,
+          "frames": 357,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000091,
+          "over33ms": 0,
+          "errors": [],
+          "final": 3
+        },
+        {
+          "run": 2,
+          "decodedResourceBytes": 709736,
+          "requests": 19,
+          "frames": 357,
+          "medianMs": 13.300000000000182,
+          "p95Ms": 13.400000000000546,
+          "over33ms": 0,
+          "errors": [],
+          "final": 3
+        }
+      ]
+    }
+  ],
+  "keyboardResize": {
+    "state": {
+      "active": 3,
+      "q": 3,
+      "draws": 3,
+      "share": 100,
+      "reduced": false,
+      "geometry": [
+        0.359375,
+        416.984375,
+        833.609375,
+        1250.234375
+      ],
+      "local": 0,
+      "transition": 0,
+      "progress": 3,
+      "viewport": [
+        390,
+        844
+      ],
+      "stage": [
+        390,
+        347
+      ],
+      "visible": [
+        "hidden",
+        "hidden",
+        "hidden",
+        "visible"
+      ],
+      "clips": [
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    },
+    "reverseStageExact": false,
+    "contrast": {
+      "nativeLinks": 4,
+      "controls": 5,
+      "overflow": false
+    }
+  },
+  "scope": "Three cold browser contexts per variant on same workstation, 1440x900, 4.8s programmed scroll; rAF intervals are not presentation FPS, resource bytes decoded including requested fallback assets; no art or WCAG certification"
+}

@@ -1,0 +1,8 @@
+# Entre Horas — el tiempo del pan
+Research demonstration / no production approval. Four chapters (dawn, dough, heat, sharing) in an original vector editorial style. No company product/SKU or official brand claim. Separate from Órbita R08. 
+## Open
+Double-click index.html on Windows: all assets relative, no server, npm or network required. The browser uses local system fonts; metrics may vary by OS. For motion, scroll or use chapter links. The final range supports pointer and arrow/Home/End keys; reset reunites the halves. The reduced-motion control and OS preference disable automatic scene motion. Without JS, the illustrated story remains in document order.
+## Reproduce
+Node available: `node make-art.mjs` regenerates the static plates and layered SVGs deterministically. The `*-once.mjs` files document historical transformations and must NOT be rerun on current sources. `node test.cjs`, `node compare.cjs`, and `node offline-check.cjs` use the existing Playwright in ~/CreativeLab/toolchain/node_modules and local Chrome; no install required on the home workstation. Compare.cjs reads exact V1 from git f72ed63. Evidence files and hashes in medium-receipt.json. On a different environment adapt Playwright path; production dependencies are zero.
+## Continuity
+Branch lab/editorial-medium-20261213 based on 5c1d179, no main/R08 change. Original art only, no uploaded references, brand assets, or third-party videos in public repository. User files and prior private backup remain untouched. See RESEARCH.md and harness/experimental/MEDIUM-FIRST.md. No promotion or published website authorized. 
