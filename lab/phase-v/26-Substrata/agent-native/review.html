@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>SUBSTRATA / material laboratory</title>
+<style>body{margin:0;background:#101719;color:#c9d7d5;font:16px system-ui}canvas{display:block;width:1200px;height:680px}header{height:64px;padding:12px 32px;box-sizing:border-box;letter-spacing:.13em}footer{display:flex;justify-content:space-around;font-size:14px;letter-spacing:.12em}small{color:#8ca4a6}#status{float:right}</style>
+<script type="importmap">{"imports":{"three":"/lib/build/three.module.js","three/addons/":"/lib/examples/jsm/"}}</script>
+<header>SUBSTRATA / MATERIAL LAB <small id="status">loading</small></header><main id="view"></main><footer><span>01 / ORIGINAL</span><span>02 / OXIDIZED TEAL STUDY</span></footer>
+<script type="module">
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const status=document.querySelector('#status');
+try{
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(1200,680);renderer.setPixelRatio(1);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;document.querySelector('#view').append(renderer.domElement);
+const loader=new GLTFLoader(), models=await Promise.all(['original.glb','variant.glb'].map(x=>loader.loadAsync(x))),meshes=[];
+const scene=new T.Scene();scene.background=new T.Color(0x172124);
+scene.add(new T.HemisphereLight(0xcfe9f8,0x3b2b20,2.0));
+for(const [c,intensity,pos] of [[0xffe2bd,4,[3,6,6]],[0x87dfe9,3,[-5,2,-4]],[0xffffff,2,[0,5,-2]]]){const l=new T.DirectionalLight(c,intensity);l.position.set(...pos);scene.add(l)}
+for(const [i,m] of models.entries()){let n=0;m.scene.traverse(o=>{if(o.isMesh)n++});meshes.push(n);const box=new T.Box3().setFromObject(m.scene),center=box.getCenter(new T.Vector3()),size=box.getSize(new T.Vector3());const s=3.2/Math.max(size.x,size.y,size.z);m.scene.position.copy(center.multiplyScalar(-s));m.scene.scale.setScalar(s);const group=new T.Group();group.add(m.scene);group.position.x=(i-0.5)*4.6;scene.add(group)}
+const camera=new T.OrthographicCamera(-5.7,5.7,3.23,-3.23,.1,100);camera.position.set(0,3.2,10);camera.lookAt(0,0,0);renderer.render(scene,camera);
+status.textContent='rendered / technical preview';await fetch('/proof',{method:'POST',body:JSON.stringify({ok:true,meshes,calls:renderer.info.render.calls,triangles:renderer.info.render.triangles,three:T.REVISION})});
+}catch(e){status.textContent='FAILED '+e.message;await fetch('/proof',{method:'POST',body:JSON.stringify({ok:false,error:e.message})});}
+</script></html>
