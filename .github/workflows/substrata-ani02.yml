@@ -1,0 +1,60 @@
+name: SUBSTRATA ANI-02 native Blender gate
+on:
+  push:
+    branches: [lab/substrata-agent-native-20261214]
+    paths:
+      - '.github/workflows/substrata-ani02.yml'
+      - 'lab/phase-v/26-Substrata/agent-native/advanced/dcc*.py'
+      - 'lab/phase-v/26-Substrata/agent-native/advanced/dcc.mjs'
+permissions:
+  contents: read
+concurrency:
+  group: substrata-ani02-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native-dcc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Fetch pinned official Blender release and verify SHA-256
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/blender-ani02"
+          cd "$RUNNER_TEMP/blender-ani02"
+          curl --fail --location --retry 2 --max-time 180 -o blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz
+          echo 'dacb8264197a3f7fda6001285a5a506fc97ee943881261c2c3bd63c882f22e05  blender.tar.xz' | sha256sum -c -
+          tar -xf blender.tar.xz
+          ./blender-5.3.0-linux-x64/blender --version
+      - name: Read pinned upstream Blender generator only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init "$RUNNER_TEMP/cli-anything-ani02"
+          git -C "$RUNNER_TEMP/cli-anything-ani02" remote add origin https://github.com/HKUDS/CLI-Anything.git
+          git -C "$RUNNER_TEMP/cli-anything-ani02" sparse-checkout set blender/agent-harness
+          git -C "$RUNNER_TEMP/cli-anything-ani02" fetch --depth 1 --filter=blob:none origin 34f519533bc175d2fe287ab8316b0dd99bb9cc43
+          git -C "$RUNNER_TEMP/cli-anything-ani02" checkout --detach FETCH_HEAD
+      - name: Inspect and export canonical masters; equivalent render benchmark
+        shell: bash
+        working-directory: lab/phase-v/26-Substrata/agent-native/advanced
+        run: |
+          set -euo pipefail
+          blender="$RUNNER_TEMP/blender-ani02/blender-5.3.0-linux-x64/blender"
+          mkdir "$RUNNER_TEMP/ani02-results"
+          for asset in turbine growth strata; do
+            node dcc.mjs native --asset "$asset" --blender "$blender" --out "$RUNNER_TEMP/ani02-results/$asset"
+          done
+          python3 dcc_benchmark.py "$blender" "$RUNNER_TEMP/cli-anything-ani02" "$RUNNER_TEMP/ani02-results/comparison"
+      - name: Retain native backend results including failures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: substrata-ani02-native
+          path: ${{ runner.temp }}/ani02-results
+          retention-days: 14
+          if-no-files-found: warn

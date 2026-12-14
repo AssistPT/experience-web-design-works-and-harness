@@ -1,0 +1,243 @@
+{
+  "seed": 62219,
+  "particles": 256,
+  "frames": 36,
+  "fps": 12,
+  "hz": 120,
+  "seconds": 3,
+  "restitution": 0.52,
+  "drag": 0.26,
+  "gravity": 3.8,
+  "floor": 0.12,
+  "sphere": {
+    "x": 0,
+    "y": 0.8,
+    "z": 0,
+    "r": 1.3
+  },
+  "steps": 360,
+  "contacts": 12672,
+  "framesWithContact": 32,
+  "maxPenetration": 0,
+  "events": [
+    {
+      "frame": 0,
+      "time": 0,
+      "contacts": 0,
+      "energy": 0
+    },
+    {
+      "frame": 1,
+      "time": 0.08333333333333333,
+      "contacts": 0,
+      "energy": 0
+    },
+    {
+      "frame": 2,
+      "time": 0.16666666666666666,
+      "contacts": 0,
+      "energy": 0
+    },
+    {
+      "frame": 3,
+      "time": 0.25,
+      "contacts": 0,
+      "energy": 0
+    },
+    {
+      "frame": 4,
+      "time": 0.3333333333333333,
+      "contacts": 5,
+      "energy": 8.22439
+    },
+    {
+      "frame": 5,
+      "time": 0.4166666666666667,
+      "contacts": 5,
+      "energy": 9.53438
+    },
+    {
+      "frame": 6,
+      "time": 0.5,
+      "contacts": 11,
+      "energy": 22.31136
+    },
+    {
+      "frame": 7,
+      "time": 0.5833333333333334,
+      "contacts": 12,
+      "energy": 26.68303
+    },
+    {
+      "frame": 8,
+      "time": 0.6666666666666666,
+      "contacts": 13,
+      "energy": 32.96206
+    },
+    {
+      "frame": 9,
+      "time": 0.75,
+      "contacts": 16,
+      "energy": 37.51613
+    },
+    {
+      "frame": 10,
+      "time": 0.8333333333333334,
+      "contacts": 27,
+      "energy": 68.66663
+    },
+    {
+      "frame": 11,
+      "time": 0.9166666666666666,
+      "contacts": 20,
+      "energy": 49.26692
+    },
+    {
+      "frame": 12,
+      "time": 1,
+      "contacts": 30,
+      "energy": 52.95644
+    },
+    {
+      "frame": 13,
+      "time": 1.0833333333333333,
+      "contacts": 50,
+      "energy": 97.13206
+    },
+    {
+      "frame": 14,
+      "time": 1.1666666666666667,
+      "contacts": 89,
+      "energy": 150.26543
+    },
+    {
+      "frame": 15,
+      "time": 1.25,
+      "contacts": 78,
+      "energy": 73.33545
+    },
+    {
+      "frame": 16,
+      "time": 1.3333333333333333,
+      "contacts": 122,
+      "energy": 112.87513
+    },
+    {
+      "frame": 17,
+      "time": 1.4166666666666667,
+      "contacts": 177,
+      "energy": 140.03388
+    },
+    {
+      "frame": 18,
+      "time": 1.5,
+      "contacts": 202,
+      "energy": 91.52409
+    },
+    {
+      "frame": 19,
+      "time": 1.5833333333333333,
+      "contacts": 217,
+      "energy": 49.03281
+    },
+    {
+      "frame": 20,
+      "time": 1.6666666666666667,
+      "contacts": 265,
+      "energy": 26.31406
+    },
+    {
+      "frame": 21,
+      "time": 1.75,
+      "contacts": 326,
+      "energy": 30.2859
+    },
+    {
+      "frame": 22,
+      "time": 1.8333333333333333,
+      "contacts": 375,
+      "energy": 32.39784
+    },
+    {
+      "frame": 23,
+      "time": 1.9166666666666667,
+      "contacts": 407,
+      "energy": 34.79226
+    },
+    {
+      "frame": 24,
+      "time": 2,
+      "contacts": 448,
+      "energy": 33.59083
+    },
+    {
+      "frame": 25,
+      "time": 2.0833333333333335,
+      "contacts": 506,
+      "energy": 55.54889
+    },
+    {
+      "frame": 26,
+      "time": 2.1666666666666665,
+      "contacts": 581,
+      "energy": 52.95435
+    },
+    {
+      "frame": 27,
+      "time": 2.25,
+      "contacts": 661,
+      "energy": 45.68085
+    },
+    {
+      "frame": 28,
+      "time": 2.3333333333333335,
+      "contacts": 717,
+      "energy": 43.86804
+    },
+    {
+      "frame": 29,
+      "time": 2.4166666666666665,
+      "contacts": 780,
+      "energy": 54.85551
+    },
+    {
+      "frame": 30,
+      "time": 2.5,
+      "contacts": 865,
+      "energy": 67.64706
+    },
+    {
+      "frame": 31,
+      "time": 2.5833333333333335,
+      "contacts": 958,
+      "energy": 86.05603
+    },
+    {
+      "frame": 32,
+      "time": 2.6666666666666665,
+      "contacts": 1017,
+      "energy": 74.05882
+    },
+    {
+      "frame": 33,
+      "time": 2.75,
+      "contacts": 1120,
+      "energy": 51.21344
+    },
+    {
+      "frame": 34,
+      "time": 2.8333333333333335,
+      "contacts": 1217,
+      "energy": 47.9576
+    },
+    {
+      "frame": 35,
+      "time": 2.9166666666666665,
+      "contacts": 1355,
+      "energy": 55.67462
+    }
+  ],
+  "sha256": "c60ef241d5232344c48e6234fbfa2b47c374953fcb82754c27f9e2195e5f56f1",
+  "coordinateSystem": "Y up / local scene units",
+  "layout": "little-endian float32 [frame,particle,xyz]"
+}

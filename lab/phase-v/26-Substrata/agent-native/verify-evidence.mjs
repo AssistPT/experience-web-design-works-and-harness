@@ -1,0 +1,5 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {fileURLToPath} from 'node:url';
+const d=fileURLToPath(new URL('./evidence/ani-01/',import.meta.url)),m=JSON.parse(fs.readFileSync(path.join(d,'manifest.json'),'utf8'));const errors=[];
+for(const a of m.artifacts){try{if(!['original.glb','variant.glb','review.html','preview.png'].includes(a.path))throw Error('unsupported path');const b=fs.readFileSync(path.join(d,a.path));if(b.length!==a.bytes||createHash('sha256').update(b).digest('hex')!==a.sha256)throw Error('hash mismatch')}catch(e){errors.push(a.path+': '+e.message)}}
+if(m.artifacts.length!==4||m.status!=='pass'||!m.geometryUnchanged||!m.preview?.ok||m.preview.meshes.length!==2||m.preview.meshes.some(n=>n<=0)||m.preview.calls<=0||m.preview.triangles<=0||m.artApproved!==false||m.productionAuthorized!==false)errors.push('manifest gate');
+console.log(JSON.stringify({pass:!errors.length,files:m.artifacts.length,errors,scope:'recorded evidence integrity, not a new render'},null,2));if(errors.length)process.exitCode=1;

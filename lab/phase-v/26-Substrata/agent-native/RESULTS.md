@@ -1,0 +1,14 @@
+# ANI-01 execution record — 2026-12-14
+
+Device SOPORTE-IT, Windows, isolated temporary shallow checkout of code revision 1d1ff67cf13f2e4321a5e99502261e5496a924f0. Node v24.20.0. Existing portable package (Three.js r187). No installation. Blender and FFmpeg were not resolved on PATH or the inspected common Blender installation directory. Personal PC was offline. Linux execution environment had FFmpeg/ffprobe but not Blender or network access to clone. 
+
+- Existing world-evidence gate: 50 files verified, pass, zero errors. This is integrity of historical evidence, not a replay of the full experience.
+- node --test creative.test.mjs: 4 tests, 4 passed, 0 failed, 1,293.9185 ms on the final code revision. Includes inspecting five canonical GLBs, deterministic outputs across two runs and refusal to overwrite, traversal/invalid option rejection.
+- Native Chrome command-line screenshot attempt on initial commit abbb553: failed because browser exited without render proof (128 ms reported). No successful screenshot from that attempt. Replaced capture with isolated CDP session, explicit renderer proof and screenshot after completion.
+- CDP Edge actual render: pass, 4,024 ms recipe wall time, four meshes per model, 8 draw calls, 21,032 triangles total, Three.js r187. PNG 1200x800, 134,851 bytes. Original 204,200 bytes; derived GLB 204,060 bytes. Same BIN SHA-256 and identical non-material JSON, different material JSON and full file hash. Geometry preservation is not equivalent to complete Khronos validation.
+- Visual inspection: both turbines are visible, same framing and silhouette, bronze vs teal look. Metallic/roughness/color changed; the variant intentionally flattens the material palette and is a technical lookdev sample, not a final art choice.
+- Original GLB and review HTML are identical blobs reused from the source tree; variant and PNG are newly generated. Manifest is the actual run record; use node verify-evidence.mjs for integrity.
+- No comparative Blender execution, token instrumentation, artistic score, multi-device hardware parity, or advanced tool adoption. No benchmark inference from the failed initial capture vs successful CDP run. Browser/Node are the actual executed backends. The browser software renderer is not GPU parity or OS-level isolation.
+
+## Repeated runs, same device and recipe
+CDP Chrome: pass, 3,279 ms. CDP Edge repeat: pass, 5,127 ms. All three successful runs have byte-identical variant GLB and PNG hashes; 8 calls and 21,032 triangles. Logs: evidence/ani-01/chrome-cdp.json and edge-repeat.json (same artifact hashes; no duplicate binary). No statistically meaningful timing comparison with one Chrome sample and two Edge samples; no inference about GPU performance or tokens. Direct screenshot failure occurred on earlier implementation, not proof that native Chrome is unreliable.

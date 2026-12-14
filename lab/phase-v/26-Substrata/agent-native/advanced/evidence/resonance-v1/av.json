@@ -1,0 +1,37 @@
+{
+  "source": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "samples": 144000,
+    "duration": 3,
+    "peak": 0.31535410962820254,
+    "rms": 0.1060477084566455,
+    "synchronizedEvents": 32
+  },
+  "video": {
+    "codec": "h264",
+    "width": 960,
+    "height": 540,
+    "frames": 36,
+    "duration": 3
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "sampleRate": 48000,
+    "duration": 3
+  },
+  "containerDuration": 3,
+  "loudness": {
+    "input_i": "-19.85",
+    "input_tp": "-10.21",
+    "input_lra": "0.20",
+    "input_thresh": "-29.85",
+    "output_i": "-19.70",
+    "output_tp": "-10.16",
+    "output_lra": "0.00",
+    "output_thresh": "-29.70",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.30"
+  }
+}

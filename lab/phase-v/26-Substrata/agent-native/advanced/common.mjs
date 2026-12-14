@@ -1,0 +1,13 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {spawnSync} from 'node:child_process';import {fileURLToPath} from 'node:url';import {createRequire} from 'node:module';
+export const here=path.dirname(fileURLToPath(import.meta.url)), root=path.resolve(here,'../..');
+export const sha=b=>createHash('sha256').update(b).digest('hex');
+export function need(ok,msg){if(!ok)throw Error(msg)}
+export function json(file,x){fs.writeFileSync(file,JSON.stringify(x,null,2)+'\n',{flag:'wx'})}
+const inventory=JSON.parse(fs.readFileSync(path.join(root,'evidence','manifest.json'),'utf8'));
+export function canonical(rel){const rec=inventory.files.find(x=>x.path===rel);need(rec,'not canonical '+rel);const p=path.join(root,rel),b=fs.readFileSync(p);need(b.length===rec.bytes&&sha(b)===rec.sha256,'canonical source changed '+rel);return p}
+export function record(base,name){const p=path.resolve(base,name);need(p.startsWith(base+path.sep)&&fs.statSync(p).isFile(),'unsafe artifact '+name);const b=fs.readFileSync(p);return {path:name.replaceAll('\\','/'),bytes:b.length,sha256:sha(b)}}
+export function command(exe,args,timeout=120000){need(path.isAbsolute(exe)&&fs.statSync(exe).isFile(),'explicit executable required');const r=spawnSync(exe,args,{encoding:'utf8',timeout,maxBuffer:16*1024*1024,windowsHide:true,shell:false});if(r.error)throw r.error;need(r.status===0,'backend failed '+path.basename(exe)+' '+String(r.stderr).slice(-2500));return r}
+export function deps(dir){const p=path.resolve(dir),req=createRequire(path.join(p,'package.json'));const wanted={'@gltf-transform/core':'4.5.1','@gltf-transform/functions':'4.5.1','gltf-validator':'2.0.0-dev.3.10','meshoptimizer':'1.3.0'};const lock=JSON.parse(fs.readFileSync(path.join(p,'package-lock.json'),'utf8'));for(const [k,v] of Object.entries(wanted)){need(lock.packages?.['node_modules/'+k]?.version===v,'dependency mismatch '+k);const meta=JSON.parse(fs.readFileSync(path.join(p,'node_modules',k,'package.json'),'utf8'));need(meta.version===v,'installed version mismatch '+k)}return {req,versions:wanted,lockSha256:sha(fs.readFileSync(path.join(p,'package-lock.json')))}}
+export function rng(seed){let x=seed>>>0;return()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296}}
+export function options(args,allowed){const o={};while(args.length){let k=args.shift(),v=args.shift();need(allowed.includes(k)&&v&&!v.startsWith('--')&&!Object.hasOwn(o,k),'invalid option '+k);o[k]=v}return o}
+export function makeRun(out){const p=path.resolve(out);need(!p.startsWith(path.join(root,'assets')+path.sep)&&!p.startsWith(path.join(root,'evidence')+path.sep),'protected path');fs.mkdirSync(p);return p}
