@@ -10,11 +10,14 @@ from cli_anything.blender.core.scene import create_scene
 from cli_anything.blender.core.objects import add_object
 from cli_anything.blender.core.materials import create_material, assign_material
 from cli_anything.blender.utils.bpy_gen import generate_full_script
+from cli_anything.blender.core.lighting import add_camera, add_light
 t=time.perf_counter()
 p=create_scene(name="ANI fixture",resolution_x=320,resolution_y=240,engine="CYCLES",samples=8)
 add_object(p,mesh_type="cube",name="Fixture")
-create_material(p,name="Copper")
+create_material(p,name="Copper",color=[0.36,0.17,0.07,1],metallic=0.65,roughness=0.38)
 assign_material(p,0,0)
+add_camera(p,name="FixtureCamera",location=[4,-6,3],rotation=[67.4,0,33.7],focal_length=50,set_active=True)
+add_light(p,light_type="POINT",name="Key",location=[2,-3,5],color=[1,0.82,0.65],power=1000)
 code=generate_full_script(p,str(out/"fixture.png"))
 ast.parse(code)
 (out/"upstream.py").write_text(code,encoding="utf-8")
