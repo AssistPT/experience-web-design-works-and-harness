@@ -1,0 +1,2 @@
+# Shared-world runtime / experimental
+Actual implementation in lab/phase-v/26-Substrata. Reuse is demonstrated in SUBSTRATA and AFTERLIGHT with a shared runtime. Read README for limitations. Run node harness/experimental/world-evidence.mjs lab/phase-v/26-Substrata to validate evidence. This checks recorded artifacts and technical properties, not art. Harness v1.6 remains unchanged; no stable promotion.

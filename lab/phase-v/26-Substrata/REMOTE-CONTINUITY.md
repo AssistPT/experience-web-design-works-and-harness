@@ -1,0 +1,2 @@
+# Remote checkpoint
+Full local history: 8a04524 initial and 633a85dea4b5cb57379fb812ec23f3d95217afee final on DESKTOP-6E634J4. Local Git push blocked by missing credentials. This remote checkpoint preserves exact textual source, QA JSON and reconstruction instructions; the 50-file local manifest also covers local binaries/screenshots, which are not all in this source-only checkpoint. Recreate GLBs with Blender dcc/generate.py + dcc/lod.py; copy or regenerate evidence and generate a new receipt. No artistic approval. No change to main or R08.

@@ -1,0 +1,608 @@
+{
+  "results": [
+    {
+      "world": "substrata",
+      "shots": [
+        {
+          "hash": "b4deed1049e211857c5f679c590619a005d3fe6e5ace4bb49cba913734218deb",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 0,
+            "energy": 0,
+            "goal": 0,
+            "chapter": 0,
+            "frames": 2,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              0,
+              4.2,
+              19
+            ],
+            "calls": 190,
+            "triangles": 294136,
+            "points": 4000,
+            "geometry": 177,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "ba98ed104e6bb074da36038c7c427913237efed29db718c72a34951462ac2845",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 0.25,
+            "energy": 0,
+            "goal": 0.25,
+            "chapter": 0,
+            "frames": 3,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              -1.2752043697543183,
+              2.40694868842009,
+              -8.916239761953179
+            ],
+            "calls": 183,
+            "triangles": 292456,
+            "points": 4000,
+            "geometry": 177,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "d2eb49026d8d663034ba41eea57052e4fb8c3321348d300015eb55e446756958",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 0.48,
+            "energy": 0,
+            "goal": 0.48,
+            "chapter": 1,
+            "frames": 4,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              0.3,
+              3.4,
+              -25
+            ],
+            "calls": 167,
+            "triangles": 289958,
+            "points": 2700,
+            "geometry": 177,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "1f90121fe1a26abd1d188202c4c7ffec4ad7ebcc7d4acb0b007ab12a705841f4",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 0.6,
+            "energy": 1,
+            "goal": 0.6,
+            "chapter": 1,
+            "frames": 5,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              3.8,
+              4.8,
+              -37
+            ],
+            "calls": 80,
+            "triangles": 273074,
+            "points": 2200,
+            "geometry": 177,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "414854fc43f07f984f63bbf1624c29f91c3ad6e4b4335642116776cd94d68b93",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 0.85,
+            "energy": 1,
+            "goal": 0.85,
+            "chapter": 2,
+            "frames": 6,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              -2.8,
+              5.4,
+              -62
+            ],
+            "calls": 89,
+            "triangles": 233277,
+            "points": 1800,
+            "geometry": 180,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "53ba353b1e140fc84b5c7956f2818432fa2e70aa0959b52cdbd4578998e21e93",
+          "state": {
+            "world": "SUBSTRATA",
+            "p": 1,
+            "energy": 1,
+            "goal": 1,
+            "chapter": 2,
+            "frames": 7,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              2.5,
+              8.199999999999998,
+              -66
+            ],
+            "calls": 74,
+            "triangles": 230957,
+            "points": 1800,
+            "geometry": 180,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "suspended",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        }
+      ],
+      "reverseExact": true,
+      "signalDifferent": true,
+      "audio": {
+        "enabled": true,
+        "context": "running",
+        "sources": 3,
+        "playing": 3,
+        "rms": 0.001987062422614851
+      },
+      "low": {
+        "hash": "1fd7148a6e3f163b34b01255cf2cef1c5133555459b90b8a9891073e510e597c",
+        "state": {
+          "world": "SUBSTRATA",
+          "p": 0.85,
+          "energy": 1,
+          "goal": 0.85,
+          "chapter": 2,
+          "frames": 11,
+          "high": false,
+          "paused": false,
+          "osReduced": false,
+          "camera": [
+            -2.8,
+            5.4,
+            -62
+          ],
+          "calls": 75,
+          "triangles": 233263,
+          "points": 1800,
+          "geometry": 180,
+          "textures": 1,
+          "resolution": [
+            860,
+            538
+          ],
+          "audio": {
+            "enabled": false,
+            "context": "running",
+            "sources": 3,
+            "playing": 3,
+            "rms": 0
+          },
+          "intervals": [],
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "glError": 0
+        }
+      },
+      "errors": []
+    },
+    {
+      "world": "afterlight",
+      "shots": [
+        {
+          "hash": "8c537b843e1e10f3a5089a77b325f7c30ce2618de47349ad223d3c16dbb7784e",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 0,
+            "energy": 0,
+            "goal": 0,
+            "chapter": 0,
+            "frames": 2,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              0,
+              4,
+              23
+            ],
+            "calls": 47,
+            "triangles": 118744,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "88563ff06e4dcb9398f59421684c863638841d7d39cd4a197d09f70b7762209b",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 0.25,
+            "energy": 0,
+            "goal": 0.25,
+            "chapter": 0,
+            "frames": 3,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              1.9144255083199213,
+              3.04107848445576,
+              -0.011303678016137695
+            ],
+            "calls": 47,
+            "triangles": 118744,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "db16003ad009c582d2f998cbd9b7184b0afaef6016d0f998a2606d58db67c2b3",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 0.48,
+            "energy": 0,
+            "goal": 0.48,
+            "chapter": 1,
+            "frames": 4,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              0,
+              4.2,
+              -10
+            ],
+            "calls": 47,
+            "triangles": 118744,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "7d422f0d4c3300d968cb67974964b2dc361c17a2f760ea32db7e3eb287f0062c",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 0.6,
+            "energy": 1,
+            "goal": 0.6,
+            "chapter": 1,
+            "frames": 5,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              6.132641961532282,
+              5.504574321230087,
+              -19.950312634947004
+            ],
+            "calls": 32,
+            "triangles": 107244,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "2dd8b5094255b6509e3d511b1bec1795151068a43d572044b62268790241dea1",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 0.85,
+            "energy": 1,
+            "goal": 0.85,
+            "chapter": 2,
+            "frames": 6,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              -0.3515764263294851,
+              8.411188234687884,
+              -34.62719162400841
+            ],
+            "calls": 30,
+            "triangles": 101352,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        },
+        {
+          "hash": "876c3af91745c4ab6f37953a009c093f39aec196bc7913403ef2cdcc21c99ac1",
+          "state": {
+            "world": "AFTERLIGHT",
+            "p": 1,
+            "energy": 1,
+            "goal": 1,
+            "chapter": 2,
+            "frames": 7,
+            "high": true,
+            "paused": false,
+            "osReduced": false,
+            "camera": [
+              0,
+              9,
+              -39
+            ],
+            "calls": 30,
+            "triangles": 101352,
+            "points": 2200,
+            "geometry": 34,
+            "textures": 14,
+            "resolution": [
+              1280,
+              800
+            ],
+            "audio": {
+              "enabled": false,
+              "context": "running",
+              "sources": 0,
+              "playing": 0,
+              "rms": 0
+            },
+            "intervals": [],
+            "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+            "glError": 0
+          }
+        }
+      ],
+      "reverseExact": true,
+      "signalDifferent": true,
+      "audio": {
+        "enabled": true,
+        "context": "running",
+        "sources": 3,
+        "playing": 3,
+        "rms": 0.006703690903162893
+      },
+      "low": {
+        "hash": "865f4b08de741b019fb9d09f3dcef7b1a4b216d879d6fcb552ac31d3c9d5a4d3",
+        "state": {
+          "world": "AFTERLIGHT",
+          "p": 0.85,
+          "energy": 1,
+          "goal": 0.85,
+          "chapter": 2,
+          "frames": 11,
+          "high": false,
+          "paused": false,
+          "osReduced": false,
+          "camera": [
+            -0.3515764263294851,
+            8.411188234687884,
+            -34.62719162400841
+          ],
+          "calls": 16,
+          "triangles": 101338,
+          "points": 2200,
+          "geometry": 34,
+          "textures": 1,
+          "resolution": [
+            860,
+            538
+          ],
+          "audio": {
+            "enabled": false,
+            "context": "running",
+            "sources": 3,
+            "playing": 3,
+            "rms": 0
+          },
+          "intervals": [],
+          "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "glError": 0
+        }
+      },
+      "errors": []
+    }
+  ],
+  "mobile": {
+    "state": {
+      "world": "SUBSTRATA",
+      "p": 0.4800718132854578,
+      "energy": 1,
+      "goal": 0.4800718132854578,
+      "chapter": 1,
+      "frames": 3,
+      "high": false,
+      "paused": false,
+      "osReduced": true,
+      "camera": [
+        0.3010366844898746,
+        3.400770134024951,
+        -25.00627254849352
+      ],
+      "calls": 146,
+      "triangles": 290028,
+      "points": 2700,
+      "geometry": 177,
+      "textures": 1,
+      "resolution": [
+        250,
+        540
+      ],
+      "audio": {
+        "enabled": false,
+        "context": "running",
+        "sources": 0,
+        "playing": 0,
+        "rms": 0
+      },
+      "intervals": [
+        13.399999999999977
+      ],
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 730 (0x00004692) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "glError": 0
+    },
+    "overflow": false
+  },
+  "idle": 0,
+  "scope": "Headless Chrome, native workstation, emulated mobile, no aesthetic approval"
+}
