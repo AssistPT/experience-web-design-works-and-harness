@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "strata-lod",
+  "name": "strata-lod",
+  "source": "SUBSTRATA",
+  "license": "internal project asset",
+  "attribution": "SUBSTRATA",
+  "sha256": "f121004e352c5ac3d4951c00db6b3dfde453106af6c4e349f8a305e08c43b29a",
+  "bytes": 36340,
+  "info": {
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 0,
+    "animations": [],
+    "images": 0,
+    "triangles": 1952,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}

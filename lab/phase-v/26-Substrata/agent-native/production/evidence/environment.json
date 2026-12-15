@@ -1,0 +1,13 @@
+{
+    "node":  "v26.15.0",
+    "backend":  "headless ANGLE SwiftShader",
+    "ram":  16948453376,
+    "cpu":  "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "host":  "DEV-EQUIP-MAIN",
+    "freeBytes":  358984474624,
+    "gpu":  {
+                "Name":  "Intel(R) UHD Graphics",
+                "DriverVersion":  "30.0.101.1404"
+            },
+    "edge":  "159.0.4402.55"
+}

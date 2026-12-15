@@ -1,0 +1,2706 @@
+{
+  "status": "pass",
+  "checks": [
+    "initial selective load",
+    "conditional navigation initially disabled",
+    "signal toggled",
+    "audio requires explicit gesture and runs",
+    "conditional link reached",
+    "history restores camera and signal",
+    "selective model loads through repeated cycles",
+    "geometry count stable on same world",
+    "texture count stable on same world",
+    "offline flagship requests",
+    "external skin and selected animation",
+    "external asset set only",
+    "external scene changes pixels",
+    "external offline",
+    "reduced motion enabled",
+    "mobile no horizontal overflow",
+    "keyboard signal action",
+    "no uncaught page exceptions"
+  ],
+  "errors": [],
+  "shots": [
+    {
+      "name": "dunes-before",
+      "bytes": 463293,
+      "sha256": "66718c3baf2ea397994566c64c9901ff29336ddd6ccdae6b5ed851c7d5eb96ce"
+    },
+    {
+      "name": "dunes-aligned",
+      "bytes": 466366,
+      "sha256": "d0c545ce7112ddc66f7ffe6715dbff8b6268a7e5cc8cc58cfe60bb8c62145ee8"
+    },
+    {
+      "name": "sky",
+      "bytes": 353019,
+      "sha256": "c98c0ca4c02ff3d58f136a475b8ad255f2a5fd735e8e28f7d5d08d2b7a8e1793"
+    },
+    {
+      "name": "external-start",
+      "bytes": 140502,
+      "sha256": "409934e9a989a6fcb250348caceda8ed317c8622f368b2b984eb4e1076e0eb52"
+    },
+    {
+      "name": "external-motion",
+      "bytes": 147111,
+      "sha256": "48e92945ba4938b51440f332808ce054657fef37c2bfb9ceb0387cc6de7cd4a0"
+    },
+    {
+      "name": "mobile",
+      "bytes": 98478,
+      "sha256": "bf4f4cfb20e6bfea0cb11e623ae1b956265707097f7422b460412a44511cef07"
+    }
+  ],
+  "packs": {
+    "afterlight": {
+      "files": 17,
+      "bytes": 3107165,
+      "dependencies": [
+        "observatory",
+        "turbine"
+      ]
+    },
+    "external": {
+      "files": 17,
+      "bytes": 12064143,
+      "dependencies": [
+        "fox",
+        "lantern"
+      ]
+    }
+  },
+  "scope": "software WebGL2, desktop + emulated mobile; wall times are JS CPU not GPU",
+  "telemetry": {
+    "gpuInfo": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "gpuTimerAvailable": true
+    },
+    "loads": [
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 71.20000000298023
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 39.900000002235174
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 107.10000000149012
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 15.800000000745058
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 19.199999999254942
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 85.59999999776483
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 17.699999999254942
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 17.900000002235174
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 21.199999999254942
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 21.599999997764826
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 29.900000002235174
+      },
+      {
+        "world": "sky",
+        "id": "observatory",
+        "bytes": 526120,
+        "ms": 24.699999999254942
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 8.800000000745058
+      }
+    ],
+    "switches": [
+      {
+        "world": "dunes",
+        "ms": 103.39999999850988,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 75.29999999701977,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 143.5,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 20.300000000745058,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 35,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 92.19999999925494,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 35.80000000074506,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 21.400000002235174,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 28.699999999254942,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 25,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 37.30000000074506,
+        "loaded": [
+          "turbine"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 27.399999998509884,
+        "loaded": [
+          "observatory"
+        ]
+      },
+      {
+        "world": "dunes",
+        "ms": 30.399999998509884,
+        "loaded": [
+          "turbine"
+        ]
+      }
+    ],
+    "draws": [
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 243.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8000000007450581,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 220.80000000074506,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 2,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 194.59999999776483,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 455.9000000022352,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 4.599999997764826,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 484.30000000074506,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 562.5,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 1.0999999977648258,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 641.5999999977648,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 179.60000000149012,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 1.0999999977648258,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1114.1000000014901,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 472.0999999977648,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 32.899999998509884,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 750.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 166.19999999925494,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "sky",
+        "triangles": 68912,
+        "calls": 18,
+        "points": 1500,
+        "geometries": 18,
+        "textures": 2,
+        "programs": 7,
+        "jsRenderMs": 0.9000000022351742,
+        "clips": [
+          "Signal rigAction"
+        ],
+        "loaded": [
+          "observatory"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1059.300000000745,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 31.599999997764826,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 23,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8000000007450581,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1.300000000745058,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8000000007450581,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.7999999970197678,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.9000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 4.899999998509884,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 2.100000001490116,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 2,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.19999999925494194,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.9000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.29999999701976776,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.29999999701976776,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.29999999701976776,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8000000007450581,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8000000007450581,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 9.100000001490116,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.30000000074505806,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.8999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.4000000022351742,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 1.2999999970197678,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5999999977648258,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.3999999985098839,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6999999992549419,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.6000000014901161,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      },
+      {
+        "world": "dunes",
+        "triangles": 29844,
+        "calls": 13,
+        "points": 1100,
+        "geometries": 13,
+        "textures": 1,
+        "programs": 7,
+        "jsRenderMs": 0.5,
+        "clips": [],
+        "loaded": [
+          "turbine"
+        ],
+        "width": 960,
+        "height": 540
+      }
+    ],
+    "scope": "JS CPU wall time and renderer resource counters; not GPU time or VRAM"
+  },
+  "frameIntervalsMs": [
+    1.699999999254942,
+    33.19999999925494,
+    30.199999999254942,
+    680.9000000022352,
+    218.69999999925494,
+    255.19999999925494,
+    141.10000000149012,
+    135.59999999776483,
+    140.5,
+    148.70000000298023,
+    157.59999999776483,
+    147.90000000223517,
+    144.29999999701977,
+    156.20000000298023,
+    238.80000000074506,
+    106.10000000149012,
+    142.69999999925494,
+    147.09999999776483,
+    140.60000000149012,
+    141.10000000149012,
+    143.59999999776483,
+    141.30000000074506,
+    147.59999999776483,
+    137.60000000149012,
+    144.80000000074506,
+    141.69999999925494,
+    143.80000000074506,
+    148.39999999850988,
+    142.5,
+    139.60000000149012,
+    150.79999999701977,
+    159.5,
+    174.30000000074506,
+    183.19999999925494,
+    167.60000000149012,
+    181.80000000074506,
+    168.5,
+    179.60000000149012,
+    166.89999999850988,
+    184.19999999925494,
+    183,
+    232.80000000074506,
+    215.69999999925494,
+    149.19999999925494,
+    166.70000000298023,
+    150.5,
+    149.19999999925494,
+    150.39999999850988,
+    166.19999999925494,
+    199.90000000223517,
+    183.30000000074506,
+    200.09999999776483,
+    166.90000000223517,
+    234.59999999776483,
+    182.80000000074506,
+    167.69999999925494,
+    182.5,
+    182.90000000223517,
+    166.09999999776483,
+    183.30000000074506,
+    182.09999999776483,
+    166,
+    250.30000000074506,
+    222.5,
+    279.30000000074506,
+    432.5,
+    199.80000000074506,
+    215.5,
+    182.19999999925494,
+    182.89999999850988,
+    166.5,
+    239.30000000074506,
+    314,
+    232.39999999850988,
+    232.40000000223517,
+    231.80000000074506,
+    199.09999999776483,
+    183.69999999925494,
+    182.60000000149012,
+    186.80000000074506,
+    229.09999999776483,
+    184,
+    246.10000000149012,
+    311,
+    26.699999999254942,
+    166.19999999925494,
+    182.20000000298023,
+    150.59999999776483,
+    182.10000000149012,
+    167.19999999925494,
+    168,
+    164.60000000149012,
+    166.69999999925494,
+    166.19999999925494,
+    166.30000000074506,
+    166.39999999850988,
+    167.30000000074506,
+    166.39999999850988,
+    166.70000000298023,
+    165.5,
+    184.19999999925494,
+    165.89999999850988,
+    166.30000000074506,
+    166.30000000074506,
+    167,
+    166.69999999925494,
+    218.89999999850988,
+    230.70000000298023,
+    234,
+    182.19999999925494,
+    166.59999999776483,
+    165.80000000074506,
+    166.80000000074506,
+    166.69999999925494,
+    167.30000000074506,
+    165.5,
+    184.39999999850988,
+    182,
+    166.40000000223517,
+    183.69999999925494
+  ],
+  "frameIntervalSummary": {
+    "count": 120,
+    "p50": 166.90000000223517,
+    "p95": 250.30000000074506,
+    "max": 680.9000000022352
+  },
+  "renderWallSummary": {
+    "p50": 0.5999999977648258,
+    "p95": 455.9000000022352
+  },
+  "retention": {
+    "first": {
+      "world": "dunes",
+      "triangles": 29844,
+      "calls": 13,
+      "points": 1100,
+      "geometries": 13,
+      "textures": 1,
+      "programs": 7,
+      "jsRenderMs": 243.5,
+      "clips": [],
+      "loaded": [
+        "turbine"
+      ],
+      "width": 960,
+      "height": 540
+    },
+    "last": {
+      "world": "dunes",
+      "triangles": 29844,
+      "calls": 13,
+      "points": 1100,
+      "geometries": 13,
+      "textures": 1,
+      "programs": 7,
+      "jsRenderMs": 0.5,
+      "clips": [],
+      "loaded": [
+        "turbine"
+      ],
+      "width": 960,
+      "height": 540
+    },
+    "geometriesMax": 13,
+    "texturesMax": 1
+  }
+}

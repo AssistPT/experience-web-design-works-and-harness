@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "fox",
+  "name": "fox",
+  "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/Fox",
+  "license": "CC0-1.0 AND CC-BY-4.0",
+  "attribution": "PixelMannen (model); tomkranis (rig/animation); AsoboStudio and scurest (glTF conversion). No source modifications.",
+  "sha256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+  "bytes": 162852,
+  "info": {
+    "nodes": 26,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 1,
+    "animations": [
+      "Survey",
+      "Walk",
+      "Run"
+    ],
+    "images": 1,
+    "triangles": 576,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}

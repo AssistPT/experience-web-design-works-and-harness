@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "artApproved": false,
+  "productionAuthorized": false,
+  "dependencies": [
+    "observatory",
+    "turbine"
+  ],
+  "budget": {
+    "profile": "preview",
+    "assetBytes": 730320,
+    "worlds": [
+      {
+        "id": "dunes",
+        "sourceTriangles": 29892,
+        "objects": 9,
+        "particles": 1100,
+        "within": true
+      },
+      {
+        "id": "sky",
+        "sourceTriangles": 70112,
+        "objects": 12,
+        "particles": 1500,
+        "within": true
+      }
+    ],
+    "scope": "estimated source geometry, not GPU measurement"
+  },
+  "artifacts": [
+    {
+      "path": "project.json",
+      "bytes": 44901,
+      "sha256": "7169ee77bbb08f885b6e207fd476c2b9d16fa8f89247d5dc471348dfa70ed9cd"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 2876,
+      "sha256": "cb4c0fa9c2c23817e4e7bcaf07c748a2abc2456452cf9ace24e950cab7234450"
+    },
+    {
+      "path": "assets/bf8f8c4502e2a7c21b99b151ea68d8e8129273ac2dbc844aa44eb47565f564d4.glb",
+      "bytes": 526120,
+      "sha256": "bf8f8c4502e2a7c21b99b151ea68d8e8129273ac2dbc844aa44eb47565f564d4"
+    },
+    {
+      "path": "assets/da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb.glb",
+      "bytes": 204200,
+      "sha256": "da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb"
+    },
+    {
+      "path": "schema.mjs",
+      "bytes": 6503,
+      "sha256": "f11cf90efd650dafd1c8154adf60a9340253435583fbbef4e9b70c508b76b26f"
+    },
+    {
+      "path": "render.mjs",
+      "bytes": 12236,
+      "sha256": "8b8cd96d69d033a8fa819c7898a6d1e2cba554dbae62a3a4adda69db01d946bf"
+    },
+    {
+      "path": "player.mjs",
+      "bytes": 3413,
+      "sha256": "cbc6edf5cec0ccce787b4c677f1f5b1f521527318ac1f9eb984352a9072711cd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2893,
+      "sha256": "d6603ebb05eb74c710e310fcbbade1c0affedc1c2c71d6217ed6e0b349510382"
+    },
+    {
+      "path": "serve.mjs",
+      "bytes": 1252,
+      "sha256": "dc97a94ccebefc72165fa18d16e6c9579f5a4c999db0bdea6fe28082dd8d8512"
+    },
+    {
+      "path": "three/build/three.module.js",
+      "bytes": 658900,
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"
+    },
+    {
+      "path": "three/build/three.core.js",
+      "bytes": 1474799,
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578"
+    },
+    {
+      "path": "three/examples/jsm/loaders/GLTFLoader.js",
+      "bytes": 119861,
+      "sha256": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1"
+    },
+    {
+      "path": "three/examples/jsm/utils/BufferGeometryUtils.js",
+      "bytes": 39153,
+      "sha256": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7"
+    },
+    {
+      "path": "three/examples/jsm/utils/SkeletonUtils.js",
+      "bytes": 11535,
+      "sha256": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f"
+    },
+    {
+      "path": "three/LICENSE",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 267,
+      "sha256": "ec381aa9bd3f046fc77592b5692a92da80b4ef5941b2b3dc508d830ff72315d8"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 139,
+      "sha256": "f527ebe7eb580891292e5659e081e8dcc817f9aadc8e4dd72ba38509edcc0cd0"
+    }
+  ]
+}

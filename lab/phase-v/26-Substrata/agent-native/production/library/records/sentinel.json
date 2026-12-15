@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sentinel",
+  "name": "Eroded sentinel",
+  "source": "SUBSTRATA AUD-SUB-01 / native Blender",
+  "license": "internal project asset",
+  "attribution": "SUBSTRATA",
+  "sha256": "ce5fea4397f00e94910160268c69729cf056584911e796423416f262040a63c0",
+  "bytes": 321760,
+  "info": {
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 3,
+    "skins": 0,
+    "animations": [],
+    "images": 0,
+    "triangles": 15512,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}

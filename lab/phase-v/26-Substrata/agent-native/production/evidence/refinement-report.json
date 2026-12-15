@@ -1,0 +1,2507 @@
+{
+  "status": "pass",
+  "checks": [
+    "static model instances load",
+    "inspection passes distinct",
+    "history restores state",
+    "stable resource counters",
+    "no errors or external requests",
+    "converted glTF and external rig",
+    "portrait and reduced motion",
+    "both profiles measured",
+    "walkthrough verified"
+  ],
+  "shots": [
+    {
+      "name": "direction-a",
+      "sha256": "66718c3baf2ea397994566c64c9901ff29336ddd6ccdae6b5ed851c7d5eb96ce",
+      "bytes": 463293
+    },
+    {
+      "name": "direction-b",
+      "sha256": "0b994d08b5a49ead62660cc1e010a66c3807ecf1d2746255b82110d20c1b37fb",
+      "bytes": 640890
+    },
+    {
+      "name": "wireframe",
+      "sha256": "770bc77a5602f1165d6f56f0316af51c544e08eefce6be9d06c6a9abf6361e40",
+      "bytes": 304450
+    },
+    {
+      "name": "normal",
+      "sha256": "9b7d32cef76b47c753e95c825cde7aa0ba6c07e2f13391a1bba174b3cbd466dd",
+      "bytes": 414201
+    },
+    {
+      "name": "depth",
+      "sha256": "3abc29d353579b1af6d5fa5f734f03c86894e78708aea9ecf54745c2621afcd9",
+      "bytes": 34345
+    },
+    {
+      "name": "refined-sky",
+      "sha256": "4b101f2fd1dd68da5ea75e6d239ba4889dc12049faef2f398dede61dd3ba2531",
+      "bytes": 361351
+    },
+    {
+      "name": "external-converted",
+      "sha256": "409934e9a989a6fcb250348caceda8ed317c8622f368b2b984eb4e1076e0eb52",
+      "bytes": 140502
+    },
+    {
+      "name": "refined-mobile",
+      "sha256": "e8831b6f3a144498eeb47a406c4689da3f2f838e8aa755737a2ffd560a1372ea",
+      "bytes": 203838
+    }
+  ],
+  "packs": {
+    "original-study": {
+      "files": 17,
+      "bytes": 3110129,
+      "dependencies": [
+        "observatory",
+        "turbine"
+      ]
+    },
+    "refined": {
+      "files": 18,
+      "bytes": 2984168,
+      "dependencies": [
+        "sentinel",
+        "sentinel-lod",
+        "turbine"
+      ]
+    },
+    "external-gltf": {
+      "files": 17,
+      "bytes": 12063645,
+      "dependencies": [
+        "fox",
+        "lantern-gltf"
+      ]
+    }
+  },
+  "performance": {
+    "preview": [
+      {
+        "intervals": [
+          332.30000000074506,
+          334,
+          330.19999999925494,
+          320.1000000014901,
+          340.5,
+          301.30000000074506,
+          316.29999999701977,
+          322.5,
+          322.80000000074506,
+          303.69999999925494,
+          306.20000000298023,
+          291.8999999985099,
+          274.6000000014901,
+          300.19999999925494,
+          350.0999999977648,
+          283.70000000298023,
+          314.79999999701977,
+          333.30000000074506,
+          332.6000000014901,
+          333.80000000074506
+        ],
+        "telemetry": {
+          "gpuInfo": {
+            "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "gpuTimerAvailable": true
+          },
+          "loads": [
+            {
+              "world": "dunes",
+              "id": "turbine",
+              "bytes": 204200,
+              "ms": 47.400000002235174
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel-lod",
+              "bytes": 84348,
+              "ms": 20.099999997764826
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel",
+              "bytes": 321760,
+              "ms": 32.100000001490116
+            }
+          ],
+          "switches": [
+            {
+              "world": "dunes",
+              "ms": 141,
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ]
+            }
+          ],
+          "draws": [
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 247.10000000149012,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 2,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 8.600000001490116,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 13.899999998509884,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.699999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.3999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.7999999970197678,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            }
+          ],
+          "scope": "JS CPU wall time and renderer resource counters; not GPU time or VRAM"
+        },
+        "p50": 320.1000000014901,
+        "p95": 340.5
+      },
+      {
+        "intervals": [
+          343.80000000074506,
+          332.19999999925494,
+          338.19999999925494,
+          323.30000000074506,
+          314.19999999925494,
+          299.5,
+          305.30000000074506,
+          320.19999999925494,
+          330.5,
+          289.5999999977648,
+          296.6000000014901,
+          300.8999999985099,
+          277.6000000014901,
+          317.1000000014901,
+          318.3999999985099,
+          316.80000000074506,
+          319.30000000074506,
+          336,
+          340.4000000022352,
+          350.3999999985099
+        ],
+        "telemetry": {
+          "gpuInfo": {
+            "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "gpuTimerAvailable": true
+          },
+          "loads": [
+            {
+              "world": "dunes",
+              "id": "turbine",
+              "bytes": 204200,
+              "ms": 51.899999998509884
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel-lod",
+              "bytes": 84348,
+              "ms": 11.5
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel",
+              "bytes": 321760,
+              "ms": 23
+            }
+          ],
+          "switches": [
+            {
+              "world": "dunes",
+              "ms": 123.30000000074506,
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ]
+            }
+          ],
+          "draws": [
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 248.60000000149012,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 4.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.2999999970197678,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.5,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.3999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.7999999970197678,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.7999999970197678,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 960,
+              "height": 540
+            }
+          ],
+          "scope": "JS CPU wall time and renderer resource counters; not GPU time or VRAM"
+        },
+        "p50": 318.3999999985099,
+        "p95": 343.80000000074506
+      }
+    ],
+    "low": [
+      {
+        "intervals": [
+          255.40000000223517,
+          253,
+          296.5,
+          267,
+          236.5,
+          230.30000000074506,
+          240.69999999925494,
+          261.1000000014901,
+          263.6000000014901,
+          232.89999999850988,
+          250.80000000074506,
+          216.30000000074506,
+          219.09999999776483,
+          233.10000000149012,
+          230.19999999925494,
+          232.80000000074506,
+          249.89999999850988,
+          265.5,
+          250.80000000074506,
+          254.5
+        ],
+        "telemetry": {
+          "gpuInfo": {
+            "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "gpuTimerAvailable": true
+          },
+          "loads": [
+            {
+              "world": "dunes",
+              "id": "turbine",
+              "bytes": 204200,
+              "ms": 45.900000002235174
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel-lod",
+              "bytes": 84348,
+              "ms": 11.199999999254942
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel",
+              "bytes": 321760,
+              "ms": 22.899999998509884
+            }
+          ],
+          "switches": [
+            {
+              "world": "dunes",
+              "ms": 117.30000000074506,
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ]
+            }
+          ],
+          "draws": [
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 248.19999999925494,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 6.699999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.2000000029802322,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.7000000029802322,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.2000000029802322,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.5999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            }
+          ],
+          "scope": "JS CPU wall time and renderer resource counters; not GPU time or VRAM"
+        },
+        "p50": 249.89999999850988,
+        "p95": 267
+      },
+      {
+        "intervals": [
+          255.20000000298023,
+          248.5,
+          242.69999999925494,
+          252.59999999776483,
+          235.90000000223517,
+          249.80000000074506,
+          247.39999999850988,
+          267.30000000074506,
+          249.69999999925494,
+          248.19999999925494,
+          233.90000000223517,
+          216.29999999701977,
+          233.70000000298023,
+          232.39999999850988,
+          233.5,
+          233.69999999925494,
+          249.69999999925494,
+          265.5,
+          250.20000000298023,
+          283.79999999701977
+        ],
+        "telemetry": {
+          "gpuInfo": {
+            "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+            "gpuTimerAvailable": true
+          },
+          "loads": [
+            {
+              "world": "dunes",
+              "id": "turbine",
+              "bytes": 204200,
+              "ms": 41.600000001490116
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel-lod",
+              "bytes": 84348,
+              "ms": 16.699999999254942
+            },
+            {
+              "world": "dunes",
+              "id": "sentinel",
+              "bytes": 321760,
+              "ms": 32.5
+            }
+          ],
+          "switches": [
+            {
+              "world": "dunes",
+              "ms": 125.59999999776483,
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ]
+            }
+          ],
+          "draws": [
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 252.59999999776483,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 3.5,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 8,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.5,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.199999999254942,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.7999999970197678,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.300000000745058,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.1000000014901161,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8999999985098839,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.8000000007450581,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.6999999992549419,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 0.9000000022351742,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            },
+            {
+              "world": "dunes",
+              "triangles": 121818,
+              "calls": 20,
+              "points": 850,
+              "geometries": 17,
+              "textures": 1,
+              "programs": 8,
+              "jsRenderMs": 1.0999999977648258,
+              "clips": [],
+              "loaded": [
+                "turbine",
+                "sentinel-lod",
+                "sentinel"
+              ],
+              "width": 640,
+              "height": 360
+            }
+          ],
+          "scope": "JS CPU wall time and renderer resource counters; not GPU time or VRAM"
+        },
+        "p50": 248.19999999925494,
+        "p95": 267.30000000074506
+      }
+    ]
+  },
+  "scope": "SwiftShader WebGL2; CPU/browser intervals, not GPU time or presented FPS",
+  "retention": {
+    "first": {
+      "world": "dunes",
+      "triangles": 121818,
+      "calls": 20,
+      "points": 850,
+      "geometries": 17,
+      "textures": 1,
+      "programs": 8,
+      "jsRenderMs": 253.80000000074506,
+      "clips": [],
+      "loaded": [
+        "turbine",
+        "sentinel-lod",
+        "sentinel"
+      ],
+      "width": 960,
+      "height": 540
+    },
+    "last": {
+      "world": "dunes",
+      "triangles": 121818,
+      "calls": 20,
+      "points": 850,
+      "geometries": 17,
+      "textures": 1,
+      "programs": 8,
+      "jsRenderMs": 921.8000000007451,
+      "clips": [],
+      "loaded": [
+        "turbine",
+        "sentinel-lod",
+        "sentinel"
+      ],
+      "width": 960,
+      "height": 540
+    },
+    "switches": [
+      {
+        "world": "dunes",
+        "ms": 109.29999999701977,
+        "loaded": [
+          "turbine",
+          "sentinel-lod",
+          "sentinel"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 33,
+        "loaded": []
+      },
+      {
+        "world": "dunes",
+        "ms": 140.70000000298023,
+        "loaded": [
+          "turbine",
+          "sentinel-lod",
+          "sentinel"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 23.900000002235174,
+        "loaded": []
+      },
+      {
+        "world": "dunes",
+        "ms": 64.69999999925494,
+        "loaded": [
+          "turbine",
+          "sentinel-lod",
+          "sentinel"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 4.100000001490116,
+        "loaded": []
+      },
+      {
+        "world": "dunes",
+        "ms": 107.80000000074506,
+        "loaded": [
+          "turbine",
+          "sentinel-lod",
+          "sentinel"
+        ]
+      },
+      {
+        "world": "sky",
+        "ms": 3.199999999254942,
+        "loaded": []
+      },
+      {
+        "world": "dunes",
+        "ms": 109.39999999850988,
+        "loaded": [
+          "turbine",
+          "sentinel-lod",
+          "sentinel"
+        ]
+      }
+    ],
+    "loads": [
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 50.899999998509884
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel-lod",
+        "bytes": 84348,
+        "ms": 8.800000000745058
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel",
+        "bytes": 321760,
+        "ms": 12.399999998509884
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 42.900000002235174
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel-lod",
+        "bytes": 84348,
+        "ms": 57.399999998509884
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel",
+        "bytes": 321760,
+        "ms": 14.600000001490116
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 11.300000000745058
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel-lod",
+        "bytes": 84348,
+        "ms": 9.400000002235174
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel",
+        "bytes": 321760,
+        "ms": 28.699999999254942
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 35.80000000074506
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel-lod",
+        "bytes": 84348,
+        "ms": 49.899999998509884
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel",
+        "bytes": 321760,
+        "ms": 13.699999999254942
+      },
+      {
+        "world": "dunes",
+        "id": "turbine",
+        "bytes": 204200,
+        "ms": 33.30000000074506
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel-lod",
+        "bytes": 84348,
+        "ms": 54.19999999925494
+      },
+      {
+        "world": "dunes",
+        "id": "sentinel",
+        "bytes": 321760,
+        "ms": 11.599999997764826
+      }
+    ]
+  },
+  "movie": {
+    "frames": 24,
+    "width": 960,
+    "height": 540,
+    "duration": 6,
+    "sha256": "a828e8a81d8d2c15267d534ffd7891074df3d9fd6f2b93ee32890dedce6b542f",
+    "scope": "silent sampled walkthrough, 4fps"
+  }
+}

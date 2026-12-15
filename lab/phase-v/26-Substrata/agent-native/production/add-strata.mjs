@@ -1,0 +1,1 @@
+import path from 'node:path';import {here,ingest} from './assets.mjs';console.log(await ingest(path.join(here,'library'),path.resolve(here,'../../assets/strata.glb'),{id:'strata',name:'strata',source:'SUBSTRATA',license:'internal project asset',attribution:'SUBSTRATA'}));

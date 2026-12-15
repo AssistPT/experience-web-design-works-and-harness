@@ -1,0 +1,134 @@
+[
+    {
+        "id":  "active-theory",
+        "url":  "https://activetheory.net/",
+        "status":  "captured",
+        "errors":  [
+
+                   ],
+        "captures":  [
+                         {
+                             "file":  "active-theory-0.png",
+                             "sha256":  "dcd4f5112dcee2a619bc460633847b0a62965cb915cc4a8d49913dbe1ba18af0",
+                             "bytes":  636159
+                         },
+                         {
+                             "file":  "active-theory-1.png",
+                             "sha256":  "5b3d20532b39365e784efe3f1d55d381b120e6d89b150f92df401485fa7a4372",
+                             "bytes":  636025
+                         }
+                     ],
+        "http":  200,
+        "actualUrl":  "https://activetheory.net/unsupported",
+        "title":  "Not Supported",
+        "initial":  {
+                        "canvas":  0,
+                        "scrollHeight":  720,
+                        "width":  1280,
+                        "height":  720
+                    },
+        "after":  {
+                      "scrollY":  0,
+                      "canvas":  0
+                  }
+    },
+    {
+        "id":  "lusion",
+        "url":  "https://lusion.co/",
+        "status":  "captured",
+        "errors":  [
+
+                   ],
+        "captures":  [
+                         {
+                             "file":  "lusion-0.png",
+                             "sha256":  "db980d077bdf28619433be22ed2f9eb213c409729484936ae229a21a8999c1fc",
+                             "bytes":  9633
+                         },
+                         {
+                             "file":  "lusion-1.png",
+                             "sha256":  "fdcdf64f4934eb21db819aaf53e41d649000fbccf410b081607e962f22e9d23f",
+                             "bytes":  9628
+                         }
+                     ],
+        "http":  200,
+        "actualUrl":  "https://lusion.co/",
+        "title":  "Lusion - Award Winning 3D and Interactive Web Studio",
+        "initial":  {
+                        "canvas":  3,
+                        "scrollHeight":  720,
+                        "width":  1280,
+                        "height":  720
+                    },
+        "after":  {
+                      "scrollY":  0,
+                      "canvas":  3
+                  }
+    },
+    {
+        "id":  "immersive-garden",
+        "url":  "https://immersive-g.com/",
+        "status":  "captured",
+        "errors":  [
+
+                   ],
+        "captures":  [
+                         {
+                             "file":  "immersive-garden-0.png",
+                             "sha256":  "21a0e95fba5c7fae2edca01ac791513ba546b00f4a5b82fea90e13b90df940f2",
+                             "bytes":  12795
+                         },
+                         {
+                             "file":  "immersive-garden-1.png",
+                             "sha256":  "ed22eaa776c619095f8acee6f6f54c772d70034acdf7a503aed9dbc7757938c3",
+                             "bytes":  14453
+                         }
+                     ],
+        "http":  200,
+        "actualUrl":  "https://immersive-g.com/",
+        "title":  "Immersive Garden",
+        "initial":  {
+                        "canvas":  6,
+                        "scrollHeight":  720,
+                        "width":  1280,
+                        "height":  720
+                    },
+        "after":  {
+                      "scrollY":  0,
+                      "canvas":  6
+                  }
+    },
+    {
+        "id":  "obys",
+        "url":  "https://typographyprinciples.obys.agency/",
+        "status":  "captured",
+        "errors":  [
+                       "Cannot read properties of null (reading \u0027insertAdjacentHTML\u0027)"
+                   ],
+        "captures":  [
+                         {
+                             "file":  "obys-0.png",
+                             "sha256":  "7a5175f59992a07616d58b06a310b2a3909c43df6d406a736ef54995563a09ed",
+                             "bytes":  4250
+                         },
+                         {
+                             "file":  "obys-1.png",
+                             "sha256":  "5b06ce1f003738302e831e25806ba1caf63f0e37653ee01898dd41836c66105c",
+                             "bytes":  92225
+                         }
+                     ],
+        "http":  200,
+        "actualUrl":  "https://typographyprinciples.obys.agency/",
+        "title":  "Typography Principles",
+        "initial":  {
+                        "canvas":  1,
+                        "scrollHeight":  49336,
+                        "width":  1280,
+                        "height":  720
+                    },
+        "after":  {
+                      "scrollY":  650,
+                      "canvas":  1
+                  }
+    }
+]

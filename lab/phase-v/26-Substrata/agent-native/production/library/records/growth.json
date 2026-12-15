@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "growth",
+  "name": "growth",
+  "source": "SUBSTRATA",
+  "license": "internal project asset",
+  "attribution": "SUBSTRATA",
+  "sha256": "2b8e5af69cc28156e53ed930ffb4b39f1d4f8def00665b380e5603e95c719b4d",
+  "bytes": 369328,
+  "info": {
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 0,
+    "animations": [],
+    "images": 0,
+    "triangles": 19760,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}

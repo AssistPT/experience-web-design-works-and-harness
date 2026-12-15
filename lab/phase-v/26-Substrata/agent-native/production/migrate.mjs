@@ -1,0 +1,3 @@
+import {validate as validateV1} from '../studio/worlds/contract.mjs';import {mat} from './schema.mjs';
+export function migrate(v1){const old=validateV1(v1);return {schema:2,title:old.title,start:old.worlds[0].id,worlds:old.worlds.map((w,i)=>({id:w.id,title:w.title,copy:w.subtitle,background:w.background,fog:.046,exposure:w.exposure,camera:w.camera,lights:[{type:'hemisphere',color:'#cde4eb',ground:'#251b15',intensity:1.1},{type:'point',color:w.accent,intensity:125,position:[5,4,-4]}],objects:w.objects.map(o=>({id:o.id,kind:'model',asset:o.asset,p:o.position,r:o.rotation,s:[o.scale,o.scale,o.scale],material:mat(o.tint,o.roughness,o.metallic),spin:o.spin})),effects:[],links:old.worlds.filter(x=>x!==w).map(x=>({label:x.title,to:x.id,requires:'any'}))}))}}
+

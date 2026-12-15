@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "sentinel-lod",
+  "name": "Eroded sentinel LOD",
+  "source": "SUBSTRATA native sentinel.glb",
+  "license": "internal project asset",
+  "attribution": "SUBSTRATA; glTF Transform + Meshoptimizer derivative",
+  "sha256": "e0b453f1af90ec58d19921ec648115e24da7ceb3945a5196b792fb4f0f91853a",
+  "bytes": 84348,
+  "info": {
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 3,
+    "skins": 0,
+    "animations": [],
+    "images": 0,
+    "triangles": 3410,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}

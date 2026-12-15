@@ -1,0 +1,8 @@
+{
+  "blender": "5.3.0",
+  "sourceVertices": 1408,
+  "sourcePolygons": 1378,
+  "materials": 3,
+  "modifier": "editable bevel",
+  "scope": "procedural erosion approximation, not geological simulation"
+}

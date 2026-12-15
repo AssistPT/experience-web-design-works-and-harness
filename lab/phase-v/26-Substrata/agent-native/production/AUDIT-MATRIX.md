@@ -1,0 +1,17 @@
+# AUD-SUB-01 — traceability and residual gaps
+
+| Finding | Intervention | Evidence | Status and limits |
+|---|---|---|---|
+| 01 Closed catalog | assets.mjs, gltf-import.mjs | library/records, generated/lantern-conversion.json, assets.test.mjs, external browser captures | validated for self-contained GLB and bounded core glTF; external extension/codec and broader DCC import untested |
+| 02 Structural limits | schema.mjs, profiles and budget() | production.test.mjs and export manifests | estimated safety bounds; still finite structural caps (12 worlds, 220 authored objects, 400 instances); not measured hardware capacity |
+| 03 Fixed art direction | schema.mjs, render.mjs | projects.mjs, refined.mjs, actual captures | declarative lights/terrain/geometry/instances, no mandatory floor/platform; v2 visual editor not implemented |
+| 04 Fixed export | pack.mjs, serve.mjs | package manifests, tests and offline browser | actual project dependency set, hash checked; small runtime dependency closure is explicit Three.js module list, not automatic general JS bundler |
+| 05 Materials/lights | material contract, render.mjs, sentinel master/LOD | normal/wireframe/depth/beauty, external PBR model | authorable base PBR overrides, standard/strata/signal shaders, lights/fog; no texture graph, physically accurate GI, KTX2 or volumetric raymarch |
+| 06 Limited orchestration | initial/reduce, player | conditional transition and return, sound, keyboard | restricted event machine, persistent in-session state; no arbitrary event graph, spatial audio, disk session persistence or interruption stress |
+| 07 Budget not measurement | browser-test/refinement-test | raw render wall times, callback intervals, loads/switches, renderer counts | software backend only; timer extension presence not actual GPU timing; no VRAM or sustained physical device FPS; performance gate not approved |
+| 08 Preload everything | runtime selective loads, content hashes, disposal | repeated navigation resource counters and asset lists | validated same-world geometry/texture counters in tested cycles; no strategic cache, JS heap/VRAM leak certification, full context recovery |
+| 09 Generalization | Fox, Lantern, separated glTF conversion, distinct declarative projects | catalog, independent packages, test imports, browser evidence | bounded cases only, not arbitrary formats/scenes; v1 migration is structural and lossy; original intact |
+| 10 Art gap | A/B AFTERLIGHT production studies; native master, terrain, material, typography, mobile and effects changes | screenshot comparisons, inspection passes, sampled walkthrough | material alternatives explored; still below reference, independent art review required; original flagship untouched |
+
+## Capability map
+ANI-17: assets.mjs/gltf-import.mjs/sentinel-lod.mjs; catalog records and conversion report, actual render of external skin/clip and textures. ANI-18: schema/render/project data; terrain/instanced static models, source Blender master. ANI-19: procedural PBR shader variants, particle field, billboard haze and inspection passes; no true volumetrics or advanced WebGPU. ANI-20: reducer/player/pack/serve; keyboard and mobile emulation, signal/back, offline packages, context loss notice; no full graph/editor. ANI-21: AFTERLIGHT production study A/B and walkthrough; not the flagship final production. Review actual files and measured logs, not just this matrix.

@@ -1,0 +1,136 @@
+{
+  "schema": 2,
+  "title": "External asset interoperability fixture",
+  "start": "forest",
+  "worlds": [
+    {
+      "id": "forest",
+      "title": "A visitor in the archive",
+      "copy": "External animation and texture preservation fixture, not a flagship concept.",
+      "background": "#234038",
+      "fog": 0.018,
+      "exposure": 1.1,
+      "camera": [
+        {
+          "t": 0,
+          "p": [
+            5,
+            2.8,
+            8
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "fov": 40
+        },
+        {
+          "t": 1,
+          "p": [
+            -4,
+            2.6,
+            7
+          ],
+          "target": [
+            0,
+            1,
+            0
+          ],
+          "fov": 40
+        }
+      ],
+      "lights": [
+        {
+          "type": "hemisphere",
+          "color": "#f6e7cb",
+          "ground": "#30474c",
+          "intensity": 2
+        },
+        {
+          "type": "directional",
+          "color": "#fff2c9",
+          "intensity": 3,
+          "position": [
+            -4,
+            6,
+            4
+          ]
+        }
+      ],
+      "objects": [
+        {
+          "id": "visitor",
+          "kind": "model",
+          "p": [
+            -1.8,
+            0.9,
+            0
+          ],
+          "r": [
+            0,
+            0,
+            0
+          ],
+          "s": [
+            3,
+            3,
+            3
+          ],
+          "asset": "fox",
+          "clip": "Walk"
+        },
+        {
+          "id": "lamp",
+          "kind": "model",
+          "p": [
+            1.5,
+            1.6,
+            0
+          ],
+          "r": [
+            0,
+            0,
+            0
+          ],
+          "s": [
+            3.3,
+            3.3,
+            3.3
+          ],
+          "asset": "lantern-gltf"
+        },
+        {
+          "id": "ground",
+          "kind": "primitive",
+          "p": [
+            0,
+            -0.2,
+            0
+          ],
+          "r": [
+            0,
+            0,
+            0
+          ],
+          "s": [
+            18,
+            0.4,
+            18
+          ],
+          "shape": "box",
+          "material": {
+            "color": "#394f42",
+            "roughness": 0.9,
+            "metallic": 0,
+            "emission": "#000000",
+            "emissionPower": 0,
+            "shader": "standard"
+          }
+        }
+      ],
+      "effects": [],
+      "links": []
+    }
+  ]
+}

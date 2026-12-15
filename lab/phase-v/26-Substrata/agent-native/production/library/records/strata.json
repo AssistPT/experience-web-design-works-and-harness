@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "strata",
+  "name": "strata",
+  "source": "SUBSTRATA",
+  "license": "internal project asset",
+  "attribution": "SUBSTRATA",
+  "sha256": "b03355d173f5e3e7914c27c5a2e2245236fbc1962ae7ed28cf9bb1159c57ec65",
+  "bytes": 77600,
+  "info": {
+    "nodes": 1,
+    "meshes": 1,
+    "materials": 1,
+    "skins": 0,
+    "animations": [],
+    "images": 0,
+    "triangles": 4244,
+    "extensions": []
+  },
+  "validation": {
+    "errors": 0,
+    "warnings": 0,
+    "messages": []
+  }
+}
