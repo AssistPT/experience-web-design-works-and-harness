@@ -1,0 +1,110 @@
+{
+  "status": "pass",
+  "inspect": {
+    "catalog": 8,
+    "backend": "WebGL2 (TSL fallback)",
+    "adapterAvailable": false,
+    "skins": 1,
+    "animations": 1,
+    "physicsBodies": 18,
+    "revision": 0
+  },
+  "first": {
+    "backend": "WebGL2 (TSL fallback)",
+    "adapterAvailable": false,
+    "meshes": 6,
+    "skins": 1,
+    "animations": 1,
+    "calls": 20,
+    "triangles": 35661,
+    "width": 800,
+    "height": 450,
+    "time": 0,
+    "overBudget": false
+  },
+  "shots": [
+    {
+      "name": "opening",
+      "t": 0,
+      "stats": {
+        "backend": "WebGL2 (TSL fallback)",
+        "adapterAvailable": false,
+        "meshes": 6,
+        "skins": 1,
+        "animations": 1,
+        "calls": 20,
+        "triangles": 35661,
+        "width": 800,
+        "height": 450,
+        "time": 0,
+        "overBudget": false
+      },
+      "sha256": "cef9b99700c1f39ed38feb332f0839fe5b50b822cdd2fe0e9e41d7b7dee98bdf"
+    },
+    {
+      "name": "midpoint",
+      "t": 0.5,
+      "stats": {
+        "backend": "WebGL2 (TSL fallback)",
+        "adapterAvailable": false,
+        "meshes": 6,
+        "skins": 1,
+        "animations": 1,
+        "calls": 19,
+        "triangles": 35649,
+        "width": 800,
+        "height": 450,
+        "time": 0.5,
+        "overBudget": false
+      },
+      "sha256": "627d0e06c89082b2e86c78928d89d824164e28f16eb4fcb7e410646b7adc8ced"
+    },
+    {
+      "name": "closing",
+      "t": 1,
+      "stats": {
+        "backend": "WebGL2 (TSL fallback)",
+        "adapterAvailable": false,
+        "meshes": 6,
+        "skins": 1,
+        "animations": 1,
+        "calls": 20,
+        "triangles": 35661,
+        "width": 800,
+        "height": 450,
+        "time": 1,
+        "overBudget": false
+      },
+      "sha256": "dc5a6937f8b413849889387d85d89267cc824f536697b7909854668355db8ed7"
+    }
+  ],
+  "persistence": {
+    "revision": 1,
+    "staleRejected": true,
+    "invalidRejected": true
+  },
+  "gpu": {
+    "status": "pass",
+    "catalog": 8,
+    "backend": "WebGL2 (TSL fallback)",
+    "adapterAvailable": false,
+    "skins": 1,
+    "animations": 1,
+    "physicsBodies": 18,
+    "revision": 1,
+    "stats": {
+      "backend": "WebGL2 (TSL fallback)",
+      "adapterAvailable": false,
+      "meshes": 6,
+      "skins": 1,
+      "animations": 1,
+      "calls": 61,
+      "triangles": 36153,
+      "width": 800,
+      "height": 450,
+      "time": 0.5,
+      "overBudget": false
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,11 @@
+export const DEFAULT={schema:1,title:"Helix Observatory",asset:"observatory",time:0,exposure:1.12,metallic:.82,roughness:.29,key:100,fill:65,shader:.6,physics:true,quality:"preview",camera:[{t:0,p:[7.5,3.4,8.5],target:[0,1.7,0],fov:37},{t:.45,p:[4.8,2.3,6.7],target:[0,1.9,0],fov:36},{t:1,p:[-5.3,4.1,7.5],target:[0,1.8,0],fov:42}]};
+export const LIMITS={time:[0,1],exposure:[.4,2],metallic:[0,1],roughness:[.05,1],key:[0,250],fill:[0,180],shader:[0,1]};
+export const PROFILES={preview:{width:800,height:450,shadow:false,maxTriangles:180000},review:{width:1280,height:720,shadow:true,maxTriangles:350000},production:{width:1920,height:1080,shadow:true,maxTriangles:750000}};
+export function validate(s){if(!s||s.schema!==1||s.asset!=="observatory"||typeof s.title!=="string"||s.title.length<1||s.title.length>80||typeof s.physics!=="boolean"||!Object.hasOwn(PROFILES,s.quality))throw Error("invalid scene header");
+ for(const [k,[a,b]] of Object.entries(LIMITS))if(!Number.isFinite(s[k])||s[k]<a||s[k]>b)throw Error("out of range: "+k);
+ if(!Array.isArray(s.camera)||s.camera.length<2||s.camera.length>12||s.camera[0].t!==0||s.camera.at(-1).t!==1)throw Error("invalid camera track");
+ for(let i=0;i<s.camera.length;i++){const k=s.camera[i];if(!Number.isFinite(k.t)||k.t<0||k.t>1||(i&&k.t<=s.camera[i-1].t)||!Number.isFinite(k.fov)||k.fov<20||k.fov>90||![k.p,k.target].every(v=>Array.isArray(v)&&v.length===3&&v.every(n=>Number.isFinite(n)&&Math.abs(n)<=100)))throw Error("invalid camera key");if(Math.hypot(...k.p.map((x,i)=>x-k.target[i]))<.2)throw Error("camera coincides with target")}
+ const allowed=new Set(Object.keys(DEFAULT));if(Object.keys(s).some(k=>!allowed.has(k)))throw Error("unknown scene field");return structuredClone(s)}
+export function sample(track,t){t=Math.max(0,Math.min(1,t));let i=track.findIndex(k=>k.t>=t);if(i<=0)return structuredClone(track[0]);const a=track[i-1],b=track[i],x=(t-a.t)/(b.t-a.t),u=x*x*(3-2*x),lerp=(v,w)=>v+(w-v)*u;return {t,p:a.p.map((v,i)=>lerp(v,b.p[i])),target:a.target.map((v,i)=>lerp(v,b.target[i])),fov:lerp(a.fov,b.fov)}}
+export function patch(s,p){if(!p||typeof p!=="object"||Array.isArray(p))throw Error("patch object required");return validate({...s,...p})}
+

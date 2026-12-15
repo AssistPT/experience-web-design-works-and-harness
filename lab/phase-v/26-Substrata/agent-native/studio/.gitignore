@@ -1,0 +1,4 @@
+deps/node_modules/
+.local/
+__pycache__/
+

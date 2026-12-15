@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {DEFAULT,validate,sample,patch,PROFILES} from './scene-contract.mjs';import {simulate} from './physics.mjs';
+test('shared scene strict validation and patch',()=>{assert.deepEqual(validate(DEFAULT),DEFAULT);assert.equal(patch(DEFAULT,{exposure:1.7}).exposure,1.7);for(const p of [{metallic:2},{extra:'x'},{camera:[]},{title:''},{time:NaN}])assert.throws(()=>patch(DEFAULT,p))});
+test('cinematic interpolation preserves exact keys and bounds',()=>{assert.deepEqual(sample(DEFAULT.camera,0),DEFAULT.camera[0]);assert.deepEqual(sample(DEFAULT.camera,1),DEFAULT.camera.at(-1));assert.equal(sample(DEFAULT.camera,.45).fov,36);assert.ok(sample(DEFAULT.camera,.2).p.every(Number.isFinite));assert.ok(PROFILES.preview.width<PROFILES.production.width)});
+test('Rapier collision cache repeated deterministically',()=>{const a=simulate(),b=simulate();assert.deepEqual(a,b);assert.equal(a.samples.length,121);assert.equal(a.bodies,18);assert.ok(a.minY>=.07&&a.minY<.2);assert.notDeepEqual(a.samples[0],a.samples.at(-1))});
+

@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "commands": 37,
+  "drawCommands": 6,
+  "commandNames": [
+    "clear",
+    "uniform3f",
+    "uniform1f",
+    "uniformMatrix4fv",
+    "bindVertexArray",
+    "drawElements",
+    "useProgram",
+    "bindTexture",
+    "texParameteri",
+    "texSubImage2D"
+  ],
+  "scope": "Spector capture on WebGLRenderer inspection route; not WebGPU or MCP server"
+}

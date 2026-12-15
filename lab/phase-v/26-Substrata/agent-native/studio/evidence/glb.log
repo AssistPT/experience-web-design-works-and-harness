@@ -1,0 +1,55 @@
+{
+  "file": "observatory.glb",
+  "sha256": "bf8f8c4502e2a7c21b99b151ea68d8e8129273ac2dbc844aa44eb47565f564d4",
+  "errors": 0,
+  "warnings": 1,
+  "messages": [
+    {
+      "code": "UNUSED_OBJECT",
+      "message": "This object may be unused.",
+      "severity": 2,
+      "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+    },
+    {
+      "code": "UNUSED_OBJECT",
+      "message": "This object may be unused.",
+      "severity": 2,
+      "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+    },
+    {
+      "code": "UNUSED_OBJECT",
+      "message": "This object may be unused.",
+      "severity": 2,
+      "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+    },
+    {
+      "code": "UNUSED_OBJECT",
+      "message": "This object may be unused.",
+      "severity": 2,
+      "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+    },
+    {
+      "code": "NODE_SKINNED_MESH_NON_ROOT",
+      "message": "Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.",
+      "severity": 1,
+      "pointer": "/nodes/6"
+    }
+  ],
+  "meshes": 6,
+  "skins": 1,
+  "animations": 1,
+  "nodes": [
+    "Foundation ring",
+    "Lower energy conduit",
+    "Luminous horizon",
+    "Radial lattice / evaluated export",
+    "Tip",
+    "Root",
+    "Flexible signal filament",
+    "Signal rig",
+    "Upper aperture"
+  ],
+  "triangles": 27668
+}
+
+

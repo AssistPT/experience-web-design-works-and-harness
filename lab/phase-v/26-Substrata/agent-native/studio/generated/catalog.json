@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "observatory",
+      "type": "model",
+      "source": "SUBSTRATA original",
+      "license": "internal project asset",
+      "path": "generated/observatory.glb",
+      "bytes": 526120,
+      "sha256": "bf8f8c4502e2a7c21b99b151ea68d8e8129273ac2dbc844aa44eb47565f564d4"
+    },
+    {
+      "id": "observatory-master",
+      "type": "dcc",
+      "source": "SUBSTRATA original",
+      "license": "internal project asset",
+      "path": "generated/observatory.blend",
+      "bytes": 168513,
+      "sha256": "c47c226f366fe0f2b316d1aeae14005a3cad89192b1a946617575cfd3637a269"
+    },
+    {
+      "id": "turbine",
+      "type": "model",
+      "source": "SUBSTRATA original",
+      "license": "internal project asset",
+      "path": "../../assets/turbine.glb",
+      "bytes": 204200,
+      "sha256": "da618b541d3a16392250c0432b39605029f5ffdd2764af31e0fa58793741bfbb"
+    },
+    {
+      "id": "growth",
+      "type": "model",
+      "source": "SUBSTRATA original",
+      "license": "internal project asset",
+      "path": "../../assets/growth.glb",
+      "bytes": 369328,
+      "sha256": "2b8e5af69cc28156e53ed930ffb4b39f1d4f8def00665b380e5603e95c719b4d"
+    },
+    {
+      "id": "strata",
+      "type": "model",
+      "source": "SUBSTRATA original",
+      "license": "internal project asset",
+      "path": "../../assets/strata.glb",
+      "bytes": 77600,
+      "sha256": "b03355d173f5e3e7914c27c5a2e2245236fbc1962ae7ed28cf9bb1159c57ec65"
+    },
+    {
+      "id": "patina",
+      "type": "texture",
+      "source": "SUBSTRATA ANI-03",
+      "license": "internal project asset",
+      "path": "../advanced/evidence/resonance-v1/patina.png",
+      "bytes": 131249,
+      "sha256": "bdda227557a17de962a53b0dee2d2d0b3807d9cef6a0a029f2c55fdabf9dac6e"
+    },
+    {
+      "id": "metalrough",
+      "type": "texture",
+      "source": "SUBSTRATA ANI-03",
+      "license": "internal project asset",
+      "path": "../advanced/evidence/resonance-v1/metalrough.png",
+      "bytes": 71249,
+      "sha256": "59af7be8f7ec25db5f105bca072c09b8001097307e66bef291d5bd0ec2a83e24"
+    },
+    {
+      "id": "studio-small-09",
+      "type": "hdri",
+      "source": "Poly Haven / Sergej Majboroda",
+      "license": "CC0-1.0",
+      "path": "generated/studio.hdr",
+      "bytes": 1608057,
+      "sha256": "b37940b4462f412c5008d3d1316e25d4cbac125a72a80f668ddf44426d04988a",
+      "sourceUrl": "https://polyhaven.com/a/studio_small_09",
+      "licenseUrl": "https://polyhaven.com/license"
+    }
+  ]
+}

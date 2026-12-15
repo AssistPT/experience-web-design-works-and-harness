@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "status": "pass",
+  "scope": "recorded evidence integrity, not artistic approval",
+  "artApproved": false,
+  "productionAuthorized": false,
+  "artifacts": [
+    {
+      "path": "browser.json",
+      "bytes": 2444,
+      "sha256": "aafc01080170dd5f6fc65adbfb7941cada168ce72a3b142697b0274515e1e700"
+    },
+    {
+      "path": "closing.png",
+      "bytes": 293908,
+      "sha256": "dc5a6937f8b413849889387d85d89267cc824f536697b7909854668355db8ed7"
+    },
+    {
+      "path": "contracts.log",
+      "bytes": 399,
+      "sha256": "e8b66af2079cc8e033f82e7b7eed56eca432b784e636aecb12c554c1caf771b3"
+    },
+    {
+      "path": "glb.log",
+      "bytes": 1382,
+      "sha256": "4bdac96d8864600cfcd90a989fde9f94d4716cd0eee5348b3fb179350bfb9d90"
+    },
+    {
+      "path": "helix-observatory.mp4",
+      "bytes": 679940,
+      "sha256": "4529b5e8ab59623a3a76771028df1a7d074d97797057d6c5c3e724e1758f739f"
+    },
+    {
+      "path": "midpoint.png",
+      "bytes": 389221,
+      "sha256": "627d0e06c89082b2e86c78928d89d824164e28f16eb4fcb7e410646b7adc8ced"
+    },
+    {
+      "path": "movie.json",
+      "bytes": 4211,
+      "sha256": "5fbdc5807ef45921118ac73c89dd638fc3f41e6e9b7626f751fef4e5fd86f730"
+    },
+    {
+      "path": "opening.png",
+      "bytes": 269914,
+      "sha256": "cef9b99700c1f39ed38feb332f0839fe5b50b822cdd2fe0e9e41d7b7dee98bdf"
+    },
+    {
+      "path": "queue.json",
+      "bytes": 1142,
+      "sha256": "8f4cde8cb3556877c4b71b7d75064c7e714c0c959941e1a0eeb1723c8eae2525"
+    },
+    {
+      "path": "spector-capture.png",
+      "bytes": 79361,
+      "sha256": "2c536bd5812271a865ea1fdfe50a67bb3705c68d9b904c26e298de6df502e61d"
+    },
+    {
+      "path": "spector-summary.json",
+      "bytes": 369,
+      "sha256": "3de8ed94a3d0d750a8a8190577f19242c4b044213d73ba4194e90ee31bfda783"
+    },
+    {
+      "path": "spector.json",
+      "bytes": 2614891,
+      "sha256": "a5d100a11b14e95b93efaa34d2c02b60e9567a40346fe36456a54afe74270823"
+    },
+    {
+      "path": "studio.png",
+      "bytes": 338794,
+      "sha256": "5da47342a0c34ff13d4864166595a1ce180ef1e474bf9e147f601dc286380fcb"
+    }
+  ]
+}

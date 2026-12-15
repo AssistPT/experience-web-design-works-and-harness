@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "host": "DEV-EQUIP-MAIN",
+  "cpu": 4,
+  "ramGiB": 15.784477233886719,
+  "freeGiB": 345.09941482543945,
+  "concurrency": 1,
+  "profile": "preview",
+  "jobs": [
+    {
+      "id": "contracts",
+      "available": true,
+      "requiredRAM": 4,
+      "requiredDisk": 1
+    },
+    {
+      "id": "glb",
+      "available": true,
+      "requiredRAM": 4,
+      "requiredDisk": 1
+    },
+    {
+      "id": "browser",
+      "available": true,
+      "requiredRAM": 8,
+      "requiredDisk": 2
+    },
+    {
+      "id": "capture",
+      "available": true,
+      "requiredRAM": 8,
+      "requiredDisk": 2
+    },
+    {
+      "id": "cinematic",
+      "available": true,
+      "requiredRAM": 8,
+      "requiredDisk": 3
+    }
+  ],
+  "scope": "local serial scheduler; no remote workers or GPU inference",
+  "status": "pass",
+  "results": [
+    {
+      "id": "contracts",
+      "exit": 0,
+      "status": "pass",
+      "elapsedMs": 511
+    },
+    {
+      "id": "glb",
+      "exit": 0,
+      "status": "pass",
+      "elapsedMs": 184
+    },
+    {
+      "id": "cinematic",
+      "exit": 0,
+      "status": "pass",
+      "elapsedMs": 26925
+    }
+  ]
+}

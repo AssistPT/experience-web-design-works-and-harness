@@ -1,0 +1,16 @@
+import fs from 'node:fs';import path from 'node:path';import http from 'node:http';import {fileURLToPath} from 'node:url';import {DEFAULT,validate} from './scene-contract.mjs';
+const here=path.dirname(fileURLToPath(import.meta.url)),port=+(process.argv[2]??8765),workspace=path.resolve(process.argv[3]??path.join(here,'.local'));fs.mkdirSync(workspace,{recursive:true});const state=path.join(workspace,'scene.json');if(!fs.existsSync(state))fs.writeFileSync(state,JSON.stringify({rev:0,scene:DEFAULT},null,2)+'\n',{flag:'wx'});
+const fixed=new Set(['index.html','studio.mjs','scene-contract.mjs','shaders.mjs','capture.html','capture.mjs','generated/observatory.glb','generated/physics.json','generated/catalog.json','generated/studio.hdr','generated/dcc.json','generated/validation.json']);
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.glb':'model/gltf-binary','.hdr':'application/octet-stream','.wasm':'application/wasm'};
+function reply(res,status,o){res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(JSON.stringify(o))}
+function current(){const v=JSON.parse(fs.readFileSync(state,'utf8'));return {rev:v.rev,scene:validate(v.scene)}}
+const server=http.createServer(async(req,res)=>{try{const u=new URL(req.url,'http://127.0.0.1');if(req.headers.host!==('127.0.0.1:'+server.address().port)){reply(res,403,{error:'host rejected'});return}if(u.pathname==='/api/scene'){if(req.method==='GET'){reply(res,200,current());return}if(req.method!=='POST'||req.headers.origin!=='http://127.0.0.1:'+server.address().port||!String(req.headers['content-type']).startsWith('application/json')){reply(res,403,{error:'origin or method'});return}let buf='';for await(const c of req){buf+=c;if(buf.length>32768){reply(res,413,{error:'too large'});return}}const p=JSON.parse(buf),old=current();if(p.rev!==old.rev){reply(res,409,{error:'revision conflict',current:old});return}const v={rev:old.rev+1,scene:validate(p.scene)},tmp=state+'.'+process.pid+'.tmp';fs.writeFileSync(tmp,JSON.stringify(v,null,2)+'\n',{flag:'wx'});fs.renameSync(tmp,state);reply(res,200,v);return}
+ if(u.pathname==='/favicon.ico'){res.writeHead(204);res.end();return} if(req.method!=='GET'){reply(res,405,{error:'method'});return}let n=decodeURIComponent(u.pathname.slice(1))||'index.html';let file;
+ if(fixed.has(n))file=path.resolve(here,n);
+ else if(n.startsWith('three/')){const base=path.join(here,'deps/node_modules/three');file=path.resolve(base,n.slice(6));if(!file.startsWith(base+path.sep))throw Error('path escape')}
+ else if(n==='spector.js')file=path.join(here,'deps/node_modules/spectorjs/dist/spector.bundle.js');
+ else{reply(res,404,{error:'not found'});return}
+ const real=fs.realpathSync(file);if(!real.startsWith(fs.realpathSync(here)+path.sep)||!fs.statSync(real).isFile())throw Error('file rejected');res.writeHead(200,{'Content-Type':mime[path.extname(real)]??'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(real).pipe(res)
+ }catch(e){reply(res,400,{error:e.message})}});
+server.listen(port,'127.0.0.1',()=>console.log('STUDIO_URL=http://127.0.0.1:'+server.address().port));
+

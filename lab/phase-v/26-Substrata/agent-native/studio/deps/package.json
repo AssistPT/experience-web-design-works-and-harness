@@ -1,0 +1,1 @@
+{"name":"substrata-studio","private":true,"type":"module","version":"0.1.0","dependencies":{"three":"0.187.0","@dimforge/rapier3d-compat":"0.19.3","spectorjs":"0.9.30"}}

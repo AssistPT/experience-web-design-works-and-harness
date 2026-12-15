@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "status": "pass",
+  "profile": "preview",
+  "fps": 6,
+  "seconds": 4,
+  "frames": [
+    {
+      "index": 0,
+      "sha256": "3127ea32855ee36027b34fb0edd639d03c7958030cbfb85296918f0c219124f5",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 1,
+      "sha256": "49736269bc3ef75e763c6c1e9d0c96ad76fd07021229bc9d4086a6b83f200d12",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 2,
+      "sha256": "43e19237f2dd537a8267bb0d5981061b28772427c68c2e3f6b9106066895e5a1",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 3,
+      "sha256": "85747bd008c388281958562cf3435d4bd835492a982e277803ee12d642c31e34",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 4,
+      "sha256": "f46c1028624c03947e9f5c006aed23d5d5a02cf24828412fd6b54fe86eca7677",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 5,
+      "sha256": "58f763261d6a0c39ae32015a70a0b54fbf878f976126c96d18c5553178f7fa85",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 6,
+      "sha256": "4d5d2cab1a996c0f588925418f00ae6cc358440b03f767dfe6d0aa1b26221fc5",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 7,
+      "sha256": "731ecedc2072d132eaa511c2961a555ebefc26ec02a24dca3547d3b827b794fc",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 8,
+      "sha256": "68086d7412a779f3dc507b3297795a8db75803f079352f3e26e54b1275baccaf",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 9,
+      "sha256": "703a47918320c669bc8014a3d2c5317074ff0d9f66029cd6a6c9d7ff5d4c46d8",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 10,
+      "sha256": "d9f495cf5228b125c9a98929cf6570ccd026d86472f86c9378d8deadfbb69b27",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 11,
+      "sha256": "fc2e59f9727603329693cd0f3694731661a668caf51c72a65e4c0ff9303cde1e",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 12,
+      "sha256": "b204275bdb98c4d01cfc8a2345f25d5ac2bf72d93e4af510af564c584e7828a1",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 13,
+      "sha256": "3223b386891b12930de80502f6666291296c3d70e74a57b8dbf566d48c86c678",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 14,
+      "sha256": "e5da9b6182372d6f1d2f9b444c692ed001e365f4700655d654e76c7f329f8c8c",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 15,
+      "sha256": "95832362eb023a6502e468e57cf0f5488c2a72fbb0fab08cd7136d008dbd547c",
+      "triangles": 35637,
+      "calls": 18
+    },
+    {
+      "index": 16,
+      "sha256": "db843c46c8cb2d449ce6f765abb9c80d1cfb82524af5dc5ee70d704593ee4f7d",
+      "triangles": 35637,
+      "calls": 18
+    },
+    {
+      "index": 17,
+      "sha256": "8081c94af40cf4f4b32b628e97b76e6ab8c71cec24e7a4569f13f095b850a4b8",
+      "triangles": 35637,
+      "calls": 18
+    },
+    {
+      "index": 18,
+      "sha256": "3a8396fba3a4540ee6d678cabface5c9d6f5f57ec7b6d4ac5303db5eb16697c2",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 19,
+      "sha256": "5492ddd9a05b2ee6263efb954a68053d7a52f2027d3681522bedddcd7d4f7617",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 20,
+      "sha256": "8903d81b6006e6104e2d11150a5579f972f5b2b29a726607345c18c6b42c0972",
+      "triangles": 35649,
+      "calls": 19
+    },
+    {
+      "index": 21,
+      "sha256": "a97018d5a7b0ba3db0ed4044edd1efd54b4c4f39180f937a04792f1290a8f83d",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 22,
+      "sha256": "b16e63832340ccf06b7622b876ec732e083ed6e919343db08bd0ae51401d6fb3",
+      "triangles": 35661,
+      "calls": 20
+    },
+    {
+      "index": 23,
+      "sha256": "97432c5cb99b82642e2e3e0838c69898c7e4167e576de5ad0c605dd9c41b09d6",
+      "triangles": 35661,
+      "calls": 20
+    }
+  ],
+  "artApproved": false,
+  "productionAuthorized": false,
+  "video": {
+    "frames": 24,
+    "width": 800,
+    "height": 450,
+    "codec": "h264",
+    "duration": 4,
+    "sha256": "4529b5e8ab59623a3a76771028df1a7d074d97797057d6c5c3e724e1758f739f"
+  },
+  "elapsedMs": 26361
+}
