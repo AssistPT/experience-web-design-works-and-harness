@@ -1,0 +1,411 @@
+{
+  "schema": 1,
+  "title": "SUBSTRATA / Thresholds",
+  "transition": 0.12,
+  "worlds": [
+    {
+      "id": "mineral",
+      "title": "01 / Lithic memory",
+      "subtitle": "Matter before motion",
+      "duration": 5,
+      "background": "#09191d",
+      "accent": "#78c7b9",
+      "exposure": 1.05,
+      "objects": [
+        {
+          "id": "core",
+          "asset": "growth",
+          "name": "Mineral core",
+          "position": [
+            0,
+            1.5,
+            0
+          ],
+          "rotation": [
+            0,
+            0.3,
+            0
+          ],
+          "scale": 3.5,
+          "tint": "#93b9ad",
+          "metallic": 0.45,
+          "roughness": 0.52,
+          "spin": 0.15
+        },
+        {
+          "id": "strata-0",
+          "asset": "strata",
+          "name": "Basalt pillar 1",
+          "position": [
+            -4.695935206284414,
+            1.6,
+            0.19542911343646532
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 2.8,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-1",
+          "asset": "strata",
+          "name": "Basalt pillar 2",
+          "position": [
+            -4.143107872766442,
+            1.6,
+            -2.2191568566959687
+          ],
+          "rotation": [
+            0,
+            0.9,
+            0
+          ],
+          "scale": 3.25,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-2",
+          "asset": "strata",
+          "name": "Basalt pillar 3",
+          "position": [
+            -2.439467439307722,
+            1.6,
+            -4.017337254022548
+          ],
+          "rotation": [
+            0,
+            1.8,
+            0
+          ],
+          "scale": 3.6999999999999997,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-3",
+          "asset": "strata",
+          "name": "Basalt pillar 4",
+          "position": [
+            -0.058226718275585634,
+            1.6,
+            -4.699639310551274
+          ],
+          "rotation": [
+            0,
+            2.7,
+            0
+          ],
+          "scale": 2.8,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-4",
+          "asset": "strata",
+          "name": "Basalt pillar 5",
+          "position": [
+            2.3391873856893395,
+            1.6,
+            -4.076542944043626
+          ],
+          "rotation": [
+            0,
+            3.6,
+            0
+          ],
+          "scale": 3.25,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-5",
+          "asset": "strata",
+          "name": "Basalt pillar 6",
+          "position": [
+            4.086855557533517,
+            1.6,
+            -2.321122929070626
+          ],
+          "rotation": [
+            0,
+            4.5,
+            0
+          ],
+          "scale": 3.6999999999999997,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        },
+        {
+          "id": "strata-6",
+          "asset": "strata",
+          "name": "Basalt pillar 7",
+          "position": [
+            4.699335591002051,
+            1.6,
+            0.07902533227644783
+          ],
+          "rotation": [
+            0,
+            5.4,
+            0
+          ],
+          "scale": 2.8,
+          "tint": "#597b7b",
+          "metallic": 0.2,
+          "roughness": 0.7,
+          "spin": 0
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "p": [
+            8,
+            3.6,
+            9
+          ],
+          "target": [
+            0,
+            1.3,
+            0
+          ],
+          "fov": 40
+        },
+        {
+          "t": 0.5,
+          "p": [
+            4.5,
+            2.2,
+            6
+          ],
+          "target": [
+            0,
+            1.7,
+            0
+          ],
+          "fov": 36
+        },
+        {
+          "t": 1,
+          "p": [
+            -4,
+            3.1,
+            7
+          ],
+          "target": [
+            0,
+            1.4,
+            0
+          ],
+          "fov": 40
+        }
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "02 / Signal architecture",
+      "subtitle": "Motion becomes structure",
+      "duration": 5,
+      "background": "#100f1b",
+      "accent": "#e5b782",
+      "exposure": 1.15,
+      "objects": [
+        {
+          "id": "observatory",
+          "asset": "observatory",
+          "name": "Helix observatory",
+          "position": [
+            0,
+            1.9,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 4,
+          "tint": "#e8bd88",
+          "metallic": 0.8,
+          "roughness": 0.32,
+          "spin": 0.08
+        },
+        {
+          "id": "turbine",
+          "asset": "turbine",
+          "name": "Signal rotor",
+          "position": [
+            0,
+            3.88,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 2.1,
+          "tint": "#b5fff1",
+          "metallic": 0.75,
+          "roughness": 0.28,
+          "spin": 0.6
+        },
+        {
+          "id": "satellite-0",
+          "asset": "growth",
+          "name": "Satellite 1",
+          "position": [
+            3.598088503750528,
+            0.8,
+            1.9656447082772321
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "scale": 1.6,
+          "tint": "#61778e",
+          "metallic": 0.35,
+          "roughness": 0.55,
+          "spin": 0.1
+        },
+        {
+          "id": "satellite-1",
+          "asset": "growth",
+          "name": "Satellite 2",
+          "position": [
+            -1.965644708277232,
+            0.8,
+            3.598088503750528
+          ],
+          "rotation": [
+            0,
+            1.2,
+            0
+          ],
+          "scale": 1.6,
+          "tint": "#61778e",
+          "metallic": 0.35,
+          "roughness": 0.55,
+          "spin": 0.1
+        },
+        {
+          "id": "satellite-2",
+          "asset": "growth",
+          "name": "Satellite 3",
+          "position": [
+            -3.598088503750528,
+            0.8,
+            -1.9656447082772317
+          ],
+          "rotation": [
+            0,
+            2.4,
+            0
+          ],
+          "scale": 1.6,
+          "tint": "#61778e",
+          "metallic": 0.35,
+          "roughness": 0.55,
+          "spin": 0.1
+        },
+        {
+          "id": "satellite-3",
+          "asset": "growth",
+          "name": "Satellite 4",
+          "position": [
+            1.9656447082772315,
+            0.8,
+            -3.598088503750528
+          ],
+          "rotation": [
+            0,
+            3.5999999999999996,
+            0
+          ],
+          "scale": 1.6,
+          "tint": "#61778e",
+          "metallic": 0.35,
+          "roughness": 0.55,
+          "spin": 0.1
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "p": [
+            8,
+            4.4,
+            9
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "fov": 42
+        },
+        {
+          "t": 0.5,
+          "p": [
+            5.4,
+            2.707350933090578,
+            6.709945380063724
+          ],
+          "target": [
+            0,
+            2.2987027765134274,
+            0
+          ],
+          "fov": 39.01297223486573
+        },
+        {
+          "t": 0.52,
+          "p": [
+            4.6,
+            2.7,
+            6.7
+          ],
+          "target": [
+            0,
+            2.3,
+            0
+          ],
+          "fov": 39
+        },
+        {
+          "t": 1,
+          "p": [
+            -6,
+            4.5,
+            8
+          ],
+          "target": [
+            0,
+            2,
+            0
+          ],
+          "fov": 41
+        }
+      ]
+    }
+  ]
+}

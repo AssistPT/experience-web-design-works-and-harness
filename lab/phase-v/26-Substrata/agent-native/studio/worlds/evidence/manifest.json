@@ -1,0 +1,48 @@
+{
+    "artApproved":  false,
+    "status":  "pass",
+    "productionAuthorized":  false,
+    "schema":  1,
+    "artifacts":  [
+                      {
+                          "path":  "composer.png",
+                          "sha256":  "996767c2de94c5bf0e6f5f2a3df4321cc17195cfaa89893503c21a4751617a00",
+                          "bytes":  281203
+                      },
+                      {
+                          "path":  "export-manifest.json",
+                          "sha256":  "e8d7cbc61c57361bba5d807f97ebb93e8c26ed0c9968584b9cbe29f5e9d78c80",
+                          "bytes":  3646
+                      },
+                      {
+                          "path":  "report.json",
+                          "sha256":  "2c3da6f93569461574f34f65ddcff8692fc96e22231557ea903ef61dabd185a6",
+                          "bytes":  2103
+                      },
+                      {
+                          "path":  "signal.png",
+                          "sha256":  "c3cf690a7121f1bb8a0777d5f76497fb60924356d240ee8b537e83a605d332fe",
+                          "bytes":  227428
+                      },
+                      {
+                          "path":  "thresholds-portable.zip",
+                          "sha256":  "2334718dfebcacae18b608a39ce2f07486d8d4a3db97823c817868a536448319",
+                          "bytes":  2300989
+                      },
+                      {
+                          "path":  "thresholds.project.json",
+                          "sha256":  "d8aa30c29105e864a7a1f5312a4b20be52f1d9fd220abc4d83f41e664652f494",
+                          "bytes":  8395
+                      },
+                      {
+                          "path":  "world-01.png",
+                          "sha256":  "20680760078975a92c5928c0b9b6cc31adbcb6bb7e91fb196e3ea86576a77347",
+                          "bytes":  368530
+                      },
+                      {
+                          "path":  "world-02.png",
+                          "sha256":  "d0c2ed1f5002cd0830e5bf7871f7bf9b9d74b626221316ceeb5d2a07be4b6e34",
+                          "bytes":  297817
+                      }
+                  ]
+}

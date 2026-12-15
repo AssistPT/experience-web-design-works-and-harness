@@ -1,0 +1,88 @@
+{
+  "status": "pass",
+  "checks": [
+    "first world actual render",
+    "second world actual render",
+    "object added via UI",
+    "independent transform edited",
+    "independent material edited",
+    "object removed",
+    "world added",
+    "world reorder",
+    "world removed",
+    "camera key persisted in model",
+    "save/reload",
+    "stale revision rejected",
+    "invalid data rejected",
+    "hashes of standalone files",
+    "exported worlds render independently",
+    "transition boundary fade",
+    "previous navigates",
+    "timeline slider navigates",
+    "no authoring API or external network",
+    "no page exceptions"
+  ],
+  "errors": [],
+  "shots": [
+    {
+      "name": "composer",
+      "bytes": 281203,
+      "sha256": "996767c2de94c5bf0e6f5f2a3df4321cc17195cfaa89893503c21a4751617a00"
+    },
+    {
+      "name": "signal",
+      "bytes": 227428,
+      "sha256": "c3cf690a7121f1bb8a0777d5f76497fb60924356d240ee8b537e83a605d332fe"
+    },
+    {
+      "name": "world-01",
+      "bytes": 368530,
+      "sha256": "20680760078975a92c5928c0b9b6cc31adbcb6bb7e91fb196e3ea86576a77347"
+    },
+    {
+      "name": "world-02",
+      "bytes": 297817,
+      "sha256": "d0c2ed1f5002cd0830e5bf7871f7bf9b9d74b626221316ceeb5d2a07be4b6e34"
+    }
+  ],
+  "export": {
+    "pass": true,
+    "files": 22,
+    "bytes": 5131045
+  },
+  "first": {
+    "index": 0,
+    "local": 0.44000000000000006,
+    "fade": 0,
+    "seconds": 2.2,
+    "total": 10,
+    "world": "mineral",
+    "title": "01 / Lithic memory",
+    "subtitle": "Matter before motion",
+    "objects": 8,
+    "triangles": 53548,
+    "calls": 13,
+    "width": 960,
+    "height": 540,
+    "overBudget": false
+  },
+  "second": {
+    "index": 1,
+    "local": 0.21999999999999992,
+    "fade": 0,
+    "seconds": 6.1,
+    "total": 10,
+    "world": "signal",
+    "title": "02 / Signal architecture",
+    "subtitle": "Motion becomes structure",
+    "objects": 6,
+    "triangles": 121304,
+    "calls": 19,
+    "width": 960,
+    "height": 540,
+    "overBudget": false
+  },
+  "requests": 18,
+  "externalRequests": 0,
+  "editorStoppedBeforeExportTest": true
+}
