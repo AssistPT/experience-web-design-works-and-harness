@@ -1,0 +1,72 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.3",
+  "blenderVersion": "4.5.13 LTS",
+  "seed": 20261229,
+  "samples": 16,
+  "bakeSize": 1024,
+  "denoiser": "OPENIMAGEDENOISE",
+  "colorManagement": {
+    "viewTransform": "AgX",
+    "look": "AgX - Base Contrast",
+    "exposureStops": 0
+  },
+  "meshObjectCount": 7,
+  "triangleCount": 10252,
+  "splineVolumeAudit": {
+    "desktop": {
+      "profile": "desktop",
+      "samples": 41,
+      "minVolumeClearanceMeters": 0.616,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left",
+      "corner": "near_tl"
+    },
+    "mobile": {
+      "profile": "mobile",
+      "samples": 41,
+      "minVolumeClearanceMeters": 0.7414,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left",
+      "corner": "near_tl"
+    }
+  },
+  "renderTimingsSeconds": {
+    "umbral_beauty_1080p_s": 200.86,
+    "umbral_clay_1080p_s": 97.73,
+    "umbral_wire_1080p_s": 98.61,
+    "veta_clay_1080p_s": 136.33,
+    "veta_beauty_1080p_s": 239.06,
+    "veta_macro_1080p_s": 216.03,
+    "umbral_mobile_s": 57.96,
+    "veta_mobile_s": 69.55
+  },
+  "editableMaster": {
+    "path": "master/strata-umbral-veta-r1.3.blend",
+    "bytes": 1382571,
+    "sha256": "899024e244285568124eee11a12a32d3db847059639630bdb0207493f75beab7"
+  },
+  "glbRaw": {
+    "path": "export/umbral-veta-r1.3-raw.glb",
+    "bytes": 3889532,
+    "sha256": "bb3e0043364b5da8a37e1d7105cedb5ebda0fa2eea3dc71e35adb02fe2816650"
+  },
+  "bakedMaps": {
+    "hero": {
+      "baseColor": "hero_basecolor.png",
+      "roughness": "hero_roughness.png",
+      "normal": "hero_normal.png",
+      "lightmapIndirectExr": "hero_lightmap_indirect.exr"
+    },
+    "courtyard": {
+      "baseColor": "courtyard_basecolor.png",
+      "roughness": "courtyard_roughness.png",
+      "normal": "courtyard_normal.png"
+    }
+  },
+  "glbOpt": {
+    "path": "export/umbral-veta-r1.3-opt.glb",
+    "bytes": 3567444,
+    "sha256": "af612a6aaa6819761d6ff66012b9bdd9dba8282cd4d414573cb5c03bee9c8f92"
+  }
+}

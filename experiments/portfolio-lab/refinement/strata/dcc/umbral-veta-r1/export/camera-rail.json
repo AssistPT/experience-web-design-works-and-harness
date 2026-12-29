@@ -1,0 +1,115 @@
+{
+  "coordinateSystem": "Three.js Y-up (converted from Blender Z-up via x, z, -y)",
+  "controlPoints": [
+    {
+      "p": 0,
+      "label": "Umbral",
+      "pos": [
+        -0.35,
+        1.68,
+        3.55
+      ],
+      "target": [
+        0.62,
+        1.62,
+        -3.2
+      ],
+      "lensMm": 35,
+      "fov": 32.269
+    },
+    {
+      "p": 0.25,
+      "label": "Approach",
+      "pos": [
+        -0.38,
+        1.78,
+        2.15
+      ],
+      "target": [
+        0.95,
+        1.75,
+        -3.25
+      ],
+      "lensMm": 39,
+      "fov": 29.107
+    },
+    {
+      "p": 0.5,
+      "label": "Canto Occlusion",
+      "pos": [
+        -0.42,
+        1.92,
+        0.85
+      ],
+      "target": [
+        1.35,
+        1.88,
+        -3.3
+      ],
+      "lensMm": 45,
+      "fov": 25.361
+    },
+    {
+      "p": 0.75,
+      "label": "Veta Reveal",
+      "pos": [
+        -0.44,
+        2.02,
+        0.05
+      ],
+      "target": [
+        1.65,
+        1.95,
+        -3.32
+      ],
+      "lensMm": 50,
+      "fov": 22.895
+    },
+    {
+      "p": 1,
+      "label": "Veta",
+      "pos": [
+        -0.45,
+        2.08,
+        -0.55
+      ],
+      "target": [
+        1.85,
+        1.98,
+        -3.35
+      ],
+      "lensMm": 55,
+      "fov": 20.862
+    }
+  ],
+  "mobile": {
+    "umbral": {
+      "pos": [
+        -0.15,
+        1.72,
+        3.85
+      ],
+      "target": [
+        0.72,
+        1.85,
+        -3.2
+      ],
+      "lensMm": 35,
+      "fov": 54.4
+    },
+    "veta": {
+      "pos": [
+        -0.35,
+        2.05,
+        -0.45
+      ],
+      "target": [
+        1.72,
+        1.95,
+        -3.35
+      ],
+      "lensMm": 55,
+      "fov": 36.2
+    }
+  }
+}

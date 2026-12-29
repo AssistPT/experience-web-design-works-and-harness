@@ -1,0 +1,64 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.3-DCC-04",
+  "status": "work-in-progress",
+  "scope": "R1.3 Veta lookdev & spline audit: aligned diagonal rust-oxide fracture geometry+shader, angular flat-shaded rock shards seated on shelf, non-competing cool courtyard plinth, baked courtyard slate PBR, 41-sample interpolated Catmull-Rom volume & near-plane clearance audit, dual-profile WebM video.",
+  "changes": "Exact shared diagonal fracture equation f(ly,lz), tighter oxide mask on fracture crevasse above shelf, flat-shaded angular shards seated into z=1.15 shelf, plinth shifted back-left, baked 512px courtyard PBR, Python+Three.js spline volume audit.",
+  "referenceStatus": "Locked R1 concept frames verified against brief SHA-256.",
+  "comparisonMethod": "Beauty-to-beauty comparison against R1.2 (dcc/umbral-veta-r1.2/renders/veta-beauty-1080p.png) plus aspect-matched HUD-less Cycles/WebGL2 parity at 1920x1080 and 720x1280.",
+  "artisticReview": "Pending human inspection of R1.3 Veta, macro, and parity renders before advancing to Archivo.",
+  "limitations": "SwiftShader software WebGL2 used for parity and draw counting (native Intel UHD FPS pending); KTX-Software toktx v4.4.2 pending portable/elevated install.",
+  "nextObjective": "Human artistic review of R1.3; if accepted, proceed to Archivo DCC.",
+  "editableMaster": {
+    "location": "experiments/portfolio-lab/refinement/strata/dcc/umbral-veta-r1.3/master/strata-umbral-veta-r1.3.blend",
+    "bytes": 1382571,
+    "sha256": "899024e244285568124eee11a12a32d3db847059639630bdb0207493f75beab7",
+    "availability": "local-editable-file"
+  },
+  "evidence": {
+    "reference": {
+      "path": "preproduction/frames/veta-desktop.png",
+      "sha256": "6d862e6a5e5d9f797a55c1ba100597c34b69eb80b5e9de437a01d6c78eff6688"
+    },
+    "previous": {
+      "path": "dcc/umbral-veta-r1.2/renders/veta-beauty-1080p.png",
+      "sha256": "486aa04b6c1216a5c7ac95fc363b2ae296ed115eaf4f09252880a6a3b7934061"
+    },
+    "current": {
+      "path": "dcc/umbral-veta-r1.3/renders/veta-beauty-1080p.png",
+      "sha256": "6510f6bf55c01bab7a3ddfbdfcf88f44e84033fb086a3e26748d290bc16226ea"
+    },
+    "comparison": {
+      "path": "dcc/umbral-veta-r1.3/renders/comparison-r1.3.html",
+      "sha256": "cb6596ef82bbdbd451535c8444821487ecf9ac2ba40b9ec59c125af433066a52"
+    },
+    "metrics": {
+      "path": "dcc/umbral-veta-r1.3/metrics.json",
+      "sha256": "47b6cbbae2ce337f07a4c9974c42fdd87babb2ddbb52cbc39272f1c8812ed9e9"
+    },
+    "sourceManifest": {
+      "path": "dcc/umbral-veta-r1.3/source-manifest.json",
+      "sha256": "f3ee1174a7344a308edad3a2e64cf73c56ed7d6c6537a1f986b5eb9f62980adc"
+    }
+  },
+  "measurements": [
+    {
+      "name": "Spline min clearance (raycast)",
+      "unit": "meters",
+      "before": 1.8673,
+      "after": 1.8683,
+      "tolerance": 0.05,
+      "direction": "higher",
+      "method": "9-ray frustum clearance check along dense 0.75->1.0 rail"
+    },
+    {
+      "name": "Desktop max total GL draw calls",
+      "unit": "draws",
+      "before": 14,
+      "after": 14,
+      "tolerance": 0,
+      "direction": "lower",
+      "method": "WebGL2 draw* wrapper across all passes"
+    }
+  ]
+}

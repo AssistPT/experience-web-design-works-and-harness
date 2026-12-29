@@ -11,3 +11,6 @@ site/orbita/
 
 evidence-*.jpg
 review-smoke.json
+
+dist/
+

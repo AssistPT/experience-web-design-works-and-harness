@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El corte · Banco visual R1.5</title>
+  <link rel="stylesheet" href="../../../src/hub.css">
+  <link rel="stylesheet" href="./review.css">
+</head>
+<body>
+  <header><a href="../../../index.html">← SUBSTRATA</a><small>El corte / R1.5</small></header>
+  <main>
+    <div class="controls">
+      <div role="group" aria-label="Plano"><button id="umbral">Umbral</button><button id="veta">Veta</button></div>
+      <div role="group" aria-label="Perfil"><button id="desktop">Escritorio</button><button id="mobile">Móvil</button></div>
+    </div>
+    <div class="controls modes" role="group" aria-label="Vista">
+      <button id="concept">Concepto / Cycles</button>
+      <button id="parity">Cycles / WebGL2</button>
+      <button id="before">Cycles R1.4 / R1.5</button><button id="web">WebGL2 R1.4 / R1.5</button><button id="live">Recorrido 3D</button>
+    </div>
+    <section id="frame" aria-label="Comparación de planos">
+      <img id="right" alt="">
+      <img id="left" alt="">
+      <span id="divider"></span>
+      <input id="split" type="range" aria-label="División entre imágenes" value="50">
+    </section>
+    <div class="controls legends"><a id="first"></a><a id="second"></a></div>
+    <div id="transport" hidden>
+      <button id="back">← Volver</button><button id="pause">Pausa</button><button id="forward">Avanzar →</button>
+      <input type="range" id="rail" min="0" max="1000" aria-label="Posición del recorrido">
+      <output id="progress"></output>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+  <script type="module" src="./review.js"></script>
+</body>
+</html>

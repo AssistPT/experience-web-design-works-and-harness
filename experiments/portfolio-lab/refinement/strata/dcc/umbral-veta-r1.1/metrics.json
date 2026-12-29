@@ -1,0 +1,222 @@
+{
+  "verifiedAt": "2026-12-23T18:29:09.642Z",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "rendererMode": "Edge headless + SwiftShader WebGL2 (parity & draw count only, NOT Intel UHD FPS)",
+  "errors": [],
+  "maxDesktopTotalDrawCalls": 14,
+  "maxMobileTotalDrawCalls": 14,
+  "budgetPass": {
+    "desktopDC80": true,
+    "mobileDC55": true
+  },
+  "maxPosDelta": 0,
+  "minQuatDot": 0.999999,
+  "maxFovDelta": 0,
+  "minClearanceMeters": 0.0554,
+  "glbRawBytes": 2977300,
+  "glbOptBytes": 2666036,
+  "forwardDesktop": [
+    {
+      "profile": "desktop",
+      "p": 0,
+      "cameraPos": [
+        -0.55,
+        1.68,
+        3.75
+      ],
+      "cameraQuat": [
+        -0.004258,
+        -0.073498,
+        -0.000314,
+        0.997286
+      ],
+      "fov": 32.269,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.9699
+    },
+    {
+      "profile": "desktop",
+      "p": 0.25,
+      "cameraPos": [
+        -0.71245,
+        1.77009,
+        1.51882
+      ],
+      "cameraQuat": [
+        -0.006402,
+        -0.149139,
+        -0.000966,
+        0.988795
+      ],
+      "fov": 28.474,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.2582
+    },
+    {
+      "profile": "desktop",
+      "p": 0.4,
+      "cameraPos": [
+        -0.81958,
+        1.81729,
+        0.65372
+      ],
+      "cameraQuat": [
+        -0.008664,
+        -0.195882,
+        -0.001731,
+        0.980588
+      ],
+      "fov": 26.409,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.2321
+    },
+    {
+      "profile": "desktop",
+      "p": 0.5,
+      "cameraPos": [
+        -0.88,
+        1.84,
+        0.25
+      ],
+      "cameraQuat": [
+        -0.00969,
+        -0.218199,
+        -0.002167,
+        0.975854
+      ],
+      "fov": 25.361,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.124
+    },
+    {
+      "profile": "desktop",
+      "p": 0.6,
+      "cameraPos": [
+        -0.93935,
+        1.85196,
+        -0.11421
+      ],
+      "cameraQuat": [
+        -0.010802,
+        -0.239208,
+        -0.002661,
+        0.970904
+      ],
+      "fov": 24.438,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.1966
+    },
+    {
+      "profile": "desktop",
+      "p": 0.75,
+      "cameraPos": [
+        -1.03161,
+        1.87433,
+        -0.62642
+      ],
+      "cameraQuat": [
+        -0.013263,
+        -0.272892,
+        -0.003762,
+        0.961946
+      ],
+      "fov": 22.929,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.2867
+    },
+    {
+      "profile": "desktop",
+      "p": 1,
+      "cameraPos": [
+        -1.15,
+        1.92,
+        -1.45
+      ],
+      "cameraQuat": [
+        -0.018924,
+        -0.335167,
+        -0.006734,
+        0.941944
+      ],
+      "fov": 20.862,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 0.0554
+    }
+  ],
+  "forwardMobile": [
+    {
+      "profile": "mobile",
+      "p": 0,
+      "cameraPos": [
+        -0.35,
+        1.72,
+        4.05
+      ],
+      "cameraQuat": [
+        0.00683,
+        -0.061712,
+        0.000422,
+        0.998071
+      ],
+      "fov": 84.872,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 4.2661
+    },
+    {
+      "profile": "mobile",
+      "p": 0.5,
+      "cameraPos": [
+        -0.72,
+        1.86,
+        0.45
+      ],
+      "cameraQuat": [
+        -0.004256,
+        -0.192268,
+        -0.000834,
+        0.981333
+      ],
+      "fov": 69.649,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 3.6994
+    },
+    {
+      "profile": "mobile",
+      "p": 1,
+      "cameraPos": [
+        -0.95,
+        1.95,
+        -1.35
+      ],
+      "cameraQuat": [
+        -0.020315,
+        -0.316155,
+        -0.006772,
+        0.948466
+      ],
+      "fov": 60.383,
+      "totalGlDrawCalls": 14,
+      "triangles": 21072,
+      "meshCount": 7,
+      "minClearanceMeters": 0.1931
+    }
+  ]
+}

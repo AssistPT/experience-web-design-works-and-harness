@@ -1,0 +1,64 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.1-DCC-02",
+  "status": "work-in-progress",
+  "scope": "R1.1 correction: recomposed Umbral (single opening, no center column) and Veta (pulled back with cool left depth, oxide fracture, ledge debris), merged meshes for <=80/55 total GL draw calls, 1K PBR + indirect-only EXR lightmap on TEXCOORD_1, tangents exported, desktop/mobile rail verified.",
+  "changes": "Removed splitting jamb column, merged 30 floor slabs into 2 and 18 debris chips into 1, enabled smooth shading + OIDN denoising, set AgX exposure=0.0 stops, exported tangents, wired EXR lightmap to TEXCOORD_1 + PMREM studio env in parity-bench-r1.1.js, added real WebGL2 draw call counter across all passes.",
+  "referenceStatus": "Locked R1 concept frames verified against brief SHA-256.",
+  "comparisonMethod": "Beauty-to-beauty comparison against R1-DCC-01 (dcc/umbral-veta-r1/renders/umbral-beauty-1080p.png) plus aspect-matched HUD-less Cycles/WebGL2 parity at 1920x1080 and 720x1280.",
+  "artisticReview": "Pending human inspection of R1.1 renders before advancing to Archivo.",
+  "limitations": "SwiftShader software WebGL2 used for parity/draw counting (not Intel UHD real FPS); KTX-Software toktx v4.4.2 remains pending portable/elevated install (PNG + Meshopt used).",
+  "nextObjective": "Human artistic review of R1.1 Umbral/Veta/rail; if accepted, proceed to Archivo DCC.",
+  "editableMaster": {
+    "location": "experiments/portfolio-lab/refinement/strata/dcc/umbral-veta-r1.1/master/strata-umbral-veta-r1.1.blend",
+    "bytes": 1373893,
+    "sha256": "04952f6c0558eb6bc1f5a331a8105312b74ee2fb28b473c658552b6b0b1fcf95",
+    "availability": "local-editable-file"
+  },
+  "evidence": {
+    "reference": {
+      "path": "preproduction/frames/umbral-desktop.png",
+      "sha256": "bc6e04b5d990c8b3c0d25040f91bea6fe6293bbd1c6a8316ceb4e0bb378efcff"
+    },
+    "previous": {
+      "path": "dcc/umbral-veta-r1/renders/umbral-beauty-1080p.png",
+      "sha256": "b02c088ea0de6e3a95e687af01640391764e6062d53de7a96f2f897eb00bd759"
+    },
+    "current": {
+      "path": "dcc/umbral-veta-r1.1/renders/umbral-beauty-1080p.png",
+      "sha256": "441eb47e41d4b114086ee4234bcd6512ba477eda2bb9edd05bb039394fd0875f"
+    },
+    "comparison": {
+      "path": "dcc/umbral-veta-r1.1/renders/comparison-r1.1.html",
+      "sha256": "5607e4c620db72477818bbeecffeb01b79d40dc486cc93cad3a293305e4ab960"
+    },
+    "metrics": {
+      "path": "dcc/umbral-veta-r1.1/metrics.json",
+      "sha256": "876e7572b3e21f6a2b540fc339df58485be4a194a815edf7915fdd2f44b08734"
+    },
+    "sourceManifest": {
+      "path": "dcc/umbral-veta-r1.1/source-manifest.json",
+      "sha256": "0018d511ba0d0827285fa73a5e45d0c68e39798375be3beec76e038c3945f616"
+    }
+  },
+  "measurements": [
+    {
+      "name": "Desktop max total GL draw calls (all passes)",
+      "unit": "draws",
+      "before": 99,
+      "after": 14,
+      "tolerance": 0,
+      "direction": "lower",
+      "method": "WebGL2 draw* wrapper across shadow + main passes"
+    },
+    {
+      "name": "Mobile max total GL draw calls (all passes)",
+      "unit": "draws",
+      "before": 87,
+      "after": 14,
+      "tolerance": 0,
+      "direction": "lower",
+      "method": "WebGL2 draw* wrapper across shadow + main passes"
+    }
+  ]
+}

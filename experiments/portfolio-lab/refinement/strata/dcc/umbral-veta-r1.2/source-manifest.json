@@ -1,0 +1,61 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.2",
+  "blenderVersion": "4.5.13 LTS",
+  "seed": 20261228,
+  "samples": 16,
+  "bakeSize": 1024,
+  "denoiser": "OPENIMAGEDENOISE",
+  "colorManagement": {
+    "viewTransform": "AgX",
+    "look": "AgX - Base Contrast",
+    "exposureStops": 0
+  },
+  "meshObjectCount": 7,
+  "triangleCount": 10836,
+  "clearanceAudit": {
+    "desktop": {
+      "minVolumeClearanceMeters": 0.6508,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left"
+    },
+    "mobile": {
+      "minVolumeClearanceMeters": 0.7811,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left"
+    }
+  },
+  "renderTimingsSeconds": {
+    "umbral_beauty_1080p_s": 238.02,
+    "umbral_clay_1080p_s": 220.89,
+    "umbral_wire_1080p_s": 170.64,
+    "veta_clay_1080p_s": "skipped_existing",
+    "veta_beauty_1080p_s": 359.93,
+    "veta_macro_1080p_s": 228.23,
+    "umbral_mobile_s": 72.62,
+    "veta_mobile_s": 67.09
+  },
+  "editableMaster": {
+    "path": "master/strata-umbral-veta-r1.2.blend",
+    "bytes": 1393719,
+    "sha256": "342082f2ab6f250858395571aac08d949ce6667550c79189e289240a5140f0a5"
+  },
+  "glbRaw": {
+    "path": "export/umbral-veta-r1.2-raw.glb",
+    "bytes": 3249576,
+    "sha256": "13aad4dca6b47a8972477a379dcb8dc28fc8026ddacb7eb82f6f4771b1eb4f06"
+  },
+  "bakedMaps": {
+    "hero": {
+      "baseColor": "hero_basecolor.png",
+      "roughness": "hero_roughness.png",
+      "normal": "hero_normal.png",
+      "lightmapIndirectExr": "hero_lightmap_indirect.exr"
+    }
+  },
+  "glbOpt": {
+    "path": "export/umbral-veta-r1.2-opt.glb",
+    "bytes": 2930544,
+    "sha256": "96e731884e0f1ead213f414a008c78a35fe6fd52a4c87779855dbdc65cd0c07a"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.4",
+  "blenderVersion": "4.5.13 LTS",
+  "seed": 20261230,
+  "samples": 16,
+  "bakeSize": 1024,
+  "meshObjectCount": 7,
+  "triangleCount": 11308,
+  "sweptNearPlaneAudit": {
+    "desktop": {
+      "profile": "desktop",
+      "samples": 111,
+      "nearPlaneMeters": 0.05,
+      "aspect": 1.7778,
+      "minVolumeClearanceMeters": 0.6253,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left",
+      "feature": "near_tl"
+    },
+    "mobile": {
+      "profile": "mobile",
+      "samples": 111,
+      "nearPlaneMeters": 0.05,
+      "aspect": 0.5625,
+      "minVolumeClearanceMeters": 0.7583,
+      "atProgress": 1,
+      "closestObject": "Wall_Dark_Left",
+      "feature": "near_tl"
+    }
+  },
+  "renderTimingsSeconds": {
+    "umbral_beauty_1080p_s": 423.56,
+    "veta_clay_1080p_s": 140.54,
+    "veta_beauty_1080p_s": 183.2,
+    "veta_macro_1080p_s": 286.82,
+    "veta_mobile_s": 101.46
+  },
+  "editableMaster": {
+    "path": "master/strata-umbral-veta-r1.4.blend",
+    "bytes": 1469045,
+    "sha256": "a21b88ce4ff95b2656d8c66a0d13ae428595f72ada08fa17711c2fc966f1115e"
+  },
+  "glbRaw": {
+    "path": "export/umbral-veta-r1.4-raw.glb",
+    "bytes": 4602156,
+    "sha256": "0f402ae7caa25ffe07d2ab43ca80cfdaa1a881d1772e28621c62354287c4ff22"
+  },
+  "bakedMaps": {
+    "hero": {
+      "baseColor": "hero_basecolor.png",
+      "roughness": "hero_roughness.png",
+      "normal": "hero_normal.png",
+      "lightmapIndirectExr": "hero_lightmap_indirect.exr"
+    },
+    "courtyard": {
+      "baseColor": "courtyard_basecolor.png",
+      "roughness": "courtyard_roughness.png",
+      "normal": "courtyard_normal.png"
+    },
+    "floorCool": {
+      "baseColor": "floor_cool_basecolor.png",
+      "roughness": "floor_cool_roughness.png",
+      "normal": "floor_cool_normal.png"
+    }
+  },
+  "glbOpt": {
+    "path": "export/umbral-veta-r1.4-opt.glb",
+    "bytes": 4208320,
+    "sha256": "ca0a6034211a441108ea77bdae730b2d8312b488689bde417ddc0f43e1b4f5e2"
+  }
+}

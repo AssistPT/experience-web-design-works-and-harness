@@ -1,0 +1,63 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1",
+  "premise": "Portfolio inmersivo que pasa de una cantera a su sección material y cierra en el archivo de trabajos del laboratorio.",
+  "brandTruth": "SUBSTRATA estudia materiales, espacio y movimiento para la web. La cantera es una interpretación ficticia, sin atribuirla a una instalación real.",
+  "palette": "Marfil #F4ECD9, carbón #151512, caliza #B6A382, basalto #292C2C, óxido #A55339 y reflejo frío #829592.",
+  "lighting": "Umbral con rasante cálida superior izquierda; Veta con rebote frío y brillo moderado en la fractura; Archivo con rendija que sitúa la mesa. Contacto y sombra para describir escala.",
+  "typography": "Instrument Serif Regular para titulares; Inter 400–600 para cuerpo, pies y navegación; texto esencial en DOM. La lámina previsualiza con CSS local y fallbacks del sistema.",
+  "cameraMotion": "Umbral 35 mm, Veta 55 mm y Archivo 32 mm equivalentes. Recorrido continuo reversible, oclusión por canto y jamba. En móvil, pose propia por capítulo. Movimiento reducido con poses discretas.",
+  "spatialSignature": "Canto de caliza, fractura con óxido y jamba de basalto antes de la mesa de testigos. Las tres imágenes cambian la distancia y la lectura del mismo recorrido.",
+  "assetStrategy": "Dos activos héroe: sección fracturada de caliza y mesa con testigos. Jambas, terreno y juntas para situar escala humana. DCC y pruebas de material después de aprobación.",
+  "antiReferences": "Evitar túneles repetitivos, primitivos giratorios, luces neón, oro brillante, niebla uniforme y texto necesario dentro del canvas.",
+  "commercialFlow": "Descender desde Umbral, acceder a Ver proyectos y contactar desde navegación. En Archivo, tres casos verificables o identificados como estudios, con contacto validado.",
+  "limitations": "Seis conceptos generados en ImageGen, por separado en escritorio y móvil. Sugieren dirección artística y no garantizan correspondencia geométrica entre encuadres. La maqueta de cámara muestra el recorrido en planta, sin resolver el frustum 3D.",
+  "references": [
+    {
+      "url": "https://www.commarts.com/webpicks/active-theory-2",
+      "transfer": "Priorizar trabajos y contacto, y refinar el recorrido y la legibilidad.",
+      "reject": "No replicar la interfaz, los elementos visuales o el multijugador de V6."
+    },
+    {
+      "url": "https://tympanus.net/codrops/2025/12/05/from-illusions-to-optimization-the-creative-webgl-worlds-of-adrian-gubrica/",
+      "transfer": "Usar oclusión para hacer legible el paso de un estado al siguiente.",
+      "reject": "No trasladar la estética del casco, wireframes de motor o efectos sin lectura espacial."
+    }
+  ],
+  "scenes": [
+    {
+      "phase": "opening",
+      "composition": "35 mm. Canto cálido a la derecha, pared oscura a la izquierda, recinto frío insinuado por la entrada.",
+      "assetList": "Corte calizo, piso de losas, dintel y jamba ásperos.",
+      "transition": "La cámara rodea el canto de caliza en primer plano y se acerca a la fractura.",
+      "file": "preproduction/frames/umbral-desktop.png",
+      "mobileFile": "preproduction/frames/umbral-mobile.png",
+      "evidenceKind": "generated-concept",
+      "mobileSha256": "cd2e54def6a56493d5e389fb701e21dd00bbba6192a4b29816b557591bc92f20"
+    },
+    {
+      "phase": "middle",
+      "composition": "55 mm. Fractura diagonal con óxido en primer plano y profundidad fría detrás.",
+      "assetList": "Estrato fracturado, veta, huellas de corte y rebote frío.",
+      "transition": "La cámara pasa cerca de la jamba de basalto y abre el campo de visión.",
+      "file": "preproduction/frames/veta-desktop.png",
+      "mobileFile": "preproduction/frames/veta-mobile.png",
+      "evidenceKind": "generated-concept",
+      "mobileSha256": "d3026fe3397e78d7e27abdfc80774de2ef968eed89e37a7f4c5150337bffeb49"
+    },
+    {
+      "phase": "closing",
+      "composition": "32 mm. Cámara ancha sobre piso visible, muestras iluminadas por rendija y espacio lateral para interfaz.",
+      "assetList": "Mesa de madera oscurecida, testigos, muro de basalto y rendija.",
+      "transition": "La cámara termina frente a la colección. El usuario puede regresar por la misma ruta.",
+      "file": "preproduction/frames/archivo-desktop.png",
+      "mobileFile": "preproduction/frames/archivo-mobile.png",
+      "evidenceKind": "generated-concept",
+      "mobileSha256": "41741eb3b7c37c377d41af87b754f9fc16a2526fce9911c8ceb30c2337a077d7"
+    }
+  ],
+  "applicationEntries": [
+    "index.html",
+    "src/main.js"
+  ]
+}

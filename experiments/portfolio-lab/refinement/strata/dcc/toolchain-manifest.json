@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-12-22",
+  "host": "Windows x64 (SOPORTE-IT)",
+  "tools": [
+    {
+      "name": "Blender",
+      "version": "4.5.13 LTS",
+      "url": "https://download.blender.org/release/Blender4.5/blender-4.5.13-windows-x64.zip",
+      "localArchive": "C:\\Users\\SOPORTE-IT\\Documents\\strata-tools\\blender-4.5.13-windows-x64.zip",
+      "localExecutable": "C:\\Users\\SOPORTE-IT\\Documents\\strata-tools\\blender-4.5\\blender.exe",
+      "archiveBytes": 398648740,
+      "archiveSha256": "b5fdf800ce65fa2f209e8f68d02667e4d720fa1c42f247c72d1882ab04decba6",
+      "status": "verified"
+    },
+    {
+      "name": "@gltf-transform/cli",
+      "version": "4.2.1",
+      "source": "npm devDependency in experiments/portfolio-lab/package.json",
+      "nodeVersion": "26.15.0",
+      "status": "verified"
+    },
+    {
+      "name": "KTX-Software (toktx)",
+      "version": "4.4.2",
+      "url": "https://github.com/KhronosGroup/KTX-Software/releases/download/v4.4.2/KTX-Software-4.4.2-Windows-x64.exe",
+      "status": "pending-portable-or-elevation",
+      "note": "Official v4.4.2 Windows x64 release only ships an .exe installer (no portable zip). Using gltf-transform meshopt + PNG/WebP for this DCC-FIRST proof milestone."
+    }
+  ]
+}

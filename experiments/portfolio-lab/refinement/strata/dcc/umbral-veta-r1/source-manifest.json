@@ -1,0 +1,50 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1",
+  "milestone": "DCC-FIRST Umbral + reversible transition to Veta",
+  "blenderVersion": "4.5.13 LTS",
+  "seed": 20261222,
+  "colorManagement": {
+    "viewTransform": "AgX",
+    "exposure": 1
+  },
+  "provenance": "100% original procedural DCC geometry and shader graphs authored in strata.py; no external third-party textures or scans.",
+  "license": "Proprietary lab prototype / original work",
+  "editableMaster": {
+    "path": "master/strata-umbral-veta-r1.blend",
+    "bytes": 1256766,
+    "sha256": "b3d73f51367d5fa100f932c3be8f2ab8236acb0f9cbb546d7c0e615c417c2d89"
+  },
+  "glbRaw": {
+    "path": "export/umbral-veta-raw.glb",
+    "bytes": 1398088,
+    "sha256": "0f2f0837f6719d03b09a0fed1dee06ec1b3df8fc4448c21230d51c4763a4756d"
+  },
+  "glbOpt": {
+    "path": "export/umbral-veta-opt.glb",
+    "bytes": 1029840,
+    "sha256": "043eceaceabbf4001e4ea70ca8cb34decb2632754cd85ee78e261c8517b46b6d"
+  },
+  "bakedMaps": {
+    "baseColor": {
+      "path": "maps/hero_basecolor.png",
+      "colorSpace": "sRGB",
+      "sha256": "ff5ec3974eff4709a980771cbb441937d502c50976aaaf8050dfeeaf56114ba3"
+    },
+    "roughness": {
+      "path": "maps/hero_roughness.png",
+      "colorSpace": "Non-Color",
+      "sha256": "f85431f6b8ee8b9721b3eb3223806bd663830f269d9c36db49ff6b27a3e568c8"
+    },
+    "normal": {
+      "path": "maps/hero_normal.png",
+      "colorSpace": "Non-Color",
+      "sha256": "bb1e929aa26665ce630949f96738de6918565ee5f86540835128c0818cdc6491"
+    },
+    "lightmapExr": {
+      "path": "maps/hero_lightmap_linear.exr",
+      "colorSpace": "Linear Rec.709",
+      "sha256": "b2e79841e030ee6e5ce997d8161ff8721c71fee86a105b28553b28fe30222d6f"
+    }
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "verifiedAt": "2026-12-28T23:05:44.391Z",
+  "browser": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "rendererMode": "Edge headless + SwiftShader WebGL2 (parity & draw count only, NOT native Intel UHD FPS)",
+  "errors": [],
+  "maxDesktopTotalDrawCalls": 14,
+  "maxMobileTotalDrawCalls": 14,
+  "budgetPass": {
+    "desktopDC80": true,
+    "mobileDC55": true
+  },
+  "maxPosDelta": 0,
+  "minQuatDot": 1,
+  "maxFovDelta": 0,
+  "minClearanceMeters": 1.927,
+  "glbRawBytes": 4602156,
+  "glbOptBytes": 4208320,
+  "forwardDesktop": [
+    {
+      "profile": "desktop",
+      "p": 0,
+      "cameraPos": [
+        -0.55,
+        1.68,
+        3.75
+      ],
+      "cameraQuat": [
+        -0.004258,
+        -0.073498,
+        -0.000314,
+        0.997286
+      ],
+      "fov": 32.269,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 3.1376
+    },
+    {
+      "profile": "desktop",
+      "p": 0.25,
+      "cameraPos": [
+        -0.48,
+        1.72,
+        2.1
+      ],
+      "cameraQuat": [
+        -0.006917,
+        -0.095992,
+        -0.000667,
+        0.995358
+      ],
+      "fov": 30.608,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 3.391
+    },
+    {
+      "profile": "desktop",
+      "p": 0.5,
+      "cameraPos": [
+        -0.38,
+        1.75,
+        0.45
+      ],
+      "cameraQuat": [
+        -0.011041,
+        -0.125658,
+        -0.001399,
+        0.992011
+      ],
+      "fov": 29.107,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.6793
+    },
+    {
+      "profile": "desktop",
+      "p": 0.75,
+      "cameraPos": [
+        -0.28,
+        1.77,
+        -0.55
+      ],
+      "cameraQuat": [
+        -0.015987,
+        -0.147109,
+        -0.002378,
+        0.988988
+      ],
+      "fov": 28.072,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.7342
+    },
+    {
+      "profile": "desktop",
+      "p": 0.85,
+      "cameraPos": [
+        -0.25445,
+        1.77444,
+        -0.83892
+      ],
+      "cameraQuat": [
+        -0.017591,
+        -0.155736,
+        -0.002774,
+        0.987638
+      ],
+      "fov": 27.686,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.528
+    },
+    {
+      "profile": "desktop",
+      "p": 0.92,
+      "cameraPos": [
+        -0.23845,
+        1.77701,
+        -1.03031
+      ],
+      "cameraQuat": [
+        -0.018702,
+        -0.162255,
+        -0.003076,
+        0.986567
+      ],
+      "fov": 27.416,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.5425
+    },
+    {
+      "profile": "desktop",
+      "p": 1,
+      "cameraPos": [
+        -0.22,
+        1.78,
+        -1.25
+      ],
+      "cameraQuat": [
+        -0.020096,
+        -0.170429,
+        -0.003477,
+        0.985159
+      ],
+      "fov": 27.108,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.4077
+    }
+  ],
+  "forwardMobile": [
+    {
+      "profile": "mobile",
+      "p": 0,
+      "cameraPos": [
+        -0.35,
+        1.72,
+        4.05
+      ],
+      "cameraQuat": [
+        0.00683,
+        -0.061712,
+        0.000422,
+        0.998071
+      ],
+      "fov": 54.432,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 4.1522
+    },
+    {
+      "profile": "mobile",
+      "p": 0.5,
+      "cameraPos": [
+        -0.24,
+        1.78,
+        0.6
+      ],
+      "cameraQuat": [
+        -0.008792,
+        -0.106729,
+        -0.000944,
+        0.994249
+      ],
+      "fov": 50.692,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 3.2936
+    },
+    {
+      "profile": "mobile",
+      "p": 0.75,
+      "cameraPos": [
+        -0.17,
+        1.8,
+        -0.45
+      ],
+      "cameraQuat": [
+        -0.019964,
+        -0.12862,
+        -0.00259,
+        0.99149
+      ],
+      "fov": 49.55,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.7955
+    },
+    {
+      "profile": "mobile",
+      "p": 0.88,
+      "cameraPos": [
+        -0.14361,
+        1.8102,
+        -0.82249
+      ],
+      "cameraQuat": [
+        -0.025362,
+        -0.13864,
+        -0.003552,
+        0.990012
+      ],
+      "fov": 48.981,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 2.3374
+    },
+    {
+      "profile": "mobile",
+      "p": 1,
+      "cameraPos": [
+        -0.12,
+        1.82,
+        -1.15
+      ],
+      "cameraQuat": [
+        -0.030938,
+        -0.148851,
+        -0.004659,
+        0.988365
+      ],
+      "fov": 48.455,
+      "totalGlDrawCalls": 14,
+      "triangles": 22616,
+      "minClearanceMeters": 1.927
+    }
+  ]
+}

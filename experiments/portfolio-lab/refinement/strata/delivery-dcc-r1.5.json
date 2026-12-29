@@ -1,0 +1,62 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.5",
+  "status": "work-in-progress",
+  "scope": "Umbral y Veta, Cycles y WebGL2 en dos perfiles.",
+  "changes": "Nueva geometría, rocas, capa de óxido, iluminación y mapas difusos horneados.",
+  "referenceStatus": "Dirección R1 aprobada. Revisión R1.5 pendiente.",
+  "comparisonMethod": "Banco visual con pares de la misma escena y perfil, entre R1.4 y R1.5.",
+  "artisticReview": "Revisar contacto de esquirlas, irregularidad del borde y luz de la jamba.",
+  "limitations": "SwiftShader. El banco usa luz fija. Umbral móvil R1.4 se reconstruyó desde el maestro.",
+  "nextObjective": "Revisión de los dos planos antes de ampliar alcance.",
+  "editableMaster": {
+    "location": "C:\\Users\\SOPORTE-IT\\Documents\\experience-web-design-works-and-harness\\experiments\\portfolio-lab\\refinement\\strata\\dcc\\umbral-veta-r1.5\\master\\strata-umbral-veta-r1.5.blend",
+    "bytes": 2632375,
+    "sha256": "38044b5c30293a9cdc3bac99a6754830bffd41d1f090a0f8f4a9b4e31502915e",
+    "availability": "local"
+  },
+  "evidence": {
+    "previous": {
+      "path": "dcc/umbral-veta-r1.4/renders/veta-beauty-1080p.png",
+      "bytes": 2433419,
+      "sha256": "a59645a67b1943ce4821286a072de31523f709e87be19a387960f1f2d0877d57"
+    },
+    "current": {
+      "path": "dcc/umbral-veta-r1.5/renders/veta-beauty-1080p.png",
+      "bytes": 2510087,
+      "sha256": "f12a6cc05d7d711cc9ba2f931967a3b2f7d96d056ac69e808907fc79a673db78"
+    },
+    "reference": {
+      "path": "preproduction/frames/veta-desktop.png",
+      "bytes": 2460541,
+      "sha256": "6d862e6a5e5d9f797a55c1ba100597c34b69eb80b5e9de437a01d6c78eff6688"
+    },
+    "comparison": {
+      "path": "bench/review.html",
+      "bytes": 1745,
+      "sha256": "6d7ce03cc0949f74d8b1047317f170e254db269ddd50b2db871d993d08755b6a"
+    },
+    "metrics": {
+      "path": "dcc/umbral-veta-r1.5/metrics.json",
+      "bytes": 2800,
+      "sha256": "4f6ea758d7eadff6bda04216ea2079016111adf1cf7a637806f70de2dd5a456d"
+    },
+    "sourceManifest": {
+      "path": "dcc/umbral-veta-r1.5/source-manifest.json",
+      "bytes": 4618,
+      "sha256": "2351cf23b54a47aa5a7f1f30d20afbf577f5c6db05dbd0a1bd9afb71c937c5a9"
+    }
+  },
+  "measurements": [
+    {
+      "name": "GLB optimizado",
+      "unit": "bytes",
+      "method": "Longitud del GLB en disco",
+      "direction": "lower",
+      "before": 4208320,
+      "after": 1362512,
+      "tolerance": 0,
+      "tradeoff": "Geometría adicional y horneado de las superficies."
+    }
+  ]
+}

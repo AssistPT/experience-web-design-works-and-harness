@@ -1,0 +1,126 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1.5",
+  "blenderVersion": "4.5.13 LTS",
+  "provenance": "Procedural quarry in strata-r1.5.py. Camera positions and lenses from R1.4. Reconstructed Umbral mobile baseline rendered from R1.4 master.",
+  "samples": 8,
+  "bakeSamples": 4,
+  "bake": "Static diffuse direct, indirect and color. Display transform AgX baked into maps. WebGL2 unlit with sRGB output.",
+  "sources": [
+    {
+      "path": "dcc/umbral-veta-r1.5/master/strata-umbral-veta-r1.5.blend",
+      "bytes": 2632375,
+      "sha256": "38044b5c30293a9cdc3bac99a6754830bffd41d1f090a0f8f4a9b4e31502915e"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Broken shelf.png",
+      "bytes": 1323573,
+      "sha256": "02b6f200ca716d3ec7f4b5b18ddddf36aad44d7b9e3fc2954e1440f7ca843214"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Courtyard.png",
+      "bytes": 663374,
+      "sha256": "0762470a9c4ec8a982efe7b70a6f2bc777dbab58c936e1bfa656bf98ad4c0d6a"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Fault.png",
+      "bytes": 3528037,
+      "sha256": "613c653ded9f49c3db873ce003e7583cae67a1fa965ba66876a598d3727dde91"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Lintel.png",
+      "bytes": 1038623,
+      "sha256": "52ee307a23eb73d105e9ae6710b087ed449ac618647495c9ecb4fa67c322f39d"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Paving.png",
+      "bytes": 650218,
+      "sha256": "943454f0694a6e918c292ad9961de3d6123983f0d147fdb108e967fd2d323067"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Spall.png",
+      "bytes": 279026,
+      "sha256": "86bf9b8a432fc781b6106c2302fd42fcd0b3e7573bdecfc13037d4ab44cc241c"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/Sunlit jamb.png",
+      "bytes": 1365690,
+      "sha256": "0a39f546e9c2c4a24a537597a5263298fdb8ae880ec09084aadd31ee2a65db12"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/maps/West reveal.png",
+      "bytes": 580784,
+      "sha256": "e190f34b27e4622eb970f3c738a71f80f81c1b867db064d97a64cd834e666b78"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/export/camera-rail.json",
+      "bytes": 3358,
+      "sha256": "d9d2852015b19a1c1fd58dc1c28637500cc82391c8bb3496bb1bb62c904f67e8"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/export/umbral-veta-r1.5-opt.glb",
+      "bytes": 1362512,
+      "sha256": "6d548af88119bb0b0b632dab16d3fe8c0ab7f92586d5a5a22e6bd867cbe81e5d"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/export/umbral-veta-r1.5-raw.glb",
+      "bytes": 10956692,
+      "sha256": "4029c686f3cfacb41fcf381bdb4755a820ed3016179346787903c4412d4e1249"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/umbral-beauty-1080p.png",
+      "bytes": 2431643,
+      "sha256": "02298465682dbd92bbaa6fef726395df261df57e1730edeada2cbc46452f2d90"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/umbral-mobile-r14.png",
+      "bytes": 867459,
+      "sha256": "4a012fd4a0dcfd2b33de596a571ea7a3e0f47c777ea753feb1381ce42087187d"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/umbral-mobile.png",
+      "bytes": 1051467,
+      "sha256": "04b9897265290a075af57964b575607ed19b13977774eddb3d4cfae5ce5d6a6b"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/veta-beauty-1080p.png",
+      "bytes": 2510087,
+      "sha256": "f12a6cc05d7d711cc9ba2f931967a3b2f7d96d056ac69e808907fc79a673db78"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/veta-mobile.png",
+      "bytes": 1098046,
+      "sha256": "a1a03fd010e70c2126d7ad1d0917407b68c7ca9d7413c82aaf4fb62de8a422a2"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-mid-mobile.png",
+      "bytes": 608577,
+      "sha256": "1d98845035a0c334e65b9886b34aa3577b5e0ee386329c86173fe5710e29aadb"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-p000.png",
+      "bytes": 1094053,
+      "sha256": "ed36bdd13f1484cdaf02d0a4a587d09a02919321d9e1546808e737de47881253"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-p050.png",
+      "bytes": 1153545,
+      "sha256": "620696346e6c6488f9155f03b648cfa4fd8ec482a1631403adc7f0ae309fbca8"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-p100.png",
+      "bytes": 1214029,
+      "sha256": "588082c55722e2a78e7395a349684f698db693dfde8c36b18b62ccfe7b98d89c"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-umbral-mobile.png",
+      "bytes": 551160,
+      "sha256": "e04104f9197151cf828836e82872e0453c1797c5a7e86e8ef83ed7b5f325b18e"
+    },
+    {
+      "path": "dcc/umbral-veta-r1.5/renders/web-veta-mobile.png",
+      "bytes": 658460,
+      "sha256": "6d085a40f02663b39ba119975a6e0dcf29aa5414e00ffade4e9be555f8934caf"
+    }
+  ]
+}

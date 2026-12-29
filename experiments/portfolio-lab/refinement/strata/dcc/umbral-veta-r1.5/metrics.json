@@ -1,0 +1,152 @@
+{
+  "profiles": {
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "records": [
+        {
+          "p": 0,
+          "calls": 8
+        },
+        {
+          "p": 0.25,
+          "calls": 8
+        },
+        {
+          "p": 0.5,
+          "calls": 8
+        },
+        {
+          "p": 0.75,
+          "calls": 8
+        },
+        {
+          "p": 0.9,
+          "calls": 8
+        },
+        {
+          "p": 1,
+          "calls": 8
+        },
+        {
+          "p": 0.85,
+          "calls": 8
+        },
+        {
+          "p": 0.55,
+          "calls": 8
+        },
+        {
+          "p": 0.57,
+          "calls": 8
+        },
+        {
+          "p": 0.66,
+          "calls": 8
+        },
+        {
+          "p": 0.74,
+          "calls": 8
+        },
+        {
+          "p": 0.5,
+          "calls": 8
+        },
+        {
+          "p": 0.25,
+          "calls": 8
+        },
+        {
+          "p": 0,
+          "calls": 8
+        }
+      ],
+      "sweep": {
+        "lowerBound": 0.7172514430289514,
+        "name": "West_reveal",
+        "start": 0.9921875,
+        "end": 1,
+        "eyeRadius": 0.05805558809979808,
+        "steps": 128,
+        "triangleCount": 56824
+      }
+    },
+    "mobile": {
+      "width": 720,
+      "height": 1280,
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "records": [
+        {
+          "p": 0,
+          "calls": 8
+        },
+        {
+          "p": 0.25,
+          "calls": 8
+        },
+        {
+          "p": 0.5,
+          "calls": 8
+        },
+        {
+          "p": 0.75,
+          "calls": 8
+        },
+        {
+          "p": 0.9,
+          "calls": 8
+        },
+        {
+          "p": 1,
+          "calls": 8
+        },
+        {
+          "p": 0.85,
+          "calls": 8
+        },
+        {
+          "p": 0.55,
+          "calls": 8
+        },
+        {
+          "p": 0.57,
+          "calls": 8
+        },
+        {
+          "p": 0.66,
+          "calls": 8
+        },
+        {
+          "p": 0.74,
+          "calls": 8
+        },
+        {
+          "p": 0.5,
+          "calls": 8
+        },
+        {
+          "p": 0.25,
+          "calls": 8
+        },
+        {
+          "p": 0,
+          "calls": 8
+        }
+      ],
+      "sweep": {
+        "lowerBound": 0.8542410128664535,
+        "name": "West_reveal",
+        "start": 0.9921875,
+        "end": 1,
+        "eyeRadius": 0.05805541935958711,
+        "steps": 128,
+        "triangleCount": 56824
+      }
+    }
+  },
+  "errors": [],
+  "browser": "159.0.4402.55",
+  "bytes": 1362512,
+  "sha256": "6d548af88119bb0b0b632dab16d3fe8c0ab7f92586d5a5a22e6bd867cbe81e5d"
+}

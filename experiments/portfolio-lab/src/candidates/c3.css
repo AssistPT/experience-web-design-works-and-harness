@@ -1,0 +1,139 @@
+.c3-body {
+  background: #0a0a0c;
+  color: #f5f5f0;
+}
+
+.c3-header {
+  position: fixed;
+  top: 18px;
+  left: 20px;
+  right: 128px;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.c3-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #ff3b1f;
+  margin-bottom: 4px;
+}
+
+.c3-title {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.8vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.c3-controls {
+  display: flex;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.c3-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(10, 10, 12, 0.72);
+  color: #f5f5f0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.c3-btn:hover,
+.c3-btn[aria-pressed="true"] {
+  border-color: #ff3b1f;
+  background: rgba(255, 59, 31, 0.18);
+}
+
+.c3-telemetry {
+  position: fixed;
+  left: 20px;
+  bottom: 66px;
+  z-index: 30;
+  width: min(360px, calc(100vw - 40px));
+  padding: 12px 14px;
+  border-left: 2px solid #ff3b1f;
+  background: rgba(10, 10, 12, 0.68);
+  backdrop-filter: blur(10px);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  pointer-events: none;
+}
+
+.c3-telemetry__row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.c3-telemetry__row:last-child {
+  margin-bottom: 0;
+}
+
+.c3-telemetry__row span {
+  color: rgba(245, 245, 240, 0.45);
+  letter-spacing: 0.12em;
+}
+
+.c3-telemetry__row strong {
+  font-weight: 500;
+  color: #f5f5f0;
+  line-height: 1.4;
+}
+
+.c3-projects {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 30;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.c3-proj-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(10, 10, 12, 0.72);
+  color: rgba(245, 245, 240, 0.72);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.c3-proj-btn.is-active {
+  background: #ff3b1f;
+  border-color: #ff3b1f;
+  color: #fff;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .c3-header {
+    right: 20px;
+  }
+  .c3-projects {
+    left: 20px;
+    right: 20px;
+    bottom: 62px;
+  }
+  .c3-telemetry {
+    display: none;
+  }
+}

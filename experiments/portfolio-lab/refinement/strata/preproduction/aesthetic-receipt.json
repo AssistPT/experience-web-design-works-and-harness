@@ -1,0 +1,13 @@
+{
+  "candidate": "STRATA / EL CORTE",
+  "revision": "R1",
+  "evidence": {
+    "preproduction/aesthetic-brief.json": "931067323bd90dc85a25fe15d5333bea2b1f8ce6f78626b3065119523a4a3f95",
+    "preproduction/frames/umbral-desktop.png": "bc6e04b5d990c8b3c0d25040f91bea6fe6293bbd1c6a8316ceb4e0bb378efcff",
+    "preproduction/frames/veta-desktop.png": "6d862e6a5e5d9f797a55c1ba100597c34b69eb80b5e9de437a01d6c78eff6688",
+    "preproduction/frames/archivo-desktop.png": "85f2ca060737fd8828cc8145cc6b897ad5b13270071c146649d269398d764f8c"
+  },
+  "createdAt": "2026-12-23T00:28:52.858Z",
+  "decision": "pending",
+  "quality": "not machine assessed"
+}

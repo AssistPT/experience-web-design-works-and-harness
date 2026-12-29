@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C3 — Split-Reality Telemetry | SUBSTRATA Lab</title>
+    <link rel="stylesheet" href="../src/core/base.css" />
+    <link rel="stylesheet" href="../src/candidates/c3.css" />
+  </head>
+  <body class="fixed-viewport c3-body">
+    <div id="stage" class="webgl-stage" aria-hidden="true"></div>
+
+    <header class="c3-header">
+      <div>
+        <div class="c3-eyebrow">C3 // DUAL-CAMERA RENDER TARGETS + PROCEDURAL AUDIO</div>
+        <h1 class="c3-title" id="c3-title">Aether Loom</h1>
+      </div>
+      <div class="c3-controls">
+        <button type="button" id="c3-mode" class="c3-btn">Mode: Curtain</button>
+        <button type="button" id="c3-audio" class="c3-btn" aria-pressed="false">AUDIO: OFF</button>
+      </div>
+    </header>
+
+    <aside class="c3-telemetry">
+      <div class="c3-telemetry__row"><span>ROLE</span><strong id="c3-role"></strong></div>
+      <div class="c3-telemetry__row"><span>METRICS</span><strong id="c3-metrics"></strong></div>
+      <div class="c3-telemetry__row"><span>PIPELINE</span><strong id="c3-arch"></strong></div>
+    </aside>
+
+    <nav class="c3-projects" id="c3-projects" aria-label="Select project"></nav>
+
+    <script type="module" src="../src/candidates/c3.js"></script>
+  </body>
+</html>
